@@ -27,7 +27,7 @@ A lightweight, zero-install, **LLM-native YAML framework** that turns unstructur
 ## Repository Structure
 
 ```text
-skillspec-starter/
+skillspec/
 ├── README.md                                  # Overview, track selector & extended documentation links
 ├── LICENSE                                    # MIT License
 ├── shared/
