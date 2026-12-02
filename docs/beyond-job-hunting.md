@@ -33,3 +33,25 @@ Before HR publishes a new job posting, managers can synthesize a realistic `role
 
 * **Prompt** *(Upload blank `1_core_resume_template.yaml` + Rough Hiring Manager Notes + 3–5 Market JDs)*:
   > *"Synthesize a calibrated `role_spec.yaml` from these hiring manager notes and reference postings. Separate true day-one must-have skills (`weight: 5`) from learnable nice-to-haves (`weight: 3`), and draft a concise, inclusive job description anchored to realistic outcomes rather than keyword lists."*
+
+---
+
+## 5. Role Evolution Audits & Ground-Truth Job Descriptions
+
+Over several years in a role, high performers naturally take on broader technical scope, cross-team leadership, and higher-stakes ownership while their official HR title and hiring job description remain static. **SkillSpec** lets both employees and managers audit that invisible growth—and generate realistic, bottom-up job descriptions reflecting the work actually being performed.
+
+### For Employees: Build a Re-Leveling or Title-Alignment Case
+*(Upload `1_core_resume.yaml` + `2_leadership_and_star.yaml` + Your Original Hiring JD + Optional Next-Level JD)*
+> *"Compare my current verified achievements, `functional_roles`, and `weight >= 4` skills in `1_core_resume.yaml` and `2_leadership_and_star.yaml` against my original hiring job description below. Identify:
+> 1. **Core Duties Mastered:** Original responsibilities I now execute routinely.
+> 2. **Net-New Scope & Leadership:** High-impact work, cross-team governance, or mentoring I perform that was never part of my original role.
+> 3. **Next-Level Alignment:** If a next-level job description is provided, map which next-level criteria I already meet with verified evidence—and output a concise 1-page Scope Evolution Brief I can review with my manager: [paste original JD + optional next-level JD]"*
+
+### For Managers & Recognition: Generate a Ground-Truth Job Description
+*(Upload `1_core_resume.yaml` + `2_leadership_and_star.yaml` + Optional Existing HR JD)*
+> *"Using the verified achievements, `functional_roles`, `weight >= 4` skills, and `core_competencies` in `1_core_resume.yaml` and `2_leadership_and_star.yaml` (stripping out personal names and proprietary program details), draft a realistic, ground-truth Job Description reflecting the work actually being performed in this role. Include:
+> 1. **Role Summary & Functional Scope:** What the person truly owns day-to-day.
+> 2. **Core Responsibilities:** Derived directly from high-priority (`priority >= 4`) verified outcomes.
+> 3. **Required vs. Preferred Skills:** Anchored to `weight: 5` (must-have) and `weight: 3–4` (preferred) technical and behavioral competencies.
+> 4. **Delta Report (if an existing HR JD is pasted below):** A side-by-side summary of where the previous job posting was outdated or missing key recognition-worthy duties: [optional: paste existing HR JD]"*
+
