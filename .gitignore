@@ -1,3 +1,4 @@
+
 # Ignore populated personal YAML modules (keep *_template.yaml and examples/ tracked)
 1_core_resume.yaml
 2_leadership_and_star.yaml
@@ -18,9 +19,17 @@ candidate_handoff_plan.md
 output/
 generated/
 
-# Ignore OS and editor files
+# Ignore OS, editor, swap, and backup files
 .DS_Store
 Thumbs.db
 .vscode/
 .idea/
+*.swp
+*.swo
+*.swn
+*.swap
+*~
+*.bak
+*.orig
+#*#
 
