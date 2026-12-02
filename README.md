@@ -66,4 +66,4 @@ This project is licensed under the **MIT License** — see the [`LICENSE`](LICEN
 
 ## Acknowledgments & Co-Design
 
-**SkillSpec** was conceptualized and architected by [Your Name]—applying software engineering principles of single-source-of-truth data, modular schemas, and declarative guardrails to career management and technical interviewing—and iteratively co-designed with **Google's Gemini** to refine the YAML schema structure, two-sided candidate/interviewer workflows, and prompt templates.
+**SkillSpec** was conceptualized and architected by Jeremiah Stacey—applying software engineering principles of single-source-of-truth data, modular schemas, and declarative guardrails to career management and technical interviewing—and iteratively co-designed with **Google's Gemini** to refine the YAML schema structure, two-sided candidate/interviewer workflows, and prompt templates.
