@@ -1,0 +1,26 @@
+# Ignore populated personal YAML modules (keep *_template.yaml and examples/ tracked)
+1_core_resume.yaml
+2_leadership_and_star.yaml
+3_narratives_and_profiles.yaml
+*-v[0-9]*.yaml
+*_personal.yaml
+*_private.yaml
+
+# Ignore working handoff plans and private notes
+candidate_handoff_plan.md
+!candidate/candidate_handoff_plan.md
+*_private.md
+
+# Ignore generated application artifacts
+*.docx
+*.pdf
+*.rtf
+output/
+generated/
+
+# Ignore OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
