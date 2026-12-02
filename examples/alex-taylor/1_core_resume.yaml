@@ -1,0 +1,202 @@
+$schema_guide:
+  version: "1.3"
+  module: "core_resume"
+  purpose: "Master career history, weighted skills, active upskilling, awards, and resume generation rules."
+  peer_modules:
+    leadership_and_star: "2_leadership_and_star.yaml"
+    narratives_and_profiles: "3_narratives_and_profiles.yaml"
+  generation_constraints:
+    max_pages: 2
+    max_words_per_bullet: 28
+    bullet_caps:
+      exp-current:
+        min: 5
+        max: 8
+      exp-previous:
+        min: 2
+        max: 4
+    selection_rule: "Filter bullets by matching role_focus or job-description keywords, sort descending by priority (5 -> 1), and cap at bullet_caps.max."
+  evidence_over_keywords_rule: "Any skill rated weight >= 4 must be backed by at least one concrete metric or project bullet in experience or open_source."
+  title_integrity_rule: "State formal HR title accurately; distinguish functional or acting cross-team leadership scope."
+  keyword_translations:
+    "Overnight Image Ingestion & Promotion Pipeline":
+      - "Automated Software Supply-Chain Governance"
+      - "Container Promotion Gates & SBOM Auditing"
+
+contact:
+  name: "Alex Taylor"
+  location: "Omaha, NE"
+  phone: "555-010-9999"
+  email: "alex.taylor@example.com"
+  github: "https://github.com/alextaylor-dev"
+  linkedin: "https://linkedin.com/in/alextaylor-dev"
+
+summaries:
+  - id: "sum-primary"
+    target_role: "Staff / Principal Platform & DevOps Engineer"
+    text: "Staff Platform & DevOps Engineer with 12+ years of experience architecting automated CI/CD pipelines, Infrastructure as Code (IaC), and compliant container delivery workflows—cutting release cycles from weeks to minutes."
+  - id: "sum-leadership"
+    target_role: "Technical Lead / Engineering Manager"
+    text: "Technical Engineering Lead experienced in guiding cross-functional software teams, mentoring Scrum Masters, and driving high-ownership engineering cultures."
+
+awards:
+  - id: "award-01"
+    title: "Engineering Excellence Award Finalist"
+    organization: "Example Corp"
+    year: "2025"
+    role_focus:
+      - "DevOps Lead"
+      - "Principal Engineer"
+    text: "Engineering Excellence Award Finalist (2025) — Recognized for cross-team technical mentorship and delivery automation."
+
+skills:
+  - name: "Terraform / Ansible (IaC)"
+    category: "DevOps, CI/CD & IaC"
+    weight: 5
+    frequency: "daily"
+    last_used: "Present"
+  - name: "CI/CD Pipelines (GitHub Actions / Jenkins)"
+    category: "DevOps, CI/CD & IaC"
+    weight: 5
+    frequency: "daily"
+    last_used: "Present"
+  - name: "Linux & Containers (Docker)"
+    category: "Platforms & Containers"
+    weight: 5
+    frequency: "daily"
+    last_used: "Present"
+  - name: "SBOM & Container Security Scanning"
+    category: "DevSecOps & Compliance"
+    weight: 4
+    frequency: "weekly"
+    last_used: "Present"
+  - name: "Python & Bash"
+    category: "Languages & Scripting"
+    weight: 4
+    frequency: "weekly"
+    last_used: "Present"
+  - name: "Kubernetes & AWS Architecture"
+    category: "Platforms & Containers"
+    weight: 3
+    frequency: "occasional"
+    last_used: "Present"
+
+target_upskilling:
+  - skill: "Production Kubernetes Operations & ArgoCD GitOps"
+    priority: 5
+    status: "in_progress"
+    target_role_focus:
+      - "Staff Platform & DevSecOps Engineer"
+      - "Principal Engineer"
+    free_resources:
+      - "Kubernetes Official Interactive Tutorials (kubernetes.io)"
+      - "KillerCoda CKA & ArgoCD Free Scenarios"
+    proof_artifact: "Local kind multi-cluster lab with automated ArgoCD app-of-apps promotion"
+
+open_source:
+  - id: "oss-01"
+    project: "Example Open-Source Security Library"
+    repository: "https://github.com/example/security-lib"
+    role: "Core Maintainer & Release Engineer"
+    timeframe: "2022 – Present"
+    bullets:
+      - id: "oss-b1"
+        pillar: "Open-Source Governance & Release Engineering"
+        priority: 5
+        role_focus:
+          - "DevSecOps"
+          - "Principal Engineer"
+        tags:
+          - "Open Source"
+          - "Release Engineering"
+          - "Security"
+        behavioral_tags:
+          - "High Ownership"
+          - "Technical Governance"
+        metrics: "120+ commits and 15 merged PRs"
+        text: "Serve as Core Maintainer and Release Engineer, managing release builds, dependency governance, and contributing 120+ commits and 15 merged PRs."
+
+experience:
+  - id: "exp-current"
+    company: "Acme Systems"
+    location: "Omaha, NE"
+    formal_hr_title: "Senior Systems & Software Engineer"
+    functional_roles:
+      - "DevOps Lead"
+      - "Acting Agile Lead"
+    start_date: "2020-01"
+    end_date: "Present"
+    bullets:
+      - id: "exp1-01"
+        pillar: "DevOps & CI/CD Automation"
+        priority: 5
+        role_focus:
+          - "DevOps Lead"
+          - "Principal Engineer"
+        tags:
+          - "CI/CD"
+          - "IaC"
+          - "Terraform"
+        behavioral_tags:
+          - "Process Transformation"
+          - "High Ownership"
+        metrics: "Reduced release cycle from 2 weeks to 45 minutes"
+        text: "Slashed software release cycles from 2 weeks to 45 minutes by consolidating 15+ legacy build jobs into reusable CI/CD pipelines and Infrastructure-as-Code workflows."
+      - id: "exp1-02"
+        pillar: "DevSecOps & Supply Chain Governance"
+        priority: 5
+        role_focus:
+          - "DevSecOps"
+          - "DevOps Lead"
+        tags:
+          - "Container Security"
+          - "SBOM"
+          - "Compliance"
+        behavioral_tags:
+          - "Cross-Functional Alignment"
+          - "Technical Governance"
+        metrics: "Automated bi-weekly compliance audits across 3 teams"
+        text: "Partnered with Security and Chief Engineers to automate container image promotion gates and bi-weekly SBOM vulnerability delta reports across 3 product teams."
+      - id: "exp1-03"
+        pillar: "Agile & Technical Leadership"
+        priority: 4
+        role_focus:
+          - "Agile Lead"
+          - "Engineering Manager"
+        tags:
+          - "Agile"
+          - "Coaching"
+          - "Kanban"
+        behavioral_tags:
+          - "Peer-to-Peer Coaching"
+          - "Culture Building"
+        metrics: "3 parallel product teams"
+        text: "Operate in an Agile Lead capacity across 3 parallel teams, coaching Scrum Masters and leading a 5-person platform support Kanban workflow."
+
+  - id: "exp-previous"
+    company: "Northstar Software"
+    location: "Omaha, NE"
+    formal_hr_title: "Software Engineer"
+    start_date: "2014-06"
+    end_date: "2019-12"
+    bullets:
+      - id: "exp2-01"
+        pillar: "Backend & Distributed Systems"
+        priority: 4
+        role_focus:
+          - "Software Engineer"
+          - "Principal Engineer"
+        tags:
+          - "Python"
+          - "Concurrency"
+          - "Performance"
+        behavioral_tags:
+          - "Deep Technical Troubleshooting"
+        metrics: "40% latency reduction"
+        text: "Diagnosed multi-threaded concurrency bottlenecks in high-throughput Python data ingestion services, reducing end-to-end processing latency by 40%."
+
+education:
+  - degree: "B.S. in Computer Science"
+    institution: "State University"
+    location: "Omaha, NE"
+    graduation_date: "2014-05"

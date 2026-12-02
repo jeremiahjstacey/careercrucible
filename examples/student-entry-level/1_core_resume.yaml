@@ -1,0 +1,143 @@
+$schema_guide:
+  version: "1.3"
+  module: "core_resume"
+  purpose: "Entry-level / student career history mapping coursework, capstone projects, hackathons, and campus roles."
+  peer_modules:
+    leadership_and_star: "2_leadership_and_star.yaml"
+    narratives_and_profiles: "3_narratives_and_profiles.yaml"
+  generation_constraints:
+    max_pages: 1
+    max_words_per_bullet: 28
+    bullet_caps:
+      exp-current:
+        min: 3
+        max: 5
+      exp-previous:
+        min: 2
+        max: 3
+    selection_rule: "Place education first for entry-level roles; filter project and campus bullets by matching role_focus or JD keywords."
+  evidence_over_keywords_rule: "Rate skills weight: 4 only if used in a multi-week capstone, hackathon, or personal repo; rate weight: 3 for coursework labs."
+  title_integrity_rule: "Clearly distinguish academic projects, hackathon builds, and part-time campus employment."
+
+contact:
+  name: "Jordan Rivera"
+  location: "Lincoln, NE"
+  phone: "555-019-2834"
+  email: "jordan.rivera@example.edu"
+  github: "https://github.com/jrivera-cs"
+  linkedin: "https://linkedin.com/in/jrivera-cs"
+
+summaries:
+  - id: "sum-intern"
+    target_role: "Software Engineering Intern"
+    text: "Computer Science junior (3.8 GPA) with hands-on experience building full-stack Python/React web applications, optimizing SQL queries, and mentoring 60+ intro programming students."
+
+education:
+  - degree: "B.S. in Computer Science (GPA: 3.8 / 4.0)"
+    institution: "State University"
+    location: "Lincoln, NE"
+    graduation_date: "2028-05"
+
+awards:
+  - id: "award-01"
+    title: "1st Place — Best Civic Tech Hack"
+    organization: "Midwest Collegiate Hackathon"
+    year: "2026"
+    role_focus:
+      - "Software Engineering Intern"
+    text: "1st Place, Best Civic Tech Hack (2026) — Built a real-time campus transit tracker in 36 hours with a 4-student team."
+
+skills:
+  - name: "Python (FastAPI / pytest)"
+    category: "Languages & Backend"
+    weight: 4
+    frequency: "weekly"
+    last_used: "Present"
+  - name: "SQL & PostgreSQL"
+    category: "Databases"
+    weight: 4
+    frequency: "weekly"
+    last_used: "Present"
+  - name: "Git & GitHub Workflows"
+    category: "Tools & Collaboration"
+    weight: 4
+    frequency: "daily"
+    last_used: "Present"
+  - name: "Java & Object-Oriented Design"
+    category: "Languages & Backend"
+    weight: 3
+    frequency: "coursework"
+    last_used: "2026-05"
+  - name: "JavaScript / React"
+    category: "Frontend"
+    weight: 3
+    frequency: "occasional"
+    last_used: "Present"
+
+target_upskilling:
+  - skill: "Docker Containerization & GitHub Actions CI"
+    priority: 5
+    status: "in_progress"
+    target_role_focus:
+      - "Software Engineering Intern"
+    free_resources:
+      - "Docker Official Getting Started Guide (docs.docker.com)"
+      - "GitHub Skills: Continuous Integration Course"
+    proof_artifact: "Containerized FastAPI capstone backend with automated pytest checks on pull requests"
+
+open_source:
+  - id: "proj-01"
+    project: "Campus Study-Room Finder (Software Engineering Capstone)"
+    repository: "https://github.com/jrivera-cs/study-room-finder"
+    role: "Backend & Database Lead (4-Person Team)"
+    timeframe: "2026-01 – 2026-05"
+    bullets:
+      - id: "proj1-01"
+        pillar: "Backend & API Development"
+        priority: 5
+        role_focus:
+          - "Software Engineering Intern"
+        tags:
+          - "Python"
+          - "REST APIs"
+          - "SQL"
+        behavioral_tags:
+          - "High Ownership"
+        metrics: "35% faster query latency across 1,200+ test records"
+        text: "Designed Python FastAPI endpoints and indexed PostgreSQL schemas for a 4-person capstone app, cutting room-availability query latency by 35%."
+      - id: "proj1-02"
+        pillar: "Testing & Code Quality"
+        priority: 4
+        role_focus:
+          - "Software Engineering Intern"
+        tags:
+          - "pytest"
+          - "Git"
+        behavioral_tags:
+          - "Technical Governance"
+        metrics: "88% unit test coverage"
+        text: "Implemented an automated pytest suite achieving 88% backend test coverage and established pull-request code reviews for a 4-student Git repository."
+
+experience:
+  - id: "exp-current"
+    company: "State University Department of Computer Science"
+    location: "Lincoln, NE"
+    formal_hr_title: "Undergraduate Teaching Assistant (CS 101)"
+    functional_roles:
+      - "Lab Mentor & Code Reviewer"
+    start_date: "2025-08"
+    end_date: "Present"
+    bullets:
+      - id: "exp1-01"
+        pillar: "Technical Communication & Debugging"
+        priority: 5
+        role_focus:
+          - "Software Engineering Intern"
+        tags:
+          - "Python"
+          - "Debugging"
+          - "Mentorship"
+        behavioral_tags:
+          - "Peer-to-Peer Coaching"
+        metrics: "60+ students supported weekly"
+        text: "Lead weekly Python debugging labs and code-walkthrough office hours for 60+ introductory Computer Science students, helping boost assignment completion rates."

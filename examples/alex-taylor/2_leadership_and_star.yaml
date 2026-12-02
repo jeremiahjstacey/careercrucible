@@ -1,0 +1,51 @@
+$schema_guide:
+  version: "1.3"
+  module: "leadership_and_star"
+  purpose: "Behavioral traits, leadership philosophy, guiding motto, and STAR proof points."
+  peer_modules:
+    core_resume: "1_core_resume.yaml"
+    narratives_and_profiles: "3_narratives_and_profiles.yaml"
+
+core_competencies:
+  - "Cross-Functional Alignment & Active Inquiry"
+  - "End-to-End Task Ownership & Accountability"
+  - "Peer-to-Peer Technical Leadership"
+  - "Servant Leadership & Organizational Change"
+
+leadership_style:
+  guiding_motto: "I'm not sure if I can fix it, but I can certainly help to change it."
+  motto_usage_note: "Ideal for cover letters, team bios, LinkedIn, and behavioral interviews; omit from formal resume bullets."
+  communication: "Listens actively and asks targeted clarifying questions to establish a shared understanding of goals across engineering, security, and leadership."
+  ownership: "Operates with a high internal locus of control, taking end-to-end ownership of systemic bottlenecks rather than waiting for direction."
+  collaboration: "Champions peer-to-peer alignment and servant leadership over top-down mandates."
+
+behavioral_tag_definitions:
+  Cross-Functional Alignment: "Bridging gaps across developers, security/compliance, operations, and leadership to align on shared objectives."
+  High Ownership: "Taking end-to-end responsibility for complex problems, stability, and delivery outcomes."
+  Technical Governance: "Designing repeatable automated guardrails and promotion gates that protect quality and security."
+  Process Transformation: "Re-architecting slow, manual workflows into fast, automated pipelines."
+  Deep Technical Troubleshooting: "Tracing and resolving elusive root-cause defects across distributed or multi-tier systems."
+  Peer-to-Peer Coaching: "Mentoring engineers and Scrum Masters through collaborative inquiry and Communities of Practice."
+
+star_proof_points:
+  - id: "star-01"
+    related_bullets:
+      - "exp1-01"
+    behavioral_tags:
+      - "Process Transformation"
+      - "High Ownership"
+    situation: "Releases required manual multi-step builds across 15+ legacy jobs, taking 2 weeks and creating frequent deployment drift."
+    task: "Standardize build and deployment workflows without disrupting active sprint deliveries."
+    action: "Consolidated legacy jobs into parameterized CI/CD pipelines and Infrastructure-as-Code playbooks with automated verification gates."
+    result: "Cut release cycles from 2 weeks to 45 minutes and eliminated manual configuration drift."
+
+  - id: "star-02"
+    related_bullets:
+      - "exp1-02"
+    behavioral_tags:
+      - "Cross-Functional Alignment"
+      - "Technical Governance"
+    situation: "Developers pulled external container images directly while Security struggled to track vulnerability changes sprint-over-sprint."
+    task: "Create an auditable container supply-chain workflow that satisfied security rules without slowing developers down."
+    action: "Partnered with Security and Chief Engineers to build an automated overnight ingestion, scanning, test-registry, and delivery promotion pipeline."
+    result: "Maintained up-to-date base images with zero-risk rollback and automated bi-weekly audit delta reports."

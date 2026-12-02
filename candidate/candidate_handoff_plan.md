@@ -1,0 +1,52 @@
+# [Your Name] — SkillSpec Candidate Handoff Plan
+
+**Current Schema Version:** `v1.3`  
+**Target Output Standard:** ATS-Optimized Resume (`max_pages: 2` [or `1` for students], `max_words_per_bullet: 28`)  
+**Last Updated:** [YYYY-MM-DD]
+
+---
+
+## 1. Core Candidate Upload Matrix (What to Attach per Task)
+
+| Task | Files to Upload |
+| :--- | :--- |
+| **Score job fit / match rating** | `1_core_resume.yaml` + Job Description |
+| **Analyze skill gaps & free upskilling resources** | `1_core_resume.yaml` + 1–3 Job Descriptions |
+| **Self-audit unverified skills** | `1_core_resume.yaml` only |
+| **Tailor a resume** | `1_core_resume.yaml` + This Handoff Plan |
+| **Generate Resume + Cover Letter** | `1_core_resume.yaml` + `2_leadership_and_star.yaml` + This Handoff Plan |
+| **Role-specific & gap-targeted interview prep** | `1_core_resume.yaml` + `2_leadership_and_star.yaml` + Job Description |
+| **General behavioral STAR drill** | `2_leadership_and_star.yaml` only |
+
+*(Looking for Team Bios, LinkedIn copy, Performance Reviews, or Zero-PII Market Benchmarking? See [`docs/beyond-job-hunting.md`](../docs/beyond-job-hunting.md) and [`docs/market-benchmarking.md`](../docs/market-benchmarking.md).)*
+
+---
+
+## 2. Active Guardrails & Data Rules
+
+1. **Sensitive Info Boundary:** Never insert confidential, proprietary, or restricted program/client details into generated outputs.
+2. **Evidence-Over-Keywords Rule:** Any skill rated `weight >= 4` must be backed by at least one concrete metric or project bullet in `experience` or `open_source`.
+3. **Title Integrity Rule:** Always represent formal HR titles accurately; frame acting or cross-team scope clearly (e.g., *"operating in an Agile Lead capacity"*).
+4. **Layout Standard:** Enforce `max_pages` (`1` or `2`) and a maximum of **28 words per bullet**.
+5. **Skill Weight Filtering:** Include `weight >= 4` skills by default; promote `weight: 3` skills only when matched to the target job description; omit `weight <= 2` legacy skills unless explicitly requested.
+6. **Upskilling Promotion Rule:** When an item in `target_upskilling` is completed with hands-on proof (lab, certification, or project), move it into `skills` at `weight: 3`.
+7. **Guiding Motto Placement Rule:** Use your personal problem-solving motto in cover letters, LinkedIn bios, team pages, and interviews—keep formal resume bullets focused on concise action-and-metric statements.
+
+---
+
+## 3. Copy-Paste Candidate Prompts
+
+* **Evaluate Job Fit / Match Rating** *(Upload `1_core_resume.yaml`)*:
+  > *"Compare `1_core_resume.yaml` against this job description. Calculate an overall Match Rating (`0–100%`) weighted by my skill scores (`1–5`) and `last_used` recency. Break down: (1) Strong Matches, (2) Partial/Transferable Matches (`weight: 3` or adjacent experience), and (3) Missing Requirements—before generating any resume text: [paste job description]"*
+
+* **Identify Skill Gaps & Free Upskilling Resources** *(Upload `1_core_resume.yaml`)*:
+  > *"Audit my `skills` and `experience` in `1_core_resume.yaml` against the job description(s) below. Rank the top 3–5 missing or underweight skills by leverage, recommend specific **free** learning resources (official docs, hands-on labs, open-source repos, or free courses—or topic names if offline) to close each gap, and output an updated `target_upskilling` YAML snippet I can paste into File 1: [paste job description(s)]"*
+
+* **Evidence-Over-Keywords Self-Audit** *(Upload `1_core_resume.yaml`)*:
+  > *"Audit `1_core_resume.yaml` against the `evidence_over_keywords_rule`. List any skill rated `weight >= 3` that lacks a clear backing accomplishment or metric in `experience` or `open_source`, and suggest either a concrete bullet I could add or a weight adjustment so my resume stands up to technical screening."*
+
+* **Generate a Tailored Resume & Cover Letter** *(Upload File 1, File 2, and Handoff Plan)*:
+  > *"Using my SkillSpec YAML dataset and its `$schema_guide` guardrails, generate a tailored resume and 1-page cover letter (as downloadable `.docx` files, or clean Markdown if file export is unavailable) for this job posting: [paste job description]"*
+
+* **Role-Specific & Gap-Targeted Interview Prep** *(Upload File 1, File 2, and Job Description)*:
+  > *"Compare `1_core_resume.yaml` and `2_leadership_and_star.yaml` against this job description and generate a tailored interview prep guide with: (1) 4 deep-dive technical/behavioral questions probing my strongest matched skills (`weight >= 4`) mapped to my STAR stories, (2) 3 likely 'curveball' questions targeting my skill gaps or `weight: 3` areas—with coaching on how to bridge them honestly using transferable experience or active `target_upskilling` work, and (3) 3 strategic questions I should ask the interviewer: [paste job description]"*

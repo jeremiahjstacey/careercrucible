@@ -1,0 +1,40 @@
+$schema_guide:
+  version: "1.3"
+  module: "leadership_and_star"
+  purpose: "Behavioral traits, leadership/collaboration philosophy, guiding motto, and STAR proof points for cover letters and interviews."
+  peer_modules:
+    core_resume: "1_core_resume.yaml"
+    narratives_and_profiles: "3_narratives_and_profiles.yaml"
+
+core_competencies:
+  - "Cross-Functional Alignment & Active Inquiry"
+  - "End-to-End Task Ownership & Accountability"
+  - "Peer-to-Peer Technical Leadership"
+  - "Collaborative Problem Solving"
+
+leadership_style:
+  guiding_motto: "Your personal guiding principle or problem-solving philosophy."
+  motto_usage_note: "Ideal for cover letters, team bios, LinkedIn, and behavioral interviews; omit from formal resume bullets."
+  communication: "How you align stakeholders, listen actively, and clarify goals across teams."
+  ownership: "How you take end-to-end accountability for bottlenecks, delivery, and quality."
+  collaboration: "How you mentor peers, resolve friction, and share knowledge."
+
+behavioral_tag_definitions:
+  Cross-Functional Alignment: "Bridging gaps across engineering, security, product, or academic stakeholders to align on shared goals."
+  High Ownership: "Taking end-to-end responsibility for complex problems, stability, and delivery outcomes."
+  Technical Governance: "Designing repeatable guardrails and verification checks that protect quality and security."
+  Process Transformation: "Replacing slow, manual workflows with fast, automated pipelines."
+  Deep Technical Troubleshooting: "Tracing and resolving elusive root-cause defects across multi-tier systems."
+  Peer-to-Peer Coaching: "Mentoring peers, teammates, or students through collaborative inquiry."
+
+star_proof_points:
+  - id: "star-01"
+    related_bullets:
+      - "exp1-01"
+    behavioral_tags:
+      - "Process Transformation"
+      - "High Ownership"
+    situation: "Context and baseline bottleneck or challenge."
+    task: "Your specific objective or responsibility."
+    action: "Concrete steps you took, tools used, and stakeholders aligned."
+    result: "Quantified outcome and lasting impact."

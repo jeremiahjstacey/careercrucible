@@ -1,0 +1,49 @@
+$schema_guide:
+  version: "1.3"
+  module: "narratives_and_profiles"
+  purpose: "First-person team bio, 'How to Work With Me' collaboration manual, and LinkedIn profile copy."
+  peer_modules:
+    core_resume: "1_core_resume.yaml"
+    leadership_and_star: "2_leadership_and_star.yaml"
+  narrative_sync_rule: "Review and update this file whenever major achievements or weight >= 4 skills are added to 1_core_resume.yaml."
+
+team_role_narrative:
+  title: "What I Do: Staff Platform & DevSecOps Engineer"
+  formal_role_callout: "Senior Systems & Software Engineer | DevOps Lead & Acting Agile Lead"
+  mission: >
+    I work at the intersection of hands-on infrastructure automation, software supply-chain security,
+    and cross-team Agile execution. Rather than relying on top-down directives, I lead through technical
+    credibility, active inquiry, and servant leadership—helping teams align around shared goals and
+    deliver reliable software with confidence.
+  key_focus_areas:
+    - "Architecting & Consolidating CI/CD Pipelines: Designing reusable pipelines and IaC workflows that cut release times from weeks to minutes."
+    - "Supply-Chain & Container Governance: Partnering with security and engineering leads to automate image promotion gates and SBOM compliance."
+    - "Cross-Team Agile Alignment: Coaching Scrum Masters, leading platform support Kanban workflows, and facilitating technical guilds."
+
+how_to_work_with_me:
+  guiding_motto: "I'm not sure if I can fix it, but I can certainly help to change it."
+  motto_context: >
+    Complex technical and organizational challenges rarely have a single silver-bullet 'fix'—they
+    improve through honest inquiry, shared ownership, and iterative change.
+  communication_style:
+    - "Lead with the 'Why': Start with the problem we are solving so we can align on shared goals early."
+    - "No Gatekeeping: Bring rough ideas, architectural trade-offs, or process friction early so we can tackle them as peers."
+    - "No Surprises: Flag shifting priorities or audit deadlines early so we can adjust smoothly."
+  request_routing:
+    - "Environment & Platform Requests: Open a ticket on our Platform Support Kanban board so the team can triage and track it transparently."
+    - "Quick Brainstorming: Ping me on chat or grab 15 minutes on my calendar."
+    - "Urgent Production Blockers: Message me directly with the affected system, environment, and pipeline/error link."
+
+linkedin_profile:
+  headline: "Staff Platform & DevSecOps Engineer | CI/CD, Infrastructure as Code (IaC) & Container Security | Open-Source Maintainer"
+  about: >
+    I am a Staff Platform & DevOps Engineer with 12+ years of experience turning manual,
+    multi-week software delivery bottlenecks into fast, auditable automation.
+
+    Selected Impact:
+    • Slashed release cycles from 2 weeks to 45 minutes by consolidating 15+ legacy build jobs into reusable CI/CD and IaC workflows.
+    • Built automated container promotion gates and bi-weekly SBOM security delta reporting across 3 engineering teams.
+    • Serve as Core Maintainer and Release Engineer for an open-source security library (120+ commits, 15 merged PRs).
+
+    How I Work:
+    I operate with high end-to-end ownership and favor peer-to-peer alignment over top-down directives.

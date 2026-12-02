@@ -1,0 +1,114 @@
+$schema_guide:
+  version: "1.3"
+  module: "core_resume"
+  purpose: "Master career history, weighted skills, active upskilling, awards, and resume generation rules."
+  peer_modules:
+    leadership_and_star: "2_leadership_and_star.yaml"
+    narratives_and_profiles: "3_narratives_and_profiles.yaml"
+  generation_constraints:
+    max_pages: 2 # Set to 1 for students or early-career profiles
+    max_words_per_bullet: 28
+    bullet_caps:
+      exp-current:
+        min: 5
+        max: 8
+      exp-previous:
+        min: 2
+        max: 4
+    selection_rule: "Filter bullets by matching role_focus or job-description keywords, sort descending by priority (5 -> 1), and cap at bullet_caps.max."
+  evidence_over_keywords_rule: "Any skill rated weight >= 4 must be backed by at least one concrete metric or project bullet in experience or open_source."
+  title_integrity_rule: "State formal HR title accurately; distinguish functional or acting cross-team leadership scope."
+  keyword_translations:
+    "Internal Tool or Practice Name":
+      - "Standard Industry / ATS Synonym 1"
+      - "Standard Industry / ATS Synonym 2"
+
+contact:
+  name: "Your Name"
+  location: "City, ST"
+  phone: "555-010-0000"
+  email: "you@example.com"
+  github: "https://github.com/yourusername"
+  linkedin: "https://linkedin.com/in/yourusername"
+
+summaries:
+  - id: "sum-primary"
+    target_role: "Primary Target Role Title"
+    text: "2-3 line summary highlighting years of experience (or academic focus), core technical/domain pillars, and flagship measurable outcome."
+
+awards:
+  - id: "award-01"
+    title: "Award or Honor Name"
+    organization: "Organization or Institution Name"
+    year: "YYYY"
+    role_focus:
+      - "Target Role 1"
+    text: "Award Name (YYYY) — Brief description of recognition and impact."
+
+skills:
+  # Weight scale: 5 = daily/core mastery, 4 = weekly/project-proven, 3 = occasional/coursework, 1-2 = legacy/exposure
+  - name: "Core Skill or Tool"
+    category: "Category Name"
+    weight: 5
+    frequency: "daily"
+    last_used: "Present"
+
+target_upskilling:
+  # Track skill gaps surfaced during job-fit audits; promote to `skills` (weight: 3) once verified via hands-on proof
+  - skill: "Target Skill or Certification"
+    priority: 5
+    status: "planned" # planned | in_progress | ready_to_promote
+    target_role_focus:
+      - "Primary Target Role Title"
+    free_resources:
+      - "Official Documentation / Free Interactive Tutorial / Open-Source Lab"
+    proof_artifact: "Planned project, lab, or certification milestone"
+
+open_source:
+  - id: "oss-01"
+    project: "Open-Source, Hackathon, or Capstone Project Name"
+    repository: "https://github.com/org/repo"
+    role: "Your Role"
+    timeframe: "YYYY – Present"
+    bullets:
+      - id: "oss-b1"
+        pillar: "Pillar Name"
+        priority: 5
+        role_focus:
+          - "Target Role 1"
+        tags:
+          - "Tag1"
+        behavioral_tags:
+          - "High Ownership"
+        metrics: "Measurable contribution or outcome"
+        text: "Action-oriented bullet under 28 words describing contribution and measurable impact."
+
+experience:
+  - id: "exp-current"
+    company: "Current Company, Research Lab, or Campus Organization"
+    location: "City, ST"
+    formal_hr_title: "Official Role Title"
+    functional_roles:
+      - "Acting or Cross-Team Functional Role"
+    start_date: "YYYY-MM"
+    end_date: "Present"
+    bullets:
+      - id: "exp1-01"
+        pillar: "Core Competency Pillar"
+        priority: 5
+        role_focus:
+          - "Target Role 1"
+        tags:
+          - "Keyword1"
+          - "Keyword2"
+        behavioral_tags:
+          - "Process Transformation"
+          - "High Ownership"
+        metrics: "Quantified before/after result"
+        text: "Action-oriented bullet under 28 words leading with impact and mechanism."
+
+education:
+  - degree: "Degree Name"
+    institution: "University or Institution"
+    location: "City, ST"
+    graduation_date: "YYYY-MM"
