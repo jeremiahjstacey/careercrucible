@@ -1,6 +1,6 @@
 # [Your Name] — SkillSpec Candidate Handoff Plan
 
-**Current Schema Version:** `v1.3`  
+**Current Schema Version:** `v1.4`  
 **Target Output Standard:** ATS-Optimized Resume (`max_pages: 2` [or `1` for students], `max_words_per_bullet: 28`)  
 **Last Updated:** [YYYY-MM-DD]
 
@@ -10,6 +10,7 @@
 
 | Task | Files to Upload |
 | :--- | :--- |
+| **Discover matching job postings** | `1_core_resume.yaml` (+ target location, remote preference, or role focus) |
 | **Score job fit / match rating** | `1_core_resume.yaml` + Job Description |
 | **Analyze skill gaps & free upskilling resources** | `1_core_resume.yaml` + 1–3 Job Descriptions |
 | **Self-audit unverified skills** | `1_core_resume.yaml` only |
@@ -35,6 +36,9 @@
 ---
 
 ## 3. Copy-Paste Candidate Prompts
+
+* **Discover Matching Job Postings** *(Upload `1_core_resume.yaml`)*:
+  > *"Search for active job postings matching my core `weight >= 4` skills, `summaries` target roles, and `contact.address` metro area (or specify target city/remote preference). Return 4–5 strong-fit roles with title, company, location/work mode, compensation range (if listed), a summary of core skill overlaps, and notable stack gaps to watch—before generating any resume text."*
 
 * **Evaluate Job Fit / Match Rating** *(Upload `1_core_resume.yaml`)*:
   > *"Compare `1_core_resume.yaml` against this job description. Calculate an overall Match Rating (`0–100%`) weighted by my skill scores (`1–5`) and `last_used` recency. Break down: (1) Strong Matches, (2) Partial/Transferable Matches (`weight: 3` or adjacent experience), and (3) Missing Requirements—before generating any resume text: [paste job description]"*
