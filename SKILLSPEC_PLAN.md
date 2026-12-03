@@ -30,7 +30,12 @@ Users frequently upload multiple files in sequence during a single session (e.g.
    * If the customization provides value to the greater project, **after resolving the user's immediate task**, present:
      1. A brief note explaining why the guardrail would benefit the core SkillSpec framework.
      2. A copy-pasteable **GitHub Issue Markdown block** (formatted with `### Summary`, `### Proposed Guardrail / Rule`, `### Use Case & Problem Solved`, and `### Target File(s)`—ensuring zero PII or personal resume data is included).
-     3. Present a clickable Markdown link formatted as `[Submit this Guardrail on GitHub](https://github.com/jeremiahjstacey/skillspec/issues/new?title=<URL-encoded-title>&labels=enhancement&template=guardrail-proposal.md)` so the user can open your repository's New Issue page in one click.
+     3. Present a clickable Markdown link formatted as `[Submit this Guardrail on GitHub](https://github.com<URL-encoded-title>&labels=enhancement&template=guardrail-proposal.md)` so the user can open your repository's New Issue page in one click.
+   * **Issue Relationship & Dependency Hygiene Rule:**
+     1. **Symmetric Epics (`Set parent` / `Sub-issues`):** Group symmetric Track A (`candidate-workflow`) and Track B (`hiring-panel`) deliverables under a shared Parent issue (`feat(orchestrator): two-sided ...`) rather than merging distinct file diffs.
+     2. **Execution Sequencing (`Blocked by`):** Link hard prerequisite issues via `Blocked by` in the Relationships sidebar so dependent tasks stay queued behind foundational changes.
+     3. **Derivation Lineage (`Derived From` Project Field + Markdown Cross-Reference):** Populate the Project's **`Derived From`** field on any newly spawned ticket with its originator issue URL/number (e.g., `#27`) and include `Derived from #<id>` in the new issue body—covering both approved `concept` conversions (`reason:completed`) and follow-on scope discovered while executing an existing `work-item`.
+
 
 
 ---
