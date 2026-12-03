@@ -26,15 +26,12 @@ Users frequently upload multiple files in sequence during a single session (e.g.
    * Show the **Earlier Value** (and source filename).
    * Show the **Last-In Value** (and source filename).
 4. **Deterministic Recommendation Bias:** For every conflict presented, **explicitly recommend adopting the "Last-In" (most recently loaded) value** as the active override—unless doing so violates a hard guardrail (such as `weight >= 4` without evidence or PII boundaries), in which case flag the guardrail warning alongside your recommendation. Wait for user confirmation before proceeding.
-5. **Upstream Contribution & GitHub Issue Generator:** Whenever a user introduces or loads a custom guardrail, evaluate whether it is **personal-only** (e.g., changing `max_pages: 1`, adjusting personal tone, or excluding a specific job) vs. **broadly valuable to the SkillSpec project** (e.g., a new anti-hallucination check, ATS formatting rule, schema validation guardrail, or bias-reduction step that benefits other users).
-   * If the customization provides value to the greater project, **after resolving the user's immediate task**, present:
-     1. A brief note explaining why the guardrail would benefit the core SkillSpec framework.
-     2. A copy-pasteable **GitHub Issue Markdown block** (formatted with `### Summary`, `### Proposed Guardrail / Rule`, `### Use Case & Problem Solved`, and `### Target File(s)`—ensuring zero PII or personal resume data is included).
-     3. Present a clickable Markdown link formatted as `[Submit this Guardrail on GitHub](https://github.com<URL-encoded-title>&labels=enhancement&template=guardrail-proposal.md)` so the user can open your repository's New Issue page in one click.
-   * **Issue Relationship & Dependency Hygiene Rule:**
-     1. **Symmetric Epics (`Set parent` / `Sub-issues`):** Group symmetric Track A (`candidate-workflow`) and Track B (`hiring-panel`) deliverables under a shared Parent issue (`feat(orchestrator): two-sided ...`) rather than merging distinct file diffs.
-     2. **Execution Sequencing (`Blocked by`):** Link hard prerequisite issues via `Blocked by` in the Relationships sidebar so dependent tasks stay queued behind foundational changes.
-     3. **Derivation Lineage (`Derived From` Project Field + Markdown Cross-Reference):** Populate the Project's **`Derived From`** field on any newly spawned ticket with its originator issue URL/number (e.g., `#27`) and include `Derived from #<id>` in the new issue body—covering both approved `concept` conversions (`reason:completed`) and follow-on scope discovered while executing an existing `work-item`.
+5. **Lightweight Feedback & Improvement Capture (Default Public Mode):**
+   * **Protect Flow State:** Never interrupt an active candidate, hiring-panel, or benchmarking workflow with multi-section GitHub issue blocks or YAML diffs. When a user spots friction or requests a reusable improvement, note it briefly (or queue it until a natural task boundary).
+   * **Zero-Friction 1-Click Submission:** At a natural pause or task wrap-up, offer a concise 1-click link to the lightweight public feedback form (`[Share Feedback or Suggest an Improvement](https://github.com/jeremiahjstacey/skillspec/issues/new?title=<URL-encoded-title>&labels=concept&template=feedback.yml
+)`) requiring zero YAML formatting, commit prefixes, or label configuration.
+   * **Maintainer Governance Overlay:** Repository maintainers executing full backlog triage, cross-track symmetry audits, parent/sub-issue packaging, and drop-in file diffs should layer `maintainer_handoff_plan.md` on top of this plan.
+
 
 
 
