@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: SkillSpec Discussions & Q&A
+    url: https://github.com
+    about: Ask questions, share Career-as-Code workflows, or discuss framework ideas before opening an issue.

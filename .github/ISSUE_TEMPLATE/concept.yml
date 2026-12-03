@@ -1,0 +1,48 @@
+name: Concept or Exploratory Idea
+description: Capture an early architectural concept or workflow idea before committing it to implementation.
+title: "concept(<scope>): "
+labels: ["concept"]
+body:
+  - type: checkboxes
+    id: areas
+    attributes:
+      label: Potential Feature Areas
+      options:
+        - label: "`orchestrator`"
+        - label: "`guardrails`"
+        - label: "`candidate-workflow`"
+        - label: "`hiring-panel`"
+        - label: "`upskilling`"
+        - label: "`interview-prep`"
+        - label: "`benchmarking-docs`"
+        - label: "`repo-ops`"
+  - type: textarea
+    id: summary
+    attributes:
+      label: Concept Summary & Expected Value
+      description: What problem or opportunity does this concept explore, and how does it help both sides?
+    validations:
+      required: true
+  - type: textarea
+    id: tradeoffs
+    attributes:
+      label: Expected Value & Trade-Offs
+      description: What value would this add, and what adoption or maintenance trade-offs should be weighed?
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: |
+        ### Repository Workflow
+        * **Stage:** Track this issue under Project Status **`Concept`** while evaluating trade-offs and design details.
+        * **Reject:** If declined, close as **Not Planned** (`reason:"not planned"`) while keeping the `concept` label for funnel metrics.
+        * **Approve & Convert:** When approved, close as **Completed** (`reason:completed`), spawn a linked **`work-item.yml`** issue carrying forward the refined design and ready-to-apply diffs, and link the two via the right-hand **Relationships** sidebar (**Sub-issues / Tracked by**). *(Any `Completed` concept without a linked work item remains queued for conversion.)*
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Symmetry & OPSEC Check
+      options:
+        - label: Confirmed zero personal PII or confidential employer details are included.
+          required: true
+        - label: Considered Cross-Track Symmetry across Track A and Track B.
+          required: true

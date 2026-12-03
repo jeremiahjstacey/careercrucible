@@ -1,0 +1,47 @@
+name: SkillSpec Work Item (Feature, Guardrail, Schema, or Repo Ops)
+description: Propose a symmetric or single-track feature, guardrail, schema field, or repo-ops update.
+title: "feat(<scope>): "
+body:
+  - type: checkboxes
+    id: areas
+    attributes:
+      label: Impacted Feature Areas (Select all that apply — apply matching GitHub labels)
+      options:
+        - label: "`orchestrator` — Session routing, conflict resolution, and issue generation"
+        - label: "`guardrails` — Anti-hallucination, OPSEC, tone, and data validation rules"
+        - label: "`candidate-workflow` — Track A resume, job-fit, and career workflows"
+        - label: "`hiring-panel` — Track B blind evaluation, rubrics, and panel calibration"
+        - label: "`upskilling` — Skill gap analysis and time-boxed study syllabi"
+        - label: "`interview-prep` — Two-sided candidate drills and panel interview prep"
+        - label: "`benchmarking-docs` — Track C benchmarking, guides, and root docs"
+        - label: "`repo-ops` — Repository plumbing: templates, labels, project workflows, and CI checks"
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: Concise overview of the change and why it belongs in core SkillSpec.
+    validations:
+      required: true
+  - type: textarea
+    id: rule_or_design
+    attributes:
+      label: Proposed Guardrail / Design Specification
+      description: Exact rule text, behavioral spec, or symmetric Track A + Track B design.
+    validations:
+      required: true
+  - type: textarea
+    id: snippets
+    attributes:
+      label: Target File(s) & Ready-to-Apply Snippets
+      description: Drop-in Markdown or YAML diffs for all affected files (zero PII).
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Cross-Track Symmetry & OPSEC Verification
+      options:
+        - label: Confirmed zero personal PII, contact info, or restricted employer/program details are included.
+          required: true
+        - label: Audited Cross-Track Symmetry (combined Track A + Track B counterparts into this single task where grounded, without forcing artificial mirrors).
+          required: true
