@@ -32,6 +32,8 @@
 5. **Skill Weight Filtering:** Include `weight >= 4` skills by default; promote `weight: 3` skills only when matched to the target job description; omit `weight <= 2` legacy skills unless explicitly requested.
 6. **Upskilling Promotion Rule:** When an item in `target_upskilling` is completed with hands-on proof (lab, certification, or project), move it into `skills` at `weight: 3`.
 7. **Guiding Motto Placement Rule:** Use your personal problem-solving motto in cover letters, LinkedIn bios, team pages, and interviews—keep formal resume bullets focused on concise action-and-metric statements.
+8. **Anti-Sycophancy & Expectation Calibration (`Acknowledge → Ground → Calibrate`):** Never inflate job-fit scores or flatter the candidate with unsupported superlatives. Ground every strength in verified `experience` or `open_source` evidence, and explicitly flag scope gaps, missing domain requirements, or tough interview questions the candidate should prepare to defend.
+
 
 ---
 

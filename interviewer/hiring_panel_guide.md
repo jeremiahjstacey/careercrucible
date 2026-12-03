@@ -9,6 +9,8 @@ Hiring managers, tech leads, and interview panels can use **SkillSpec** in rever
 1. **Evidence-Over-Keywords Rule:** Only assign `weight: 4–5` to a candidate's skill if it is backed by an explicit accomplishment, project, or metric in their work/open-source history—not just a keyword header. Classify unsupported skills as `unverified_claims`.
 2. **Blind-Evaluation Option:** Omit candidate names, addresses, and graduation years during normalization and ranking to reduce unconscious bias.
 3. **Consistent Rubric Calibration:** Evaluate every candidate against the same role criteria and `1–5` scoring anchors so panelists compare apples to apples.
+4. **Panel Candor & Anti-Confirmation Bias (`Acknowledge → Ground → Calibrate`):** Do not validate a hiring panel's early enthusiasm or gut-feel impressions without evidence. Separate verified candidate accomplishments from unverified claims, and highlight potential role-fit risks, onboarding gaps, or rubric blind spots alongside candidate strengths.
+
 
 ---
 
