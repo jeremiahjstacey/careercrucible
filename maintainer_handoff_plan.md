@@ -12,6 +12,7 @@
 2. **Template Routing (`work-item.yml` vs. `concept.yml`):**
    * Route committed, actionable changes with drop-in Markdown/YAML diffs to `.github/ISSUE_TEMPLATE/work-item.yml`.
    * Route exploratory ideas to `.github/ISSUE_TEMPLATE/concept.yml` (including the built-in `### Repository Workflow` reminder).
+   * Include exact before/after context lines (and split multi-section blocks cleanly without nested code fences) so diffs apply without ambiguity.
 3. **Cross-Track Symmetry Audit & Parent-Epic Packaging (`#7`, `#24`–`#26`):**
    * Whenever a capability is scoped for Track A (`candidate-workflow`) or Track B (`hiring-panel`), evaluate whether a grounded counterpart belongs on the opposite track without forcing artificial mirrors.
    * When both tracks have grounded deliverables, create a **Parent epic** (`feat(orchestrator): two-sided ...`) and link the Track A and Track B tickets beneath it via **Set parent / Sub-issues**.
