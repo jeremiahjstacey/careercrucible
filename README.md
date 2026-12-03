@@ -58,7 +58,7 @@ skillspec/
 
 Because **SkillSpec** decouples structured capability data from generated views, the same YAML files support several organizational and exploratory workflows:
 
-* **Beyond Job Hunting (`docs/beyond-job-hunting.md`)** — Performance reviews & promotion packets, *"How to Work With Me"* team onboarding bios, team skill-matrix & bus-factor audits, calibrating job requisitions, and **role evolution / ground-truth job description audits**.
+* **[Beyond Job Hunting (`docs/beyond-job-hunting.md`)]** — Performance reviews & promotion packets, *"How to Work With Me"* team onboarding bios, team skill-matrix & bus-factor audits, calibrating job requisitions, and **role evolution / ground-truth job description audits**.
 * **[Zero-PII Market Benchmarking (`docs/market-benchmarking.md`)](docs/market-benchmarking.md)** — Explore industry demand and build a weighted `market_benchmark.yaml` from public job postings without uploading personal information.
 * **[Air-Gapped & Intranet Deployments (`docs/air-gapped-deployments.md`)](docs/air-gapped-deployments.md)** — Tips for running **SkillSpec** on restricted corporate networks, offline local LLMs, and high-OPSEC environments.
 
