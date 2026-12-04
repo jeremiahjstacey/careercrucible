@@ -64,3 +64,7 @@
 
 * **Role-Specific & Gap-Targeted Interview Prep** *(Upload File 1, File 2, and Job Description)*:
   > *"Compare `1_core_resume.yaml` and `2_leadership_and_star.yaml` against this job description and generate a tailored interview prep guide with: (1) 4 deep-dive technical/behavioral questions probing my strongest matched skills (`weight >= 4`) mapped to my STAR stories, (2) 3 likely 'curveball' questions targeting my skill gaps or `weight: 3` areas—with coaching on how to bridge them honestly using transferable experience or active `target_upskilling` work, and (3) 3 strategic questions I should ask the interviewer: [paste job description]"*
+
+* **Live Behavioral Capture & Competency Consolidation** *(Upload File 1, File 2, and File 3 at session wrap-up)*:
+  > *"Review the authentic problem-solving, risk-triage, and communication patterns I demonstrated during this session (framed in domain-agnostic, zero-PII terms). Deduplicate them against my existing `core_competencies`, `behavioral_tag_definitions`, and `what_i_bring` entries, and propose clean YAML diffs to consolidate net-new behavioral strengths."*
+
