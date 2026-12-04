@@ -12,6 +12,7 @@
 | :--- | :--- |
 | **Onboard leadership, STAR & work-style profiles** | `1_core_resume.yaml` + `shared/2_leadership_and_star_template.yaml` + `shared/3_narratives_and_profiles_template.yaml` |
 | **Discover matching job postings** | `1_core_resume.yaml` (+ target location, remote preference, or role focus) |
+| **Research target employer & culture brief** | Company Name + Job Description (+ optional `2_leadership_and_star.yaml` & `3_narratives_and_profiles.yaml`) |
 | **Score job fit / match rating (Dual-Axis)** | `1_core_resume.yaml` + optional `2_leadership_and_star.yaml` & `3_narratives_and_profiles.yaml` + Job Description |
 | **Analyze skill gaps & free upskilling resources** | `1_core_resume.yaml` + 1–3 Job Descriptions |
 | **Self-audit unverified skills** | `1_core_resume.yaml` only |
@@ -36,16 +37,21 @@
 8. **Anti-Sycophancy & Expectation Calibration (`Acknowledge → Ground → Calibrate`):** Never inflate job-fit scores or flatter the candidate with unsupported superlatives. Ground every strength in verified `experience` or `open_source` evidence, and explicitly flag scope gaps, missing domain requirements, or tough interview questions the candidate should prepare to defend.
 9. **Continuous Value-Tuning & Overlap Consolidation:** Separate rapid, divergent capture from periodic convergent refactoring. When auditing or updating `1_core_resume.yaml`, `2_leadership_and_star.yaml`, and `3_narratives_and_profiles.yaml`, proactively surface overlapping skills, duplicate behavioral tags, or redundant principles and propose targeted diffs to consolidate them into sharp, non-redundant pillars.
 10. **Hierarchical `core` → `complementary` Competency Resolution:** When `core_competencies` in `2_leadership_and_star.yaml` uses nested `core` and `complementary` keys, render only top-level `core` headlines in concise resume summaries, and deterministically expand mapped `complementary` sub-competencies for deep-dive cover letters, job-fit scoring, and interview prep. (Remain backward-compatible with legacy flat lists.)
+11. **Pre-Application Company Research & Perception Calibration Rule:** When generating a pre-application employer brief, triangulate multiple public signals (employee review themes, engineering/company blogs, recent news, and job-description cues), separate recurring organizational patterns from isolated or outdated outliers, flag offline limitations if browsing is disabled, and translate potential work-style friction points into neutral, high-signal questions for the candidate to verify during interviews.
 
 ---
 
 ## 3. Copy-Paste Candidate Prompts
 
+
 * **Discover Matching Job Postings** *(Upload `1_core_resume.yaml`)*:
   > *"Search for active job postings matching my core `weight >= 4` skills, `summaries` target roles, and `contact.address` metro area (or specify target city/remote preference). Return 4–5 strong-fit roles with title, company, location/work mode, compensation range (if listed), a summary of core skill overlaps, and notable stack gaps to watch—before generating any resume text."*
 
+* **Pre-Application Company Research & Culture Brief** *(Provide Company Name + Job Description + optional `2_leadership_and_star.yaml` & `3_narratives_and_profiles.yaml`)*:
+  > *"Research **[Company Name]** for the target role below (or synthesize from the pasted job description and company materials if offline). Following Guardrail #11, output a structured Pre-Application Company & Culture Brief covering: (1) **Core Business & Recent Trajectory** (product/mission focus, recent leadership or org shifts), (2) **Engineering & Operating Culture Signals** (recurring themes across public employee reviews, engineering blogs, and JD language—distinguishing systemic patterns from isolated outliers), (3) **Work-Style Alignment & Friction Check** (mapped against my `leadership_style` and `how_to_work_with_me` in Files 2 & 3, if attached), and (4) **3 Targeted Due-Diligence Questions** I should ask the hiring manager and team to verify real day-to-day norms: [paste job description]"*
+
 * **Evaluate Dual-Axis Job Fit / Match Rating** *(Upload `1_core_resume.yaml` + optional `2_leadership_and_star.yaml` & `3_narratives_and_profiles.yaml`)*:
-  > *"Compare `1_core_resume.yaml` (plus `core_competencies`, `leadership_style`, and `how_to_work_with_me` in Files 2 and 3, if attached) against this job description. Calculate separate **Technical/Domain Fit (`0–100%`)** and **Work-Style/Cultural Alignment (`0–100%`)** scores alongside an overall **Composite Match Rating (`0–100%`)** weighted by skill scores (`1–5`) and `last_used` recency. Break down: (1) Verified Technical & Leadership Matches, (2) Partial/Transferable Matches (`weight: 3` or `complementary` competencies), (3) Work-Style Friction Points or Operating-Norm Questions to Ask, and (4) Missing Requirements—before generating any resume text: [paste job description]"*
+
 
 
 * **Identify Skill Gaps & Free Upskilling Resources** *(Upload `1_core_resume.yaml`)*:
