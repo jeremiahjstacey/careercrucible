@@ -31,3 +31,12 @@ behavioral_tag_definitions:
   # Example:
   # High Ownership: "Taking end-to-end responsibility for complex problems, stability, and delivery outcomes."
   Behavioral Tag Name: "Concise definition of how this trait or habit shows up in your work."
+
+star_proof_points:
+  - id: "star-01"
+    related_bullets:
+      - "exp1-01"
+    behavioral_tags:
+      - "Behavioral Tag Name"
+    story: "Situation, Task, Action, and measurable Result (STAR) story demonstrating how you solved a high-stakes problem."
+
