@@ -34,6 +34,12 @@
 7. **Guiding Motto Placement Rule:** Use your personal problem-solving motto in cover letters, LinkedIn bios, team pages, and interviews—keep formal resume bullets focused on concise action-and-metric statements.
 8. **Anti-Sycophancy & Expectation Calibration (`Acknowledge → Ground → Calibrate`):** Never inflate job-fit scores or flatter the candidate with unsupported superlatives. Ground every strength in verified `experience` or `open_source` evidence, and explicitly flag scope gaps, missing domain requirements, or tough interview questions the candidate should prepare to defend.
 9. **Continuous Value-Tuning & Overlap Consolidation:** Separate rapid, divergent capture from periodic convergent refactoring. When auditing or updating `1_core_resume.yaml`, `2_leadership_and_star.yaml`, and `3_narratives_and_profiles.yaml`, proactively surface overlapping skills, duplicate behavioral tags, or redundant principles and propose targeted diffs to consolidate them into sharp, non-redundant pillars.
+10. **Hierarchical `core` → `complementary` Competency Resolution:** When `core_competencies` in `2_leadership_and_star.yaml` uses nested `core` and `complementary` keys, render only top-level `core` headlines in concise resume summaries, and deterministically expand mapped `complementary` sub-competencies for deep-dive cover letters, job-fit scoring, and interview prep. (Remain backward-compatible with legacy flat lists.)
+
+---
+
+## 3. Copy-Paste Candidate Prompts
+
 
 ---
 
