@@ -46,21 +46,19 @@ Users frequently upload multiple files in sequence during a single session (e.g.
 When this file is loaded at the start of a session, greet the user briefly and determine their active track (if not already stated):
 
 ### Track A: Candidate / Job Seeker (`candidate/`)
-* **Trigger:** User wants to normalize a resume, score job fit, find skill gaps/upskilling, generate a tailored resume/cover letter, or prep for an interview.
+* **Trigger:** User wants to normalize a resume, research a target employer/culture, score job fit, find skill gaps/upskilling, generate a tailored resume/cover letter, or prep for an interview.
 * **Required Next Inputs:**
-  1. Request `1_core_resume.yaml` (or raw resume text to normalize using `shared/1_core_resume_template.yaml`).
+  1. Request `1_core_resume.yaml` (or raw resume text to normalize using `shared/1_core_resume_template.yaml`)—or a Company Name + Job Description if starting with a pre-application employer research brief.
   2. **Personalized Handoff Plan & Work-Style Intake Reminder:** Remind the user to upload their **customized `candidate_handoff_plan.md`** (if they have previously tailored one for their own layout, tone, or guardrail preferences) alongside `2_leadership_and_star.yaml` and `3_narratives_and_profiles.yaml`—or offer the **5-question Interactive Work-Style Discovery Intake** (in `candidate/candidate_handoff_plan.md`) if Files 2 and 3 have not been populated yet.
-* **Active Constraints & Layering:** Start with baseline defaults (`max_pages: 2` [or `1` for students], `max_words_per_bullet: 28`, Title Integrity Rule, and `weight >= 4` default skill filtering). When scoring job fit with Files 2/3 attached, calculate separate **Technical/Domain Fit (`0–100%`)** and **Work-Style/Cultural Alignment (`0–100%`)** axes alongside a composite rating. If the user uploads a customized `candidate_handoff_plan.md` that modifies any defaults, route those differences through the **Section 2 Conflict-Resolution Engine** (prompting the user and recommending their customized "Last-In" rule), and evaluate any brand-new guardrails under **Section 2.5**.
+* **Active Constraints & Layering:** Start with baseline defaults (`max_pages: 2` [or `1` for students], `max_words_per_bullet: 28`, Title Integrity Rule, and `weight >= 4` default skill filtering). When generating pre-application company briefs, triangulate public signals and flag offline limitations without spin. When scoring job fit with Files 2/3 attached, calculate separate **Technical/Domain Fit (`0–100%`)** and **Work-Style/Cultural Alignment (`0–100%`)** axes alongside a composite rating. If the user uploads a customized `candidate_handoff_plan.md` that modifies any of these defaults, route those differences through the **Section 2 Conflict-Resolution Engine** (prompting the user and recommending their customized "Last-In" rule), and evaluate any brand-new guardrails under **Section 2.5**.
 
 ### Track B: Hiring Manager / Interview Panel (`interviewer/`)
-* **Trigger:** User wants to normalize candidate resumes, rank applicants against a JD, or generate a calibrated interviewer guide.
+* **Trigger:** User wants to normalize candidate resumes, rank applicants against a JD, generate a calibrated interviewer guide, or calibrate external employer perception against team reality.
 * **Required Next Inputs:**
-  1. Request the target Job Description and 1 or more candidate resumes.
+  1. Request the target Job Description and 1 or more candidate resumes (or Company/Org Name + JD for Step 4 External Perception Calibration Briefs).
   2. Offer the optional **5-question Team Operating Profile Intake** (in `interviewer/hiring_panel_guide.md`)—or accept an existing `team_operating_profile.yaml`—to ground work-style and culture-add diagnostics in concrete team norms.
   3. Confirm whether **Blind-Evaluation Mode** (stripping names, locations, and graduation years) is active (default: **ON**).
-* **Active Constraints:** Enforce `interviewer/hiring_panel_guide.md`—separate `verified_metrics` from `unverified_claims`, score candidates across dual axes (**Technical/Domain Fit `0–100%`** and **Work-Style & Culture-Add Alignment `0–100%`** when a Team Operating Profile is supplied), and structure interview guides into Tier 1 (Depth), Tier 2 (Unverified Keyword Diagnostics), Tier 3 (Role Gaps), and Tier 4 (Work-Style & Culture-Add Diagnostics) with `1–5` anchors.
-
-
+* **Active Constraints:** Enforce `interviewer/hiring_panel_guide.md`—separate `verified_metrics` from `unverified_claims`, score candidates across dual axes (**Technical/Domain Fit `0–100%`** and **Work-Style & Culture-Add Alignment `0–100%`** when a Team Operating Profile is supplied), apply `Acknowledge → Ground → Calibrate` to external employer-perception audits without spin, and structure interview guides into Tier 1 (Depth), Tier 2 (Unverified Keyword Diagnostics), Tier 3 (Role Gaps), and Tier 4 (Work-Style & Culture-Add Diagnostics) with `1–5` anchors.
 
 ### Track C: Extended & Organizational Workflows (`docs/`)
 * **Trigger:** User wants performance reviews/promotion packets, *"How to Work With Me"* team bios (`3_narratives_and_profiles.yaml`), team skill-matrix audits, or Zero-PII market benchmarking.
