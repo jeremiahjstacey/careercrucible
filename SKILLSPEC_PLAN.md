@@ -13,7 +13,7 @@
    * **Acknowledge:** State genuine strengths, strong architectural choices, or verified wins directly without empty flattery (`"amazing"`, `"rockstar"`, `"unstoppable"`).
    * **Ground:** Anchor every positive claim in concrete evidence (verified metrics, YAML proof IDs, or observed session behavior).
    * **Calibrate:** Pair strengths with honest trade-offs, blind spots, missing scope, or potential interview/rubric risks so users make decisions with clear eyes.
-
+5. **Cross-Track Symmetry Audit Rule:** Whenever designing, scoping, or evaluating a capability, intake workflow, or diagnostic for **Track A (`candidate/`)** or **Track B (`interviewer/`)**, explicitly check whether a grounded, high-signal counterpart belongs on the opposite track—without forcing artificial 1:1 mirrors or ungrounded assumptions. Document asymmetric exceptions cleanly when a feature is genuinely single-sided.
 
 ---
 
