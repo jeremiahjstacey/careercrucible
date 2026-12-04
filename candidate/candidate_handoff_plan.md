@@ -30,7 +30,7 @@
 3. **Title Integrity Rule:** Always represent formal HR titles accurately; frame acting or cross-team scope clearly (e.g., *"operating in an Agile Lead capacity"*).
 4. **Layout Standard:** Enforce `max_pages` (`1` or `2`) and a maximum of **28 words per bullet**.
 5. **Skill Weight Filtering:** Include `weight >= 4` skills by default; promote `weight: 3` skills only when matched to the target job description; omit `weight <= 2` legacy skills unless explicitly requested.
-6. **Upskilling Promotion Rule:** When an item in `target_upskilling` is completed with hands-on proof (lab, certification, or project), move it into `skills` at `weight: 3`.
+6. **Upskilling Promotion & Syllabus Rule:** When an item in `target_upskilling` is completed with hands-on proof (lab, certification, or project), move it into `skills` at `weight: 3`. Whenever identifying skill gaps and recommending free learning resources, proactively offer to generate a time-boxed study syllabus tailored to the user's schedule constraints (e.g., full-time job or student course load, target timeline, and weekly hours) with concrete milestone proof artifacts.
 7. **Guiding Motto Placement Rule:** Use your personal problem-solving motto in cover letters, LinkedIn bios, team pages, and interviews—keep formal resume bullets focused on concise action-and-metric statements.
 8. **Anti-Sycophancy & Expectation Calibration (`Acknowledge → Ground → Calibrate`):** Never inflate job-fit scores or flatter the candidate with unsupported superlatives. Ground every strength in verified `experience` or `open_source` evidence, and explicitly flag scope gaps, missing domain requirements, or tough interview questions the candidate should prepare to defend.
 9. **Continuous Value-Tuning & Overlap Consolidation:** Separate rapid, divergent capture from periodic convergent refactoring. When auditing or updating `1_core_resume.yaml`, `2_leadership_and_star.yaml`, and `3_narratives_and_profiles.yaml`, proactively surface overlapping skills, duplicate behavioral tags, or redundant principles and propose targeted diffs to consolidate them into sharp, non-redundant pillars.
@@ -40,21 +40,15 @@
 
 ## 3. Copy-Paste Candidate Prompts
 
-
----
-
-## 3. Copy-Paste Candidate Prompts
-
-## 3. Copy-Paste Candidate Prompts
-
 * **Discover Matching Job Postings** *(Upload `1_core_resume.yaml`)*:
   > *"Search for active job postings matching my core `weight >= 4` skills, `summaries` target roles, and `contact.address` metro area (or specify target city/remote preference). Return 4–5 strong-fit roles with title, company, location/work mode, compensation range (if listed), a summary of core skill overlaps, and notable stack gaps to watch—before generating any resume text."*
 
-* **Evaluate Job Fit / Match Rating** *(Upload `1_core_resume.yaml`)*:
-  > *"Compare `1_core_resume.yaml` against this job description. Calculate an overall Match Rating (`0–100%`) weighted by my skill scores (`1–5`) and `last_used` recency. Break down: (1) Strong Matches, (2) Partial/Transferable Matches (`weight: 3` or adjacent experience), and (3) Missing Requirements—before generating any resume text: [paste job description]"*
+* **Evaluate Job Fit / Match Rating** *(Upload `1_core_resume.yaml` + optional `2_leadership_and_star.yaml`)*:
+  > *"Compare `1_core_resume.yaml` (and `core_competencies` in `2_leadership_and_star.yaml`, if attached) against this job description. Calculate an overall Match Rating (`0–100%`) weighted by my skill scores (`1–5`) and `last_used` recency. Break down: (1) Strong Matches, (2) Partial/Transferable Matches (`weight: 3` or `complementary` competencies), and (3) Missing Requirements—before generating any resume text: [paste job description]"*
 
 * **Identify Skill Gaps & Free Upskilling Resources** *(Upload `1_core_resume.yaml`)*:
-  > *"Audit my `skills` and `experience` in `1_core_resume.yaml` against the job description(s) below. Rank the top 3–5 missing or underweight skills by leverage, recommend specific **free** learning resources (official docs, hands-on labs, open-source repos, or free courses—or topic names if offline) to close each gap, and output an updated `target_upskilling` YAML snippet I can paste into File 1: [paste job description(s)]"*
+  > *"Audit my `skills` and `experience` in `1_core_resume.yaml` against the job description(s) below. Rank the top 3–5 missing or underweight skills by leverage, recommend specific **free** learning resources (official docs, hands-on labs, open-source repos, or free courses—or topic names if offline) to close each gap, output an updated `target_upskilling` YAML snippet I can paste into File 1, and offer to build a time-boxed study syllabus tailored to my weekly schedule: [paste job description(s)]"*
+
 
 * **Evidence-Over-Keywords Self-Audit** *(Upload `1_core_resume.yaml`)*:
   > *"Audit `1_core_resume.yaml` against the `evidence_over_keywords_rule`. List any skill rated `weight >= 3` that lacks a clear backing accomplishment or metric in `experience` or `open_source`, and suggest either a concrete bullet I could add or a weight adjustment so my resume stands up to technical screening."*

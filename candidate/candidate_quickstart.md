@@ -18,7 +18,7 @@ Welcome to **SkillSpec**! Instead of maintaining static Word documents that you 
 ### Step 1: Populate File 1 (`1_core_resume_template.yaml`)
 Open an AI chat, upload **`shared/1_core_resume_template.yaml`** plus your **current resume** (or rough project/coursework notes), and run:
 
-> *"Using the structure and rules in `1_core_resume_template.yaml`, extract my career history, skills, and achievements into a populated `1_core_resume-v1.yaml` file. Assign priority scores (1–5) to bullets, weight my skills (1–5) following the `evidence_over_keywords_rule`, keep every bullet under 28 words, and export the completed YAML file."*
+> *"Using the structure and rules in `1_core_resume_template.yaml`, extract my career history, skills, and achievements into a populated `1_core_resume.yaml` file. Assign priority scores (1–5) to bullets, weight my skills (1–5) following the `evidence_over_keywords_rule`, keep every bullet under 28 words, and export the completed YAML file."*
 
 ### Step 2: Populate File 2 (`2_leadership_and_star_template.yaml`)
 Upload **`shared/2_leadership_and_star_template.yaml`** alongside your populated File 1 and ask the AI to draft 4–6 STAR proof points and your collaboration philosophy.
@@ -31,9 +31,10 @@ Save a copy of **`candidate/candidate_handoff_plan.md`** with your own guardrail
 ## 3. Core Workflows to Try Right Away
 Use the full copy-paste prompts inside **`candidate/candidate_handoff_plan.md`**:
 
-1. **Check Your Job Match Rating:** Upload `1_core_resume-v1.yaml` + a job description to see an objective fit score (`0–100%`) before writing a resume.
-2. **Find Skill Gaps & Free Courses:** Paste 1–3 target job descriptions with `1_core_resume-v1.yaml` to get a ranked upskilling roadmap with free learning resources.
+1. **Check Your Job Match Rating:** Upload `1_core_resume.yaml` + a job description to see an objective fit score (`0–100%`) before writing a resume.
+2. **Find Skill Gaps & Free Courses:** Paste 1–3 target job descriptions with `1_core_resume.yaml` to get a ranked upskilling roadmap with free learning resources—plus an optional, schedule-aware study syllabus tailored to your work or class hours.
 3. **Self-Audit Unverified Skills:** Run the **Evidence-Over-Keywords Self-Audit** to catch skills rated `weight >= 3` that lack a backing metric bullet.
+
 4. **Generate a Tailored Resume & Cover Letter:** Upload File 1 + File 2 + `candidate_handoff_plan.md` and ask for tailored `.docx` application files.
 5. **Simulate a Role-Specific Interview:** Upload File 1 + File 2 alongside a job description to practice both your strongest STAR stories and tough questions about your skill gaps.
 
