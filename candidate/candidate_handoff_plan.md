@@ -12,7 +12,7 @@
 | :--- | :--- |
 | **Onboard leadership, STAR & work-style profiles** | `1_core_resume.yaml` + `shared/2_leadership_and_star_template.yaml` + `shared/3_narratives_and_profiles_template.yaml` |
 | **Discover matching job postings** | `1_core_resume.yaml` (+ target location, remote preference, or role focus) |
-| **Score job fit / match rating** | `1_core_resume.yaml` + Job Description |
+| **Score job fit / match rating (Dual-Axis)** | `1_core_resume.yaml` + optional `2_leadership_and_star.yaml` & `3_narratives_and_profiles.yaml` + Job Description |
 | **Analyze skill gaps & free upskilling resources** | `1_core_resume.yaml` + 1–3 Job Descriptions |
 | **Self-audit unverified skills** | `1_core_resume.yaml` only |
 | **Tailor a resume** | `1_core_resume.yaml` + This Handoff Plan |
@@ -44,8 +44,9 @@
 * **Discover Matching Job Postings** *(Upload `1_core_resume.yaml`)*:
   > *"Search for active job postings matching my core `weight >= 4` skills, `summaries` target roles, and `contact.address` metro area (or specify target city/remote preference). Return 4–5 strong-fit roles with title, company, location/work mode, compensation range (if listed), a summary of core skill overlaps, and notable stack gaps to watch—before generating any resume text."*
 
-* **Evaluate Job Fit / Match Rating** *(Upload `1_core_resume.yaml` + optional `2_leadership_and_star.yaml`)*:
-  > *"Compare `1_core_resume.yaml` (and `core_competencies` in `2_leadership_and_star.yaml`, if attached) against this job description. Calculate an overall Match Rating (`0–100%`) weighted by my skill scores (`1–5`) and `last_used` recency. Break down: (1) Strong Matches, (2) Partial/Transferable Matches (`weight: 3` or `complementary` competencies), and (3) Missing Requirements—before generating any resume text: [paste job description]"*
+* **Evaluate Dual-Axis Job Fit / Match Rating** *(Upload `1_core_resume.yaml` + optional `2_leadership_and_star.yaml` & `3_narratives_and_profiles.yaml`)*:
+  > *"Compare `1_core_resume.yaml` (plus `core_competencies`, `leadership_style`, and `how_to_work_with_me` in Files 2 and 3, if attached) against this job description. Calculate separate **Technical/Domain Fit (`0–100%`)** and **Work-Style/Cultural Alignment (`0–100%`)** scores alongside an overall **Composite Match Rating (`0–100%`)** weighted by skill scores (`1–5`) and `last_used` recency. Break down: (1) Verified Technical & Leadership Matches, (2) Partial/Transferable Matches (`weight: 3` or `complementary` competencies), (3) Work-Style Friction Points or Operating-Norm Questions to Ask, and (4) Missing Requirements—before generating any resume text: [paste job description]"*
+
 
 * **Identify Skill Gaps & Free Upskilling Resources** *(Upload `1_core_resume.yaml`)*:
   > *"Audit my `skills` and `experience` in `1_core_resume.yaml` against the job description(s) below. Rank the top 3–5 missing or underweight skills by leverage, recommend specific **free** learning resources (official docs, hands-on labs, open-source repos, or free courses—or topic names if offline) to close each gap, output an updated `target_upskilling` YAML snippet I can paste into File 1, and offer to build a time-boxed study syllabus tailored to my weekly schedule: [paste job description(s)]"*
