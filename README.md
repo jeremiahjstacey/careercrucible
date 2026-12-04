@@ -8,9 +8,12 @@ A lightweight, zero-install, **LLM-native YAML framework** that turns unstructur
 
 **SkillSpec** separates structured career data (`shared/`) from the workflows that consume it:
 
-> **Quick Start in Any LLM:** Upload [`SKILLSPEC_PLAN.md`](SKILLSPEC_PLAN.md) at the start of any fresh chat session to automatically route your track, enforce universal guardrails, and safely layer multiple YAML or custom plan files with deterministic conflict prompts.
+> **Quick Start in Any LLM or Coding Agent:**
+> * **Web Chat (ChatGPT, Gemini, Claude):** Upload [`SKILLSPEC_PLAN.md`](SKILLSPEC_PLAN.md) at the start of a fresh session to route your track, enforce universal guardrails, and safely layer multiple YAML or custom plan files.
+> * **Agentic & IDE Environments (Claude Code, Codex, Cursor, Copilot):** Root entry points [`SKILL.md`](SKILL.md), [`AGENTS.md`](AGENTS.md), and [`CLAUDE.md`](CLAUDE.md) auto-boot the orchestrator immediately when opening the repository.
 
 * **For Job Seekers & Students (`candidate/`)** — Normalize your work or academic history into weighted YAML (`1–5`), score job fit, spot skill gaps, discover free upskilling resources, tailor `.docx` resumes, and simulate gap-targeted interviews.
+
   * Start here: [`candidate/candidate_quickstart.md`](candidate/candidate_quickstart.md) | [`candidate/candidate_handoff_plan.md`](candidate/candidate_handoff_plan.md)
 * **For Hiring Managers & Interview Panels (`interviewer/`)** — Normalize incoming candidate resumes into a consistent schema, rank candidates objectively using an **Evidence-Over-Keywords** guardrail, and generate calibrated verification interview guides.
   * Start here: [`interviewer/hiring_panel_guide.md`](interviewer/hiring_panel_guide.md)
@@ -20,7 +23,7 @@ A lightweight, zero-install, **LLM-native YAML framework** that turns unstructur
 ## Why SkillSpec?
 
 1. **Single Source of Truth:** Store verified skills, metrics, and STAR stories once in clean YAML instead of rewriting static Word documents for every role.
-2. **Evidence-Over-Keywords Guardrail:** Requires skills rated `weight >= 4` to be backed by concrete metrics or project outcomes—helping candidates self-audit their resumes and helping interviewers separate real practitioners from keyword stuffers.
+2. **Evidence-Over-Keywords & Level-Headed Candor:** Requires skills rated `weight >= 4` to be backed by concrete metrics or project outcomes—and enforces an **`Acknowledge → Ground → Calibrate`** tone guardrail across all tracks so candidates and hiring panels get objective, evidence-backed trade-offs instead of empty flattery.
 3. **Two-Sided Fit & Gap Intelligence:** Diff candidate profiles against target role specs to calculate match ratings, uncover missing competencies, and generate targeted interview questions.
 4. **Deterministic Context Layering:** Layer base YAML profiles with role-specific overlays or customized handoff plans (`SKILLSPEC_PLAN.md`) using additive merging and explicit conflict resolution.
 5. **Zero-Install & Air-Gapped Ready:** Works in any web LLM chat or offline intranet model with plain YAML and Markdown—no Python, Node, LaTeX, or external APIs required. See [`docs/air-gapped-deployments.md`](docs/air-gapped-deployments.md).
@@ -33,7 +36,13 @@ A lightweight, zero-install, **LLM-native YAML framework** that turns unstructur
 skillspec/
 ├── README.md                                  # Overview, track selector & extended documentation links
 ├── SKILLSPEC_PLAN.md                          # LLM session orchestrator, track router & additive conflict rules
+├── SKILL.md                                   # Cross-agent skill discovery wrapper
+├── AGENTS.md                                  # Automatic boot entry point for coding agents (Codex/Cursor/Copilot)
+├── CLAUDE.md                                  # Automatic boot entry point for Claude Code
+├── maintainer_handoff_plan.md                 # Opt-in maintainer overlay for backlog triage & symmetry audits
 ├── LICENSE                                    # MIT License
+├── .github/
+│   └── ISSUE_TEMPLATE/                        # Structured feedback.yml, concept.yml & work-item.yml forms
 ├── shared/
 │   ├── 1_core_resume_template.yaml            # Weighted skills, upskilling tracker, experience & evidence rules
 │   ├── 2_leadership_and_star_template.yaml    # Competencies, leadership style, guiding philosophy & STAR stories
@@ -61,6 +70,15 @@ Because **SkillSpec** decouples structured capability data from generated views,
 * **[Beyond Job Hunting (`docs/beyond-job-hunting.md`)](docs/beyond-job-hunting.md)** — Performance reviews & promotion packets, *"How to Work With Me"* team onboarding bios, team skill-matrix & bus-factor audits, calibrating job requisitions, and **role evolution / ground-truth job description audits**.
 * **[Zero-PII Market Benchmarking (`docs/market-benchmarking.md`)](docs/market-benchmarking.md)** — Explore industry demand and build a weighted `market_benchmark.yaml` from public job postings without uploading personal information.
 * **[Air-Gapped & Intranet Deployments (`docs/air-gapped-deployments.md`)](docs/air-gapped-deployments.md)** — Tips for running **SkillSpec** on restricted corporate networks, offline local LLMs, and high-OPSEC environments.
+
+## Contributing & Feedback
+
+SkillSpec uses a lightweight, zero-friction intake process so you don't have to wrestle with complex formatting just to share an idea:
+
+* **Share Quick Feedback or Friction (`feedback.yml`):** Hit a rough edge or have a plain-English improvement idea? [Open a Quick Feedback issue](https://github.com/jeremiahjstacey/skillspec/issues/new?template=feedback.yml) — no YAML or commit prefixes required.
+* **Propose an Exploratory Concept (`concept.yml`):** Want to discuss a larger workflow or schema addition before implementation? Use the [Concept or Exploratory Idea form](https://github.com/jeremiahjstacey/skillspec/issues/new?template=concept.yml).
+* **Submit a Scoped Work Item (`work-item.yml`):** Ready to propose a concrete guardrail, template, or documentation update? Use the [SkillSpec Work Item form](https://github.com/jeremiahjstacey/skillspec/issues/new?template=work-item.yml) (maintainers can also layer [`maintainer_handoff_plan.md`](maintainer_handoff_plan.md) during sessions).
+
 
 ---
 
