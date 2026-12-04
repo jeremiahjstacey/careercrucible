@@ -10,6 +10,7 @@
 
 | Task | Files to Upload |
 | :--- | :--- |
+| **Onboard leadership, STAR & work-style profiles** | `1_core_resume.yaml` + `shared/2_leadership_and_star_template.yaml` + `shared/3_narratives_and_profiles_template.yaml` |
 | **Discover matching job postings** | `1_core_resume.yaml` (+ target location, remote preference, or role focus) |
 | **Score job fit / match rating** | `1_core_resume.yaml` + Job Description |
 | **Analyze skill gaps & free upskilling resources** | `1_core_resume.yaml` + 1–3 Job Descriptions |
@@ -61,4 +62,9 @@
 
 * **Live Behavioral Capture & Competency Consolidation** *(Upload File 1, File 2, and File 3 at session wrap-up)*:
   > *"Review the authentic problem-solving, risk-triage, and communication patterns I demonstrated during this session (framed in domain-agnostic, zero-PII terms). Deduplicate them against my existing `core_competencies`, `behavioral_tag_definitions`, and `what_i_bring` entries, and propose clean YAML diffs to consolidate net-new behavioral strengths."*
+
+* **Interactive Work-Style Discovery Intake (Onboard Files 2 & 3)** *(Upload `1_core_resume.yaml` + `shared/2_leadership_and_star_template.yaml` + `shared/3_narratives_and_profiles_template.yaml`)*:
+  > *"Run a structured 5-question Work-Style Discovery intake to populate `2_leadership_and_star.yaml` and `3_narratives_and_profiles.yaml` without guessing my work style or fabricating STAR stories. Ask me one focused question at a time covering: (1) communication & feedback cadence, (2) problem-solving approach under ambiguity, (3) cross-team collaboration & conflict resolution, (4) autonomy, pacing & escalation norms, and (5) core guiding principle / motto—then map my answers and existing `1_core_resume.yaml` achievements into clean, downloadable YAML files."*
+
+
 

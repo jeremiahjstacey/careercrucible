@@ -5,10 +5,11 @@ Because **SkillSpec** separates structured capability data (`1_core_resume.yaml`
 ---
 
 ## 1. Team Onboarding & "How to Work With Me" Bios
-Use `shared/3_narratives_and_profiles_template.yaml` to create a living Confluence, Notion, or intranet team charter page that helps new teammates collaborate with you from Day 1.
+Use `shared/3_narratives_and_profiles_template.yaml` to create a living Confluence, Notion, or intranet team charter page that helps new teammates collaborate with you from Day 1. *(Haven't populated File 2 or File 3 yet? Run the 5-question **Interactive Work-Style Discovery Intake** in `candidate/candidate_handoff_plan.md` first so the AI captures your real collaboration norms without guessing.)*
 
 * **Prompt** *(Upload `1_core_resume.yaml` + `2_leadership_and_star.yaml` + `3_narratives_and_profiles_template.yaml`)*:
   > *"Using my top `weight >= 4` skills, leadership style, and guiding motto, populate `3_narratives_and_profiles.yaml` and render a clean Confluence-ready 'What I Do & How to Work With Me' onboarding page plus an updated LinkedIn About section."*
+
 
 ---
 

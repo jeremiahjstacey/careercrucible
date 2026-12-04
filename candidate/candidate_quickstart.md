@@ -20,10 +20,11 @@ Open an AI chat, upload **`shared/1_core_resume_template.yaml`** plus your **cur
 
 > *"Using the structure and rules in `1_core_resume_template.yaml`, extract my career history, skills, and achievements into a populated `1_core_resume.yaml` file. Assign priority scores (1–5) to bullets, weight my skills (1–5) following the `evidence_over_keywords_rule`, keep every bullet under 28 words, and export the completed YAML file."*
 
-### Step 2: Populate File 2 (`2_leadership_and_star_template.yaml`)
-Upload **`shared/2_leadership_and_star_template.yaml`** alongside your populated File 1 and ask the AI to draft 4–6 STAR proof points and your collaboration philosophy.
+### Step 2: Populate File 2 & File 3 via Interactive Work-Style Intake
+Upload **`shared/2_leadership_and_star_template.yaml`** and **`shared/3_narratives_and_profiles_template.yaml`** alongside your populated File 1, and run the **Interactive Work-Style Discovery Intake** prompt from `candidate/candidate_handoff_plan.md`. Answer 5 quick questions about your communication habits, collaboration style, and real problem-solving examples so the AI populates both files without guessing.
 
 ### Step 3: Customize Your Handoff Plan
+
 Save a copy of **`candidate/candidate_handoff_plan.md`** with your own guardrails (`max_pages: 1` or `2`, HR title nuances, and privacy/OPSEC boundaries).
 
 ---
