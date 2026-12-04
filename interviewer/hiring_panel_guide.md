@@ -9,11 +9,14 @@ Hiring managers, tech leads, and interview panels can use **SkillSpec** in rever
 1. **Evidence-Over-Keywords Rule:** Only assign `weight: 4–5` to a candidate's skill if it is backed by an explicit accomplishment, project, or metric in their work/open-source history—not just a keyword header. Classify unsupported skills as `unverified_claims`.
 2. **Blind-Evaluation Option:** Omit candidate names, addresses, and graduation years during normalization and ranking to reduce unconscious bias.
 3. **Consistent Rubric Calibration:** Evaluate every candidate against the same role criteria and `1–5` scoring anchors.
-4. **Panel Candor & Anti-Confirmation Bias (`Acknowledge → Ground → Calibrate`):** Separate verified candidate accomplishments from unverified claims and highlight risks or gaps.
-5. **Team Operating Profile Grounding Rule:** Anchor interview questions to a concrete **Team Operating Profile** instead of generic cultural buzzwords.
+4. **Panel Candor & Anti-Confirmation Bias (`Acknowledge → Ground → Calibrate`):** Do not validate a hiring panel's early enthusiasm or gut-feel impressions without evidence. Separate verified candidate accomplishments from unverified claims, and highlight potential role-fit risks, onboarding gaps, or rubric blind spots alongside candidate strengths.
+5. **Team Operating Profile Grounding Rule:** Anchor Tier 4 behavioral and work-style interview questions to a concrete **Team Operating Profile** (communication norms, ambiguity handling, review cadence, and escalation expectations) rather than generic cultural buzzwords.
+6. **External Employer-Perception Calibration Rule:** When auditing external employer perception (public employee reviews, engineering reputation, or job-posting framing) against local team reality, apply **`Acknowledge → Ground → Calibrate`**—never dismiss recurring external critiques as mere noise, and never coach panelists to spin weaknesses. Distinguish enterprise-wide legacy issues from local team operating norms (`team_operating_profile.yaml`) and equip interviewers with candid, evidence-backed answers for sharp candidate due-diligence questions.
 
 ---
+
 ## 2. Hiring Panel Copy-Paste Prompts
+
 
 ### Step 0: Capture the Team Operating Profile *(Optional 5-Question Calibration for Tier 4 Diagnostics)*
 *(Run once per hiring team or requisition to replace generic culture buzzwords with concrete operating norms)*
@@ -36,5 +39,13 @@ Hiring managers, tech leads, and interview panels can use **SkillSpec** in rever
 > 3. **Tier 3 — Role-Standard & Gap Scenarios (2 questions):** Target missing core requirements from the job description to evaluate how they apply industry best practices in unfamiliar territory.
 > 4. **Tier 4 — Work-Style & Culture-Add Diagnostics (1–2 questions, when `team_operating_profile.yaml` is provided):** Target specific team operating norms (e.g., ambiguity handling, feedback cadence, or cross-team friction) using behavioral scenarios grounded in concrete team realities rather than generic culture buzzwords.
 > 5. **Calibrated Scoring Anchors (`1–5`):** For every question above, include explicit **'Strong Practitioner Signal'**, **'Surface/Keyword-Only Signal'**, and **'Red Flag'** criteria so all panelists score consistently."*
+
+### Step 4: External Employer-Perception vs. Team-Reality Calibration Brief *(Optional Pre-Loop Calibration)*
+*(Run when kicking off a requisition or preparing panelists for senior candidate Q&A)*
+> *"Audit how external candidates perceive **[Company / Organization Name]** (via public employee review themes, engineering reputation, and the job description below—or from pasted review excerpts/JD text if offline) against our local `team_operating_profile.yaml` (if attached). Following Guardrail #6 (`Acknowledge → Ground → Calibrate`), output:
+> 1. **External Perception Themes:** Top recurring strengths and recurring criticisms candidates encounter online (separating company-wide/legacy patterns from team-level signals).
+> 2. **Local Team Reality Delta:** Where our day-to-day team norms align with external reviews—and where our local practices genuinely differ (backed by concrete operating examples rather than spin).
+> 3. **Candidate Due-Diligence Prep:** The 3 sharpest culture or friction questions strong candidates will likely ask during reverse-interviews, paired with candid, non-defensive panel talking points and any JD wording fixes needed to prevent expectation mismatches: [paste job description + optional pasted review themes]"*
+
 
 
