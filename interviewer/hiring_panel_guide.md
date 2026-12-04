@@ -23,9 +23,10 @@ Hiring managers, tech leads, and interview panels can use **SkillSpec** in rever
 *(Paste 1 or more candidate resumes alongside the Role Description)*
 > *"Normalize each candidate resume below into a standardized SkillSpec YAML profile (`candidate_id`, `skills` with `weight: 1–5` and `last_used`, `verified_metrics`, and `unverified_claims`). Enforce the **Evidence-Over-Keywords Rule**: only assign `weight >= 4` when backed by concrete experience or project bullets. Omit candidate names, locations, and graduation years for blind review: [paste job description + candidate resumes]"*
 
-### Step 2: Score & Rank Candidates Against the Role Spec
-*(Use the normalized candidate YAML profiles from Step 1)*
-> *"Compare these normalized candidate YAML profiles against the job description. Output a comparison matrix scoring each candidate (`0–100%`) across: (1) Core Must-Have Skills (`verified_metrics`), (2) Recency & Depth of Hands-On Proof, and (3) Key Knowledge Gaps or `unverified_claims`."*
+### Step 2: Score & Rank Candidates Against the Role Spec (Dual-Axis Calibration)
+*(Use the normalized candidate YAML profiles from Step 1 + optional `team_operating_profile.yaml`)*
+> *"Compare these normalized candidate YAML profiles against the job description and `team_operating_profile.yaml` (if attached). Output a dual-axis comparison matrix scoring each candidate (`0–100%`) separately on: (1) **Technical & Domain Fit (`0–100%`)**—weighted by `verified_metrics` (`weight: 4–5`), recency, and depth of proof—and (2) **Work-Style & Culture-Add Alignment (`0–100%`)**—grounded strictly in observable evidence of communication, collaboration, and ownership norms rather than gut feel—alongside (3) **Key Knowledge Gaps, `unverified_claims`, or Tier 4 Behavioral Probes Needed**."*
+
 
 ### Step 3: Generate an Evidence-Validated Interviewer Guide & Rubric
 *(Run per shortlisted candidate before the interview)*
