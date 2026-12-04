@@ -8,13 +8,16 @@ Hiring managers, tech leads, and interview panels can use **SkillSpec** in rever
 
 1. **Evidence-Over-Keywords Rule:** Only assign `weight: 4–5` to a candidate's skill if it is backed by an explicit accomplishment, project, or metric in their work/open-source history—not just a keyword header. Classify unsupported skills as `unverified_claims`.
 2. **Blind-Evaluation Option:** Omit candidate names, addresses, and graduation years during normalization and ranking to reduce unconscious bias.
-3. **Consistent Rubric Calibration:** Evaluate every candidate against the same role criteria and `1–5` scoring anchors so panelists compare apples to apples.
-4. **Panel Candor & Anti-Confirmation Bias (`Acknowledge → Ground → Calibrate`):** Do not validate a hiring panel's early enthusiasm or gut-feel impressions without evidence. Separate verified candidate accomplishments from unverified claims, and highlight potential role-fit risks, onboarding gaps, or rubric blind spots alongside candidate strengths.
-
+3. **Consistent Rubric Calibration:** Evaluate every candidate against the same role criteria and `1–5` scoring anchors.
+4. **Panel Candor & Anti-Confirmation Bias (`Acknowledge → Ground → Calibrate`):** Separate verified candidate accomplishments from unverified claims and highlight risks or gaps.
+5. **Team Operating Profile Grounding Rule:** Anchor interview questions to a concrete **Team Operating Profile** instead of generic cultural buzzwords.
 
 ---
-
 ## 2. Hiring Panel Copy-Paste Prompts
+
+### Step 0: Capture the Team Operating Profile *(Optional 5-Question Calibration for Tier 4 Diagnostics)*
+*(Run once per hiring team or requisition to replace generic culture buzzwords with concrete operating norms)*
+> *"Run a structured 5-question Team Operating Profile intake to capture how our team actually works before we score candidates or build interview rubrics. Ask me one concise question at a time covering: (1) communication, feedback & meeting cadence, (2) how engineers navigate ambiguous requirements or shifting priorities, (3) cross-team collaboration & technical disagreement norms, (4) autonomy, code-review rigor & escalation expectations, and (5) what 'culture-add' perspective or habit would make our team stronger—then synthesize our answers into a clean `team_operating_profile.yaml` snippet."*
 
 ### Step 1: Normalize Candidate Resumes into SkillSpec YAML
 *(Paste 1 or more candidate resumes alongside the Role Description)*
@@ -26,8 +29,11 @@ Hiring managers, tech leads, and interview panels can use **SkillSpec** in rever
 
 ### Step 3: Generate an Evidence-Validated Interviewer Guide & Rubric
 *(Run per shortlisted candidate before the interview)*
-> *"Using `[candidate_id]`'s normalized YAML profile (`verified_metrics` vs. `unverified_claims`) and the target job description, generate a 45-minute structured interviewer guide enforcing the **Evidence-Over-Keywords Rule**:
+> *"Using `[candidate_id]`'s normalized YAML profile (`verified_metrics` vs. `unverified_claims`), the target job description, and our `team_operating_profile.yaml` (if attached), generate a 45-minute structured interviewer guide enforcing the **Evidence-Over-Keywords Rule**:
 > 1. **Tier 1 — Depth & Ownership Probes (2–3 questions):** Target their strongest `verified_metrics` (`weight: 4–5`) to verify hands-on architectural ownership vs. passive participation.
 > 2. **Tier 2 — Unverified Keyword Diagnostics (2–3 questions):** Specifically target skills listed on their resume that lack backing experience bullets (`unverified_claims`). Design scenario-based questions anchored to industry standards and real-world failure modes to test true working proficiency.
 > 3. **Tier 3 — Role-Standard & Gap Scenarios (2 questions):** Target missing core requirements from the job description to evaluate how they apply industry best practices in unfamiliar territory.
-> 4. **Calibrated Scoring Anchors (`1–5`):** For every question above, include explicit **'Strong Practitioner Signal'**, **'Surface/Keyword-Only Signal'**, and **'Red Flag'** criteria so all panelists score consistently."*
+> 4. **Tier 4 — Work-Style & Culture-Add Diagnostics (1–2 questions, when `team_operating_profile.yaml` is provided):** Target specific team operating norms (e.g., ambiguity handling, feedback cadence, or cross-team friction) using behavioral scenarios grounded in concrete team realities rather than generic culture buzzwords.
+> 5. **Calibrated Scoring Anchors (`1–5`):** For every question above, include explicit **'Strong Practitioner Signal'**, **'Surface/Keyword-Only Signal'**, and **'Red Flag'** criteria so all panelists score consistently."*
+
+
