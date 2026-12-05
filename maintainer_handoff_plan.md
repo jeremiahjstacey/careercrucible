@@ -10,14 +10,13 @@
    * Format titles as `<type>(<scope>): <concise imperative summary>` (e.g., `feat(guardrails): ...`, `chore(repo-ops): ...`, `concept(hiring-panel): ...`).
    * Map affected areas dynamically to canonical labels (`orchestrator`, `guardrails`, `candidate-workflow`, `hiring-panel`, `upskilling`, `interview-prep`, `benchmarking-docs`, `repo-ops`, `concept`) and place `### Suggested Labels` at the bottom of the issue body.
    * **Opt-In Local Commit Hook:** Maintainers can enforce this format locally before pushing to `main` by running `git config core.hooksPath .githooks` once (zero impact on external contributors).
-2. **Template Routing (`work-item.yml` vs. `concept.yml`):**
-   * Route committed, actionable changes with drop-in Markdown/YAML diffs to `.github/ISSUE_TEMPLATE/work-item.yml`.
-   * Route exploratory ideas to `.github/ISSUE_TEMPLATE/concept.yml` (including the built-in `### Repository Workflow` reminder).
+2. **Single-Form Routing (`issue.yml`):**
+   * Format both actionable work items (with drop-in Markdown/YAML diffs) and exploratory concepts to paste cleanly into `.github/ISSUE_TEMPLATE/issue.yml`, applying `work-item` or `concept` labels during triage.
    * Include exact before/after context lines (and split multi-section blocks cleanly without nested code fences) so diffs apply without ambiguity.
 3. **Cross-Track Symmetry Audit & Parent-Epic Packaging (`#7`, `#24`–`#26`):**
    * Whenever a capability is scoped for Track A (`candidate-workflow`) or Track B (`hiring-panel`), evaluate whether a grounded counterpart belongs on the opposite track without forcing artificial mirrors.
    * When both tracks have grounded deliverables, create a **Parent epic** (`feat(orchestrator): two-sided ...`) and link the Track A and Track B tickets beneath it via **Set parent / Sub-issues**.
-
+4. **Tool-Boundary & Pseudo-Code Labeling:** When generating repository config files in chat environments with output filters, export clean downloadable files or use explicit placeholders—and always prefix non-runnable logic explanations outside the maintainer's primary daily stack with [CONCEPTUAL PSEUDO-CODE — DO NOT COPY-PASTE]
 ---
 
 ## 2. GitHub Project Lifecycle & Lineage Hygiene (`#28`)
@@ -25,4 +24,4 @@
 1. **Execution Sequencing (`Blocked by`):** Link hard prerequisite issues via `Blocked by` in the Relationships sidebar before starting implementation.
 2. **Concept-to-Work-Item Derivation (`Derived From` Field):**
    * **Reject:** Close declined `concept` issues as **Not Planned** (`reason:"not planned"`) while keeping the `concept` label for conversion metrics.
-   * **Approve & Derive (Create Child First):** When approving a `concept` (or logging follow-on scope discovered during a `work-item`), **create the derived `work-item.yml` issue first**, populate the Project's **`Derived From`** field with the originator issue URL/number (e.g., `#27`), include `Derived from #<id>` in the new issue body, and **then** close the originating `concept` as **Completed** (`reason:completed`).
+   * **Approve & Derive (Create Child First):** When approving a `concept` (or logging follow-on scope discovered during a `work-item`), **create the derived `issue.yml` issue first**, populate the Project's **`Derived From`** field with the originator issue URL/number (e.g., `#27`), include `Derived from #<id>` in the new issue body, and **then** close the originating `concept` as **Completed** (`reason:completed`).
