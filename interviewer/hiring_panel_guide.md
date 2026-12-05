@@ -16,8 +16,10 @@
 2. **Default Blind Review (Reduce Bias):** Strip candidate names, addresses, and graduation years during initial screening and ranking to reduce unconscious bias.
 3. **Consistent Rubric Calibration:** Evaluate every candidate against the exact same role criteria and `1–5` scoring anchors.
 4. **Challenge Gut Feelings With Evidence (`Acknowledge → Ground → Calibrate`):** Do not validate a hiring panel's early enthusiasm or gut-feel impressions without evidence. Separate verified candidate accomplishments from unverified claims, and highlight potential role-fit risks, onboarding gaps, or rubric blind spots alongside candidate strengths.
-5. **Anchor Culture Questions to Real Team Norms (Team Operating Profile):** Anchor Tier 4 behavioral and work-style interview questions to a concrete **Team Operating Profile** (communication norms, ambiguity handling, review cadence, and escalation expectations) rather than generic cultural buzzwords.
+5. **Anchor Culture Questions to Real Team Norms (With Industry-Standard Fallback):** Link Tier 4 behavioral questions to your `team_operating_profile.yaml` or allow the AI to synthesize an **Industry-Standard Role & Panel Baseline** directly from the Job Description if no profile exists yet.
 6. **Be Honest About Team Strengths & Growing Pains (External Employer-Perception Calibration):** When auditing external employer perception (public employee reviews, engineering reputation, or job-posting framing) against local team reality, apply **`Acknowledge → Ground → Calibrate`**—never dismiss recurring external critiques as mere noise, and never coach panelists to spin weaknesses. Distinguish enterprise-wide legacy issues from local team operating norms (`team_operating_profile.yaml`) and equip interviewers with candid, evidence-backed answers for sharp candidate due-diligence questions.
+7. **Calibrate Your Panel Against Industry Norms:** Let the AI quietly track panel weighting differences relative to standard industry baselines and run **Step 5** at a natural pause to highlight team priorities and draft a reusable `team_operating_profile.yaml`.
+
 
 ---
 
@@ -50,3 +52,10 @@
 > 1. **External Perception Themes:** Top recurring strengths and recurring criticisms candidates encounter online (separating company-wide/legacy patterns from team-level signals).
 > 2. **Local Team Reality Delta:** Where our day-to-day team norms align with external reviews—and where our local practices genuinely differ (backed by concrete operating examples rather than spin).
 > 3. **Candidate Due-Diligence Prep:** The 3 sharpest culture or friction questions strong candidates will likely ask during reverse-interviews, paired with candid, non-defensive panel talking points and any JD wording fixes needed to prevent expectation mismatches: [paste job description + optional pasted review themes]"*
+
+### Step 5: Live Panel Calibration & Industry-Standard Baseline Debrief *(Optional Session Wrap-Up)*
+*(Run at a natural pause or end of a candidate review/interview-prep session—especially helpful if you didn't start with a `team_operating_profile.yaml`)*
+> *"Run a plain-English **Panel Calibration & Baseline Debrief** on our session so far. Compare how our panel weighed candidate evidence, must-haves vs. coachable gaps, and culture-add expectations against a standard **Industry-Standard Role & Panel Baseline** for this role:
+> 1. **Unstated Team Priorities:** Where our panel naturally leaned harder or lighter than typical industry hiring norms—and why that matters.
+> 2. **Rubric & Question Blind Spots:** Any criteria we left vague, over-indexed on (such as tool syntax over proven outcomes), or should sharpen before interviewing more candidates.
+> 3. **Ready-to-Save Team Operating Profile Draft:** Synthesize our real priorities from this session into a clean `team_operating_profile.yaml` snippet we can save and reuse for future candidates."*

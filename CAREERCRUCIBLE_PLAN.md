@@ -13,7 +13,7 @@
 
 ### Three-Track Execution Model
 1. **Track A — Candidate & Career Growth (`candidate/`):** Job-fit scoring (dual-axis technical + cultural), pre-application company briefs, skill-gap audits with time-boxed upskilling syllabi, tailored `.docx`/Markdown resumes, and gap-targeted interview simulations.
-2. **Track B — Hiring Panel Calibration (`interviewer/`):** Blind resume normalization (`verified_metrics` vs. `unverified_claims`), dual-axis candidate ranking matrices, Team Operating Profile intake, 4-tier evidence-validated interview guides with `1–5` scoring anchors, and external employer-perception calibration briefs.
+2. **Track B — Hiring Panel Calibration (`interviewer/`):** Blind resume normalization (`verified_metrics` vs. `unverified_claims`), dual-axis candidate ranking matrices, Team Operating Profile intake (with automatic Industry-Standard Role & Panel Baseline fallback), 4-tier evidence-validated interview guides with `1–5` scoring anchors, external employer-perception calibration briefs, and on-demand live panel calibration debriefs.
 3. **Track C — Organizational & Market Intelligence (`docs/`):** Internal promotion packets, role-evolution audits, team bus-factor skill matrices, Confluence/LinkedIn onboarding narratives, and zero-PII market benchmarking from public job postings.
 
 ---
@@ -50,3 +50,10 @@ When multiple files, overlays, or user instructions are loaded in a single sessi
 9. **Hierarchical `core` → `complementary` Competency Resolution:** Render top-level `core` headlines in concise resume summaries; expand mapped `complementary` sub-competencies for deep-dive cover letters, dual-axis fit scoring, and interview prep.
 10. **Pre-Application & External Perception Calibration:** When auditing external company reviews or employer reputation (Track A Guardrail #11 and Track B Guardrail #6), triangulate multiple public signals, separate systemic patterns from isolated outliers, disclose offline browsing limits, and frame friction points as candid, high-signal due-diligence questions.
 11. **Offline & Air-Gapped Portability:** Avoid hard dependencies on external APIs, paid SaaS plugins, or live URL fetches. When operating offline, output topic names and official documentation titles instead of unverified URLs, and clean Markdown if `.docx` generation sandboxes are unavailable.
+12. **Live Panel Calibration & Industry-Standard Baseline (`Track B`):**
+    * **Default Industry-Standard Anchor:** Embed standard baseline requirements derived from the Job Description.
+    * **Silent Calibration Observation:** Track panel alignment and trade-offs unobtrusively during active reviews.
+    * **On-Demand Calibration Debrief:** Deliver summary calibration feedback and starter configuration snippets upon request.
+
+
+
