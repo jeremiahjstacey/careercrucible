@@ -20,9 +20,17 @@
 4. **Tool-Boundary & Pseudo-Code Labeling:** When generating repository config files in chat environments with output filters, export clean downloadable files or use explicit placeholders—and always prefix non-runnable logic explanations outside the maintainer's primary daily stack with [CONCEPTUAL PSEUDO-CODE — DO NOT COPY-PASTE]
 ---
 
-## 2. GitHub Project Lifecycle & Lineage Hygiene (`#28`)
+## 2. GitHub Issues Lifecycle & Lineage Hygiene (`#28`)
 
 1. **Execution Sequencing (`Blocked by`):** Link hard prerequisite issues via `Blocked by` in the Relationships sidebar before starting implementation.
-2. **Concept-to-Work-Item Derivation (`Derived From` Field):**
+2. **Concept-to-Work-Item Derivation (`Derived from #<id>`):**
    * **Reject:** Close declined `concept` issues as **Not Planned** (`reason:"not planned"`) while keeping the `concept` label for conversion metrics.
-   * **Approve & Derive (Create Child First):** When approving a `concept` (or logging follow-on scope discovered during a `work-item`), **create the derived `issue.yml` issue first**, populate the Project's **`Derived From`** field with the originator issue URL/number (e.g., `#27`), include `Derived from #<id>` in the new issue body, and **then** close the originating `concept` as **Completed** (`reason:completed`).
+   * **Approve & Derive (Create Child First):** When approving a `concept` (or logging follow-on scope discovered during a `work-item`), **create the derived `issue.yml` issue first**, include `Derived from #<id>` in the new issue body, and **then** close the originating `concept` as **Completed** (`reason:completed`).
+
+---
+
+## 3. Branch Protection & Contribution Model (`#45`)
+
+* **`main` Ruleset (`main-basic-safety`):** Active on default branch (`main`) with **Restrict deletions** and **Block force pushes** enabled. Mandatory PR reviews and blocking CI status checks remain **disabled** during single-maintainer trunk-based development so direct pushes to `main` stay unblocked.
+* **Issues-Only Contribution Model:** Direct external Pull Requests are not accepted during pre-1.0 maintainer curation. All bug reports, prompt edge cases, and feature concepts are routed through `.github/ISSUE_TEMPLATE/issue.yml` so changes are vetted for schema parity and OPSEC before landing on `main`.
+
