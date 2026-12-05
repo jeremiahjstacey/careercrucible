@@ -39,6 +39,8 @@ Once your profile is ready, use the full copy-paste prompts inside **`candidate/
 3. **Catch Unbacked Buzzwords:** Run the **Evidence-Over-Keywords Self-Audit** to spot any skill on your list that lacks a real project or metric to back it up.
 4. **Generate a Tailored Resume & Cover Letter:** Upload File 1 + File 2 + `candidate_handoff_plan.md` and ask for tailored `.docx` application files.
 5. **Practice a Role-Specific Interview:** Upload File 1 + File 2 alongside a job description to rehearse both your strongest STAR stories and tough questions about your skill gaps.
+6. **Capture Real Work Habits Live (Passive Observer Mode):** Paste the 10-second **Fast-Boot Observer Snippet** from `candidate/candidate_handoff_plan.md` at the start of any everyday coding, writing, or planning chat—then say `"Run session retro"` at the end to extract real strengths and workflow lessons into your YAML profile.
+
 
 ---
 

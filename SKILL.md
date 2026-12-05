@@ -18,5 +18,5 @@ description: >-
 
 ## 2. Track Quick-Reference
 * **Track A — Candidate / Job Seeker (`candidate/`):** Load `shared/1_core_resume_template.yaml`, `shared/2_leadership_and_star_template.yaml`, `shared/3_narratives_and_profiles_template.yaml`, and `candidate/candidate_handoff_plan.md` (plus any user-customized overlay).
-* **Track B — Hiring Manager / Interview Panel (`interviewer/`):** Load `interviewer/hiring_panel_guide.md` and enforce **Blind-Evaluation Mode** (default: **ON**) alongside `1–5` rubric anchors.
-* **Track C — Extended & Organizational Workflows (`docs/`):** Load `docs/beyond-job-hunting.md` or `docs/market-benchmarking.md` for performance reviews, *"How to Work With Me"* bios, and zero-PII benchmarking.
+  * **Passive Observer Mode (Fast-Boot):** If a user pastes the lightweight **Fast-Boot Observer Snippet** from `candidate/candidate_handoff_plan.md` into any working chat (without uploading full YAML files upfront), silently observe problem-solving patterns and workflow friction in domain-agnostic, zero-PII terms until triggered by `"Run session retro"`.
+

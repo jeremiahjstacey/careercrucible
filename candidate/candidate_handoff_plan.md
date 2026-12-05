@@ -25,6 +25,8 @@ Think of this document as your **personal rulebook and prompt library**. Wheneve
 | **Generate a Resume + Cover Letter** | `1_core_resume.yaml` + `2_leadership_and_star.yaml` + This Handoff Plan |
 | **Practice role-specific & gap-targeted interview questions** | `1_core_resume.yaml` + `2_leadership_and_star.yaml` + Job Description |
 | **Run a general behavioral (STAR) interview drill** | `2_leadership_and_star.yaml` only |
+| **Observe a live work session & run a dual-lens retrospective** | **Fast-Boot Mode:** None upfront (paste the Fast-Boot Observer Snippet below, then upload `2_leadership_and_star.yaml` at wrap-up) • **Full-Context Mode:** `1_core_resume.yaml` + `2_leadership_and_star.yaml` + `3_narratives_and_profiles.yaml` |
+
 
 *(Looking for Team Bios, LinkedIn copy, Promotion Packets, or Zero-PII Market Benchmarking? See [`docs/beyond-job-hunting.md`](../docs/beyond-job-hunting.md) and [`docs/market-benchmarking.md`](../docs/market-benchmarking.md).)*
 
@@ -73,8 +75,12 @@ Think of this document as your **personal rulebook and prompt library**. Wheneve
 * **Role-Specific & Gap-Targeted Interview Prep** *(Upload File 1, File 2, and Job Description)*:
   > *"Compare `1_core_resume.yaml` and `2_leadership_and_star.yaml` against this job description and generate a tailored interview prep guide with: (1) 4 deep-dive technical/behavioral questions probing my strongest matched skills (`weight >= 4`) mapped to my STAR stories, (2) 3 likely 'curveball' questions targeting my skill gaps or `weight: 3` areas—with coaching on how to bridge them honestly using transferable experience or active `target_upskilling` work, and (3) 3 strategic questions I should ask the interviewer: [paste job description]"*
 
-* **Live Session Retrospective (Strengths + Workflow Friction Audit)** *(Upload File 1, File 2, and File 3 at session wrap-up)*:
+* **Live Session Observer Mode — Fast-Boot Snippet (<10-Second Setup)** *(No YAML upload needed upfront—paste at the start of any working chat)*:
+  > *"Enable CareerCrucible Passive Observer Mode for this session. Help me with my normal work without interrupting flow state, while silently observing two things in domain-agnostic, zero-PII terms: (1) authentic problem-solving, risk-triage, dependency-sequencing, and communication strengths I demonstrate live, and (2) recurring workflow friction, bottlenecks, or blind spots. Follow `Acknowledge → Ground → Calibrate` (no empty flattery). Do not output retro notes until I say **`Run session retro`**—at which point summarize both lenses concisely and ask if I'd like to upload `2_leadership_and_star.yaml` to generate clean YAML diffs for `core_competencies`, `behavioral_tag_definitions`, and `workflow_retrospectives`."*
+
+* **Live Session Retrospective — Full-Context Wrap-Up** *(Upload File 1, File 2, and File 3 at session wrap-up)*:
   > *"Run a two-sided retrospective on our session (framed in domain-agnostic, zero-PII terms): (1) Consolidate the authentic problem-solving, risk-triage, and communication patterns I demonstrated against my existing `core_competencies`, `behavioral_tag_definitions`, and `team_role_narrative` entries (Guardrail #9), and (2) Surface any recurring workflow friction, sequencing rework, or strategic blind spots observed during this session alongside concrete countermeasures for `workflow_retrospectives` in File 2 (Guardrail #12)—proposing clean YAML diffs for both."*
+
 
 * **Interactive Work-Style Discovery Intake (Onboard Files 2 & 3)** *(Upload `1_core_resume.yaml` + `shared/2_leadership_and_star_template.yaml` + `shared/3_narratives_and_profiles_template.yaml`)*:
   > *"Run a structured 5-question Work-Style Discovery intake to populate `2_leadership_and_star.yaml` and `3_narratives_and_profiles.yaml` without guessing my work style or fabricating STAR stories. Ask me one focused question at a time covering: (1) communication & feedback cadence, (2) problem-solving approach under ambiguity, (3) cross-team collaboration & conflict resolution, (4) autonomy, pacing & escalation norms, and (5) core guiding principle / motto—then map my answers and existing `1_core_resume.yaml` achievements into clean, downloadable YAML files."*
