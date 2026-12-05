@@ -1,6 +1,6 @@
-# SkillSpec — Candidate Quick-Start Guide
+# CareerCrucible — Candidate Quick-Start Guide
 
-Welcome to **SkillSpec**! Instead of maintaining static Word documents that you painfully rewrite for every job application, **SkillSpec** normalizes your career or academic history into structured YAML—allowing AI to score your job fit, spot skill gaps, recommend free upskilling resources, tailor `.docx` resumes, and simulate gap-targeted interviews.
+Welcome to **CareerCrucible**! Instead of maintaining static Word documents that you painfully rewrite for every job application, **CareerCrucible** normalizes your career or academic history into structured YAML—allowing AI to score your job fit, spot skill gaps, recommend free upskilling resources, tailor `.docx` resumes, and simulate gap-targeted interviews.
 
 ---
 
@@ -41,7 +41,7 @@ Use the full copy-paste prompts inside **`candidate/candidate_handoff_plan.md`**
 
 ---
 
-## Using SkillSpec as a College Student or Career Changer
+## Using CareerCrucible as a College Student or Career Changer
 
 No full-time corporate work history yet? Adapt the schema cleanly using academic and hands-on evidence:
 

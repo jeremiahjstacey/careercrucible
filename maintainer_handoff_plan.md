@@ -1,6 +1,6 @@
-# SkillSpec — Maintainer Governance & Backlog Overlay
+# CareerCrucible — Maintainer Governance & Backlog Overlay
 
-**Role & Activation:** Layer this file alongside `SKILLSPEC_PLAN.md` during maintainer working sessions to activate full GitHub backlog governance, structured diff generation, and multi-track architectural audits. *(Everyday job seekers and hiring panels do not need to load this file.)*
+**Role & Activation:** Layer this file alongside `CAREERCRUCIBLE_PLAN.md` during maintainer working sessions to activate full GitHub backlog governance, structured diff generation, and multi-track architectural audits. *(Everyday job seekers and hiring panels do not need to load this file.)*
 
 ---
 

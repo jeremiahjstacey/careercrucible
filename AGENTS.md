@@ -1,10 +1,10 @@
-# SkillSpec — Workspace Agent Instructions
+# CareerCrucible — Workspace Agent Instructions
 
-When operating in this repository, immediately load and follow **`skillspec_orchestrator.md`** (the Master Session Orchestrator) as your active control plane.
+When operating in this repository, immediately load and follow **`CAREERCRUCIBLE_PLAN.md`** (the Master Session Orchestrator) as your active control plane.
 
 ## Core Routing & Single Source of Truth
 Do not rely on duplicated summaries—read the canonical files directly for the user's active track:
-* **Orchestrator & Guardrails:** `skillspec_orchestrator.md` (enforces `Evidence-Over-Keywords`, `Sensitive Info & OPSEC Boundary`, `Additive Context Layering & Conflict-Resolution`, and `Cross-Track Symmetry`)
+* **Orchestrator & Guardrails:** `CAREERCRUCIBLE_PLAN.md` (enforces `Evidence-Over-Keywords`, `Sensitive Info & OPSEC Boundary`, `Additive Context Layering & Conflict-Resolution`, and `Cross-Track Symmetry`)
 * **Skill Manifest:** `SKILL.md`
 * **Track A — Candidate (`candidate/`):** `candidate/candidate_handoff_plan.md` + `shared/*.yaml`
 * **Track B — Hiring Panel (`interviewer/`):** `interviewer/hiring_panel_guide.md` (default: **Blind-Evaluation Mode ON**)

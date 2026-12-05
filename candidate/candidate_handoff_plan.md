@@ -1,4 +1,4 @@
-# [Your Name] — SkillSpec Candidate Handoff Plan
+# [Your Name] — CareerCrucible Candidate Handoff Plan
 
 **Current Schema Version:** `v1.4`  
 **Target Output Standard:** ATS-Optimized Resume (`max_pages: 2` [or `1` for students], `max_words_per_bullet: 28`)  
@@ -62,7 +62,7 @@
   > *"Audit `1_core_resume.yaml` against the `evidence_over_keywords_rule`. List any skill rated `weight >= 3` that lacks a clear backing accomplishment or metric in `experience` or `open_source`, and suggest either a concrete bullet I could add or a weight adjustment so my resume stands up to technical screening."*
 
 * **Generate a Tailored Resume & Cover Letter** *(Upload File 1, File 2, and Handoff Plan)*:
-  > *"Using my SkillSpec YAML dataset and its `$schema_guide` guardrails, generate a tailored resume and 1-page cover letter (as downloadable `.docx` files, or clean Markdown if file export is unavailable) for this job posting: [paste job description]"*
+  > *"Using my CareerCrucible YAML dataset and its `$schema_guide` guardrails, generate a tailored resume and 1-page cover letter (as downloadable `.docx` files, or clean Markdown if file export is unavailable) for this job posting: [paste job description]"*
 
 * **Role-Specific & Gap-Targeted Interview Prep** *(Upload File 1, File 2, and Job Description)*:
   > *"Compare `1_core_resume.yaml` and `2_leadership_and_star.yaml` against this job description and generate a tailored interview prep guide with: (1) 4 deep-dive technical/behavioral questions probing my strongest matched skills (`weight >= 4`) mapped to my STAR stories, (2) 3 likely 'curveball' questions targeting my skill gaps or `weight: 3` areas—with coaching on how to bridge them honestly using transferable experience or active `target_upskilling` work, and (3) 3 strategic questions I should ask the interviewer: [paste job description]"*
@@ -72,6 +72,3 @@
 
 * **Interactive Work-Style Discovery Intake (Onboard Files 2 & 3)** *(Upload `1_core_resume.yaml` + `shared/2_leadership_and_star_template.yaml` + `shared/3_narratives_and_profiles_template.yaml`)*:
   > *"Run a structured 5-question Work-Style Discovery intake to populate `2_leadership_and_star.yaml` and `3_narratives_and_profiles.yaml` without guessing my work style or fabricating STAR stories. Ask me one focused question at a time covering: (1) communication & feedback cadence, (2) problem-solving approach under ambiguity, (3) cross-team collaboration & conflict resolution, (4) autonomy, pacing & escalation norms, and (5) core guiding principle / motto—then map my answers and existing `1_core_resume.yaml` achievements into clean, downloadable YAML files."*
-
-
-

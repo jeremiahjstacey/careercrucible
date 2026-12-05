@@ -1,6 +1,6 @@
-# Running SkillSpec in Air-Gapped & Intranet Environments
+# Running CareerCrucible in Air-Gapped & Intranet Environments
 
-**SkillSpec** is designed with **zero external dependencies**—no cloud APIs, no Python/Node package installs, no LaTeX compilers, and no third-party SaaS plugins. Every workflow runs natively on plain-text YAML and Markdown inside local LLMs (e.g., Ollama, vLLM, LM Studio) or restricted corporate intranet chat interfaces.
+**CareerCrucible** is designed with **zero external dependencies**—no cloud APIs, no Python/Node package installs, no LaTeX compilers, and no third-party SaaS plugins. Every workflow runs natively on plain-text YAML and Markdown inside local LLMs (e.g., Ollama, vLLM, LM Studio) or restricted corporate intranet chat interfaces.
 
 ---
 

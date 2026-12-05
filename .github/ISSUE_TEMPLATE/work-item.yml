@@ -1,4 +1,4 @@
-name: SkillSpec Work Item (Feature, Guardrail, Schema, or Repo Ops)
+name: CareerCrucible Work Item (Feature, Guardrail, Schema, or Repo Ops)
 description: Propose a symmetric or single-track feature, guardrail, schema field, or repo-ops update.
 title: "feat(<scope>): "
 body:
@@ -19,7 +19,7 @@ body:
     id: summary
     attributes:
       label: Summary
-      description: Concise overview of the change and why it belongs in core SkillSpec.
+      description: Concise overview of the change and why it belongs in core CareerCrucible.
     validations:
       required: true
   - type: textarea

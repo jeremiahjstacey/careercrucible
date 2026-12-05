@@ -1,6 +1,6 @@
 # Zero-PII Market & Skill Benchmarking
 
-You do **not** need to upload your personal resume to get value from **SkillSpec**. Privacy-conscious users, students choosing electives, career changers, and hiring managers can feed **5–15 public job postings** into the blank `1_core_resume_template.yaml` schema to reverse-engineer what an industry is asking for.
+You do **not** need to upload your personal resume to get value from **CareerCrucible**. Privacy-conscious users, students choosing electives, career changers, and hiring managers can feed **5–15 public job postings** into the blank `1_core_resume_template.yaml` schema to reverse-engineer what an industry is asking for.
 
 ---
 

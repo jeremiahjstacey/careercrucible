@@ -1,6 +1,6 @@
-# SkillSpec — Hiring Panel & Interview Calibration Guide
+# CareerCrucible — Hiring Panel & Interview Calibration Guide
 
-Hiring managers, tech leads, and interview panels can use **SkillSpec** in reverse—normalizing incoming candidate resumes into structured YAML, ranking candidates consistently against a role description, and generating evidence-based interview guides that separate true practitioners from keyword-stuffed resumes.
+Hiring managers, tech leads, and interview panels can use **CareerCrucible** in reverse—normalizing incoming candidate resumes into structured YAML, ranking candidates consistently against a role description, and generating evidence-based interview guides that separate true practitioners from keyword-stuffed resumes.
 
 ---
 
@@ -22,9 +22,9 @@ Hiring managers, tech leads, and interview panels can use **SkillSpec** in rever
 *(Run once per hiring team or requisition to replace generic culture buzzwords with concrete operating norms)*
 > *"Run a structured 5-question Team Operating Profile intake to capture how our team actually works before we score candidates or build interview rubrics. Ask me one concise question at a time covering: (1) communication, feedback & meeting cadence, (2) how engineers navigate ambiguous requirements or shifting priorities, (3) cross-team collaboration & technical disagreement norms, (4) autonomy, code-review rigor & escalation expectations, and (5) what 'culture-add' perspective or habit would make our team stronger—then synthesize our answers into a clean `team_operating_profile.yaml` snippet."*
 
-### Step 1: Normalize Candidate Resumes into SkillSpec YAML
+### Step 1: Normalize Candidate Resumes into CareerCrucible YAML
 *(Paste 1 or more candidate resumes alongside the Role Description)*
-> *"Normalize each candidate resume below into a standardized SkillSpec YAML profile (`candidate_id`, `skills` with `weight: 1–5` and `last_used`, `verified_metrics`, and `unverified_claims`). Enforce the **Evidence-Over-Keywords Rule**: only assign `weight >= 4` when backed by concrete experience or project bullets. Omit candidate names, locations, and graduation years for blind review: [paste job description + candidate resumes]"*
+> *"Normalize each candidate resume below into a standardized CareerCrucible YAML profile (`candidate_id`, `skills` with `weight: 1–5` and `last_used`, `verified_metrics`, and `unverified_claims`). Enforce the **Evidence-Over-Keywords Rule**: only assign `weight >= 4` when backed by concrete experience or project bullets. Omit candidate names, locations, and graduation years for blind review: [paste job description + candidate resumes]"*
 
 ### Step 2: Score & Rank Candidates Against the Role Spec (Dual-Axis Calibration)
 *(Use the normalized candidate YAML profiles from Step 1 + optional `team_operating_profile.yaml`)*
@@ -46,6 +46,3 @@ Hiring managers, tech leads, and interview panels can use **SkillSpec** in rever
 > 1. **External Perception Themes:** Top recurring strengths and recurring criticisms candidates encounter online (separating company-wide/legacy patterns from team-level signals).
 > 2. **Local Team Reality Delta:** Where our day-to-day team norms align with external reviews—and where our local practices genuinely differ (backed by concrete operating examples rather than spin).
 > 3. **Candidate Due-Diligence Prep:** The 3 sharpest culture or friction questions strong candidates will likely ask during reverse-interviews, paired with candid, non-defensive panel talking points and any JD wording fixes needed to prevent expectation mismatches: [paste job description + optional pasted review themes]"*
-
-
-

@@ -1,6 +1,6 @@
 # Beyond Job Hunting: Organizational & Internal Workflows
 
-Because **SkillSpec** separates structured capability data (`1_core_resume.yaml`, `2_leadership_and_star.yaml`, `3_narratives_and_profiles.yaml`) from generated views, you can reuse the exact same YAML files for internal career growth, team onboarding, and engineering leadership workflows.
+Because **CareerCrucible** separates structured capability data (`1_core_resume.yaml`, `2_leadership_and_star.yaml`, `3_narratives_and_profiles.yaml`) from generated views, you can reuse the exact same YAML files for internal career growth, team onboarding, and engineering leadership workflows.
 
 ---
 
@@ -9,7 +9,6 @@ Use `shared/3_narratives_and_profiles_template.yaml` to create a living Confluen
 
 * **Prompt** *(Upload `1_core_resume.yaml` + `2_leadership_and_star.yaml` + `3_narratives_and_profiles_template.yaml`)*:
   > *"Using my top `weight >= 4` skills, leadership style, and guiding motto, populate `3_narratives_and_profiles.yaml` and render a clean Confluence-ready 'What I Do & How to Work With Me' onboarding page plus an updated LinkedIn About section."*
-
 
 ---
 
@@ -39,7 +38,7 @@ Before HR publishes a new job posting, managers can synthesize a realistic `role
 
 ## 5. Role Evolution Audits & Ground-Truth Job Descriptions
 
-Over several years in a role, high performers naturally take on broader technical scope, cross-team leadership, and higher-stakes ownership while their official HR title and hiring job description remain static. **SkillSpec** lets both employees and managers audit that invisible growth—and generate realistic, bottom-up job descriptions reflecting the work actually being performed.
+Over several years in a role, high performers naturally take on broader technical scope, cross-team leadership, and higher-stakes ownership while their official HR title and hiring job description remain static. **CareerCrucible** lets both employees and managers audit that invisible growth—and generate realistic, bottom-up job descriptions reflecting the work actually being performed.
 
 ### For Employees: Build a Re-Leveling or Title-Alignment Case
 *(Upload `1_core_resume.yaml` + `2_leadership_and_star.yaml` + Your Original Hiring JD + Optional Next-Level JD)*
@@ -55,4 +54,3 @@ Over several years in a role, high performers naturally take on broader technica
 > 2. **Core Responsibilities:** Derived directly from high-priority (`priority >= 4`) verified outcomes.
 > 3. **Required vs. Preferred Skills:** Anchored to `weight: 5` (must-have) and `weight: 3–4` (preferred) technical and behavioral competencies.
 > 4. **Delta Report (if an existing HR JD is pasted below):** A side-by-side summary of where the previous job posting was outdated or missing key recognition-worthy duties: [optional: paste existing HR JD]"*
-
