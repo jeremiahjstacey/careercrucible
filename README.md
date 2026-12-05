@@ -176,5 +176,6 @@ careercrucible/
 
 ## Contributing & Acknowledgments
 
-* **Contributing:** Found a prompt edge case or want to add an example role dataset? Open an issue or pull request using the templates in `.github/`.
-* **Acknowledgments:** Created and architected by [Jeremiah Stacey](https://github.com/jeremiahjstacey).
+* **Contributing & Feedback:** Found a prompt edge case, want to share an idea, or have a question? Open a plain-English report via our single-step issue form (`.github/ISSUE_TEMPLATE/issue.yml`—no YAML or label formatting required; maintainers apply `concept` or `work-item` labels during triage) or start a thread in **GitHub Discussions**.
+* **Acknowledgments:** Created and architected by [Jeremiah Stacey](https://github.com).
+

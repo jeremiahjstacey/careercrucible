@@ -1,0 +1,28 @@
+name: Share Feedback, Report an Issue, or Propose an Idea
+description: Tell us what happened, share a suggestion, or submit a scoped work item in plain English.
+body:
+  - type: dropdown
+    id: track
+    attributes:
+      label: Which area were you using?
+      options:
+        - Job Seeker / Candidate
+        - Hiring Manager / Interview Panel
+        - Team Profiles / Benchmarking / Docs
+        - General / Setup
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What happened or what would help?
+      description: Describe the friction, bug, idea, or scoped changes in plain English (Markdown supported).
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy Check
+      options:
+        - label: Confirmed no personal contact info or confidential employer details are included.
+          required: true
