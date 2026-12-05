@@ -25,7 +25,7 @@ Most people keep their career history trapped in static Word documents that have
 
 ## Choose Your Track
 
-### Track A: For Job Seekers & Students (`candidate/`)
+### Candidate Track: For Job Seekers & Students (`candidate/`)
 * **Quick-Start Guide:** [`candidate/candidate_quickstart.md`](candidate/candidate_quickstart.md) — Get up and running in 15 minutes (includes guidance for college students and career changers).
 * **Session Control & Prompts:** [`candidate/candidate_handoff_plan.md`](candidate/candidate_handoff_plan.md) — Copy-paste prompts for job discovery, pre-application company briefs, dual-axis fit scoring, skill-gap upskilling syllabi, tailored `.docx` resumes, and gap-targeted interview prep.
 
@@ -54,7 +54,7 @@ flowchart LR
     A_Orch --> Outputs
 ```
 
-### Track B: For Hiring Managers & Interview Panels (`interviewer/`)
+### Hiring Panel Track: For Hiring Managers & Interview Panels (`interviewer/`)
 * **Hiring Panel Guide:** [`interviewer/hiring_panel_guide.md`](interviewer/hiring_panel_guide.md) — Capture how your team actually works, normalize incoming resumes with blind review, rank applicants on proven evidence, and generate 4-tier interview guides with calibrated `1–5` scoring rubrics.
 
 ```mermaid
@@ -146,12 +146,12 @@ careercrucible/
 │   ├── 1_core_resume_template.yaml
 │   ├── 2_leadership_and_star_template.yaml
 │   └── 3_narratives_and_profiles_template.yaml
-├── candidate/                         # Track A: Job seeker & student workflows
+├── candidate/                         # Candidate Track: Job seeker & student workflows
 │   ├── candidate_quickstart.md
 │   └── candidate_handoff_plan.md
-├── interviewer/                       # Track B: Hiring panel & interview calibration workflows
+├── interviewer/                       # Hiring Panel Track: Interview calibration workflows
 │   └── hiring_panel_guide.md
-├── docs/                              # Extended guides & offline deployment patterns
+├── docs/                              # Extended Track: Org workflows, benchmarking & air-gapped guides
 │   ├── beyond-job-hunting.md
 │   ├── market-benchmarking.md
 │   └── air-gapped-deployments.md

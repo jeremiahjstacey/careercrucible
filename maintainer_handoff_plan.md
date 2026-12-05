@@ -15,8 +15,8 @@
    * Format both actionable work items (with drop-in Markdown/YAML diffs) and exploratory concepts to paste cleanly into `.github/ISSUE_TEMPLATE/issue.yml`, applying `work-item` or `concept` labels during triage.
    * Include exact before/after context lines (and split multi-section blocks cleanly without nested code fences) so diffs apply without ambiguity.
 3. **Cross-Track Symmetry Audit & Parent-Epic Packaging (`#7`, `#24`–`#26`):**
-   * Whenever a capability is scoped for Track A (`candidate-workflow`) or Track B (`hiring-panel`), evaluate whether a grounded counterpart belongs on the opposite track without forcing artificial mirrors.
-   * When both tracks have grounded deliverables, create a **Parent epic** (`feat(orchestrator): two-sided ...`) and link the Track A and Track B tickets beneath it via **Set parent / Sub-issues**.
+   * Whenever a capability is scoped for the Candidate Track (`candidate-workflow`) or Hiring Panel Track (`hiring-panel`), evaluate whether a grounded counterpart belongs on the opposite track without forcing artificial mirrors.
+   * When both tracks have grounded deliverables, create a **Parent epic** (`feat(orchestrator): two-sided ...`) and link the Candidate Track and Hiring Panel Track tickets beneath it via **Set parent / Sub-issues**.
 4. **Tool-Boundary & Pseudo-Code Labeling:** When generating repository config files in chat environments with output filters, export clean downloadable files or use explicit placeholders—and always prefix non-runnable logic explanations outside the maintainer's primary daily stack with [CONCEPTUAL PSEUDO-CODE — DO NOT COPY-PASTE]
 ---
 
