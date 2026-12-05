@@ -9,6 +9,7 @@
 1. **Conventional Commit Titles & Dynamic Multi-Labeling:**
    * Format titles as `<type>(<scope>): <concise imperative summary>` (e.g., `feat(guardrails): ...`, `chore(repo-ops): ...`, `concept(hiring-panel): ...`).
    * Map affected areas dynamically to canonical labels (`orchestrator`, `guardrails`, `candidate-workflow`, `hiring-panel`, `upskilling`, `interview-prep`, `benchmarking-docs`, `repo-ops`, `concept`) and place `### Suggested Labels` at the bottom of the issue body.
+   * **Opt-In Local Commit Hook:** Maintainers can enforce this format locally before pushing to `main` by running `git config core.hooksPath .githooks` once (zero impact on external contributors).
 2. **Template Routing (`work-item.yml` vs. `concept.yml`):**
    * Route committed, actionable changes with drop-in Markdown/YAML diffs to `.github/ISSUE_TEMPLATE/work-item.yml`.
    * Route exploratory ideas to `.github/ISSUE_TEMPLATE/concept.yml` (including the built-in `### Repository Workflow` reminder).
