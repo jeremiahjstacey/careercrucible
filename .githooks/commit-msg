@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+COMMIT_MSG_FILE="$1"
+SUBJECT=$(head -n 1 "$COMMIT_MSG_FILE")
+
+# Allow Git-generated merge/revert commits and comment lines
+if [[ "$SUBJECT" =~ ^(Merge|Revert)\  ]] || [[ "$SUBJECT" =~ ^# ]]; then
+  exit 0
+fi
+
+PATTERN='^(feat|fix|docs|style|refactor|perf|test|build|ci|chore|revert)(\([a-z0-9._-]+\))?!?: .+'
+
+if [[ ! "$SUBJECT" =~ $PATTERN ]]; then
+  echo ""
+  echo "❌ Commit message does not match Conventional Commits format:"
+  echo "   \"$SUBJECT\""
+  echo ""
+  echo "Expected: <type>(<optional-scope>)[!]: <concise summary>"
+  echo "Allowed types: feat, fix, docs, chore, refactor, perf, test, build, ci, style, revert"
+  echo "Examples:"
+  echo "  feat(hiring-panel): add baseline calibration debrief"
+  echo "  fix(orchestrator): clarify offline fallback wording"
+  echo "  feat(schema)!: rename weight field (breaking change)"
+  echo ""
+  echo "(Bypass in an emergency with: git commit --no-verify)"
+  exit 1
+fi
