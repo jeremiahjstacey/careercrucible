@@ -1,6 +1,6 @@
 # CareerCrucible
 
-**A career catalyst and hiring calibration toolkit that turns real work history into targeted job applications and fair interview scorecards—powered by zero-install, reusable plain-text templates that work with any AI.**
+**A career catalyst and hiring calibration toolkit that turns real work history into tailored job applications, company briefs, and calibrated hiring scorecards—powered by zero-install, reusable plain-text templates that work with any AI.**
 
 ---
 
@@ -8,30 +8,63 @@
 
 Most people keep their career history trapped in static Word documents that have to be painfully rewritten for every job application—and most hiring teams end up screening resumes based on buzzwords rather than real proof.
 
-**CareerCrucible solves both sides of that problem:**
+**CareerCrucible fixes both sides of that problem without requiring you to install any software:**
 
-* **For Career Growth & Job Hunting:** Organize your real accomplishments, metrics, and work style once. Use those reusable notes to score how well you fit a role, spot skill gaps, research company culture, build tailored resumes, and prep for tough interview questions—without inventing or exaggerating your experience.
-* **For Hiring & Interviewing:** Turn incoming resumes into consistent side-by-side scorecards that separate **proven results** from **unverified buzzwords**, helping your panel run fair, structured interviews anchored to how your team actually works.
+* **If you're advancing your career or job hunting:** Organize your real accomplishments, metrics, and work style once into simple plain-text templates. From there, any AI assistant (ChatGPT, Claude, Gemini, or local models) can score how well you fit a job, spot skill gaps, research company culture, build tailored resumes, and prep you for tough interview questions—without inventing or exaggerating your experience.
+* **If you're hiring or interviewing:** Turn incoming resumes into a consistent side-by-side scorecard that separates **proven results** from **unverified buzzwords**, helping your panel run fair, structured interviews anchored to how your team actually works.
 
-### How It Works (In 3 Simple Steps)
-1. **Capture Once:** Fill out a simple template with your real skills, metrics, and work style (or paste a job description and resumes if you're hiring).
-2. **Target & Calibrate:** Pair your profile with a target role or team profile using any AI assistant alongside `CAREERCRUCIBLE_PLAN.md`.
+### How It Works
+1. **Capture Once:** Fill out a simple template with your real skills, metrics, and work style (or paste a job description and incoming resumes if you're hiring).
+2. **Target & Calibrate:** Upload your profile and a target role into your favorite AI chat alongside [`CAREERCRUCIBLE_PLAN.md`](CAREERCRUCIBLE_PLAN.md).
 3. **Generate High-Signal Outputs:** Get honest fit scores, skill-gap roadmaps, tailored resumes, company briefs, or calibrated interview guides.
+
+```mermaid
+flowchart LR
+    subgraph Inputs["1. Plain-Text Inputs (shared/)"]
+        I1["Core Resume & Skills\n(1_core_resume.yaml)"]
+        I2["Leadership & STAR Stories\n(2_leadership_and_star.yaml)"]
+        I3["Work Style & Team Bios\n(3_narratives_and_profiles.yaml)"]
+        I4["Target JDs, Resumes\nor Public Postings"]
+    end
+
+    Orch{"CareerCrucible\nSession Orchestrator\n(CAREERCRUCIBLE_PLAN.md)\n• Evidence-Over-Keywords\n• Conflict Resolution"}
+
+    subgraph TrackA["Track A: Job Seekers & Students"]
+        A1["Dual-Axis Fit Score\n& Company Briefs"]
+        A2["Skill-Gap Analysis &\nUpskilling Syllabus"]
+        A3["Tailored Resumes &\nGap-Targeted Prep"]
+    end
+
+    subgraph TrackB["Track B: Hiring Panels"]
+        B1["Blind Normalization\n(Proof vs. Buzzwords)"]
+        B2["Dual-Axis Candidate\nRanking Matrix"]
+        B3["4-Tier Calibrated\nInterview Guides"]
+    end
+
+    subgraph TrackC["Track C: Org & Benchmarking"]
+        C1["Promotion Packets &\nScope Audits"]
+        C2["Team Skill Matrix &\nOnboarding Bios"]
+        C3["Zero-PII Market\nBenchmarking"]
+    end
+
+    Inputs --> Orch
+    Orch --> TrackA
+    Orch --> TrackB
+    Orch --> TrackC
+```
 
 ---
 
 ## Choose Your Track
 
-**CareerCrucible** separates your career data (`shared/`) from the step-by-step guides that use it:
-
-* **For Job Seekers & Students (`candidate/`)** — Turn your work or school history into a reusable profile, score job fit, spot skill gaps, discover free upskilling resources, tailor `.docx` resumes, and practice gap-targeted interviews.
+* **For Job Seekers & Students (`candidate/`)** — Score job fit, spot skill gaps, discover free upskilling resources, tailor `.docx` resumes, and simulate gap-targeted interviews from your structured career profile.
   * Start here: [`candidate/candidate_quickstart.md`](candidate/candidate_quickstart.md) | [`candidate/candidate_handoff_plan.md`](candidate/candidate_handoff_plan.md)
-* **For Hiring Managers & Interview Panels (`interviewer/`)** — Standardize incoming candidate resumes, rank applicants objectively using real proof instead of buzzwords, and generate calibrated verification interview guides.
+* **For Hiring Managers & Interview Panels (`interviewer/`)** — Rank applicants objectively using real proof instead of resume buzzwords, calibrate external company perception, and generate structured verification interview guides.
   * Start here: [`interviewer/hiring_panel_guide.md`](interviewer/hiring_panel_guide.md)
 
-> **Zero-Install Setup (Works With Any AI):**
-> * **Web Chat (ChatGPT, Gemini, Claude):** Upload [`CAREERCRUCIBLE_PLAN.md`](CAREERCRUCIBLE_PLAN.md) at the start of a fresh session to guide your workflow, enforce quality rules, and combine multiple profile files safely.
-> * **Coding & Agentic Environments (Claude Code, Codex, Cursor, Copilot):** Root entry points [`SKILL.md`](SKILL.md), [`AGENTS.md`](AGENTS.md), and [`CLAUDE.md`](CLAUDE.md) automatically load the workflow when you open the repository.
+> **Quick Start in Any AI Chat or Coding Assistant:**
+> * **Web Chat (ChatGPT, Gemini, Claude):** Upload [`CAREERCRUCIBLE_PLAN.md`](CAREERCRUCIBLE_PLAN.md) at the start of a fresh session to route your track, enforce guardrails, and safely combine multiple files.
+> * **Coding Assistants (Claude Code, Codex, Cursor, Copilot):** Root entry points [`SKILL.md`](SKILL.md), [`AGENTS.md`](AGENTS.md), and [`CLAUDE.md`](CLAUDE.md) load the workflow automatically when you open the folder.
 
 ---
 
@@ -45,14 +78,24 @@ Most people keep their career history trapped in static Word documents that have
 
 ---
 
+## Beyond Job Hunting & Extended Guides
+
+The same reusable career profile also powers internal growth, team alignment, and market research:
+
+* **[Beyond Job Hunting (`docs/beyond-job-hunting.md`)](docs/beyond-job-hunting.md)** — Performance reviews & promotion packets, *"How to Work With Me"* team onboarding bios, team skill-matrix & bus-factor audits, calibrating job requisitions, and **role evolution / ground-truth job description audits**.
+* **[Zero-PII Market Benchmarking (`docs/market-benchmarking.md`)](docs/market-benchmarking.md)** — Explore industry demand and build a weighted `market_benchmark.yaml` from public job postings without uploading any personal information.
+* **[Air-Gapped & Intranet Deployments (`docs/air-gapped-deployments.md`)](docs/air-gapped-deployments.md)** — Tips for running **CareerCrucible** on restricted corporate networks, offline local LLMs, and high-privacy environments.
+
+---
+
 ## Repository Structure
 
-> **New here?** Don't let the folder tree intimidate you—you only ever need to touch the starter templates in `shared/` and the guide in either `candidate/` or `interviewer/`.
+*New here? Don't let the folder tree intimidate you—you only ever need to touch the templates in `shared/` and the guide in either `candidate/` or `interviewer/`.*
 
 ```text
 careercrucible/
-├── README.md                                  # Plain-language overview, track selector & technical appendix
-├── CAREERCRUCIBLE_PLAN.md                     # AI session guide, track router & conflict-resolution rules
+├── README.md                                  # Overview, track selector & extended documentation links
+├── CAREERCRUCIBLE_PLAN.md                     # LLM session orchestrator, track router & additive conflict rules
 ├── SKILL.md                                   # Cross-agent skill discovery wrapper
 ├── AGENTS.md                                  # Automatic boot entry point for coding agents (Codex/Cursor/Copilot)
 ├── CLAUDE.md                                  # Automatic boot entry point for Claude Code
@@ -80,25 +123,15 @@ careercrucible/
 
 ---
 
-## Beyond Job Hunting & Extended Guides
-
-Because **CareerCrucible** separates your career facts from the documents generated from them, the same profile files support several internal and exploratory workflows:
-
-* **[Beyond Job Hunting (`docs/beyond-job-hunting.md`)](docs/beyond-job-hunting.md)** — Performance reviews & promotion packets, *"How to Work With Me"* team onboarding bios, team skill-matrix & bus-factor audits, calibrating job requisitions, and **role evolution / ground-truth job description audits**.
-* **[Zero-PII Market Benchmarking (`docs/market-benchmarking.md`)](docs/market-benchmarking.md)** — Explore industry demand and build a weighted `market_benchmark.yaml` from public job postings without uploading personal information.
-* **[Air-Gapped & Intranet Deployments (`docs/air-gapped-deployments.md`)](docs/air-gapped-deployments.md)** — Tips for running **CareerCrucible** on restricted corporate networks, offline local LLMs, and high-OPSEC environments.
-
----
-
 ## 🚧 Tech-Savvy Jargon Zone (For Engineers, Architects & AI Enthusiasts)
 
-If you're here for the under-the-hood design patterns, **CareerCrucible** treats career management and technical interviewing as **declarative, version-controlled infrastructure**:
+*Made it past the folder tree and want to know how the engine actually works under the hood? Welcome—here is the architectural spec without the training wheels:*
 
-* **LLM-Native YAML Schema Architecture:** Decouples canonical career state (`1_core_resume.yaml`, `2_leadership_and_star.yaml`, `3_narratives_and_profiles.yaml`) from ephemeral presentation views (`.docx` resumes, cover letters, Confluence bios, and interviewer rubrics).
-* **Evidence-Gated Weighting (`1–5` Scale):** Enforces an `evidence_over_keywords_rule` requiring `weight >= 4` competencies to be backed by verifiable metrics or project artifacts (`experience` or `open_source`), isolating unsupported claims as `unverified_claims` or capping them at `weight <= 3`.
-* **Anti-Sycophancy & Calibration Guardrail (`Acknowledge → Ground → Calibrate`):** Suppresses uncritical LLM cheerleading across both tracks—anchoring strengths to verifiable evidence while explicitly surfacing scope gaps, trade-offs, and hiring risks.
-* **Deterministic Additive Context Layering:** `CAREERCRUCIBLE_PLAN.md` merges chronological context files, executes pre-execution conflict audits across weights, page limits, and rubrics, halts on contradictions, and applies deterministic "Last-In" override recommendations.
-* **Cross-Track Symmetry & Zero-Dependency Portability:** Maintains parallel candidate (`Track A`) and interviewer (`Track B`) diagnostics with zero runtime dependencies (no Python, Node, LaTeX, or external APIs required), making it natively portable to air-gapped local models (`Ollama`, `vLLM`, `LM Studio`).
+* **LLM-Native YAML Schema Architecture:** Decouples canonical career capability data (`1_core_resume.yaml`, `2_leadership_and_star.yaml`, `3_narratives_and_profiles.yaml`) from downstream prompt views, treating career state as modular, version-controlled configuration rather than static prose.
+* **Evidence-Over-Keywords & Anti-Sycophancy Guardrails:** Enforces hard schema validation requiring any skill rated `weight >= 4` (`1–5` scale) to trace back to concrete `experience` or `open_source` metrics, paired with an **`Acknowledge → Ground → Calibrate`** directive to suppress LLM flattery and surface scope trade-offs.
+* **Dual-Axis Fit & Gap Diagnostics:** Diffs candidate profiles (or blind-normalized applicant YAML) against target role specs and team operating profiles (`team_operating_profile.yaml`) to compute separate **Technical/Domain Fit (`0–100%`)** and **Work-Style/Cultural Alignment (`0–100%`)** scores alongside `1–5` anchored verification rubrics.
+* **Deterministic Additive Context Layering:** Merges multi-file session uploads chronologically via [`CAREERCRUCIBLE_PLAN.md`](CAREERCRUCIBLE_PLAN.md), halts execution on constraint or weight contradictions, and prompts users with a deterministic `"Last-In"` override recommendation.
+* **Zero-Dependency Air-Gapped Portability:** Pure YAML and Markdown execution with zero runtime dependencies (no Python, Node, LaTeX, or external APIs), enabling drop-in deployment across web chats, agentic IDEs (`SKILL.md`, `AGENTS.md`, `CLAUDE.md`), and isolated intranet models.
 
 ---
 
@@ -118,4 +151,4 @@ This project is licensed under the **MIT License** — see the [`LICENSE`](LICEN
 
 ## Acknowledgments & Co-Design
 
-**CareerCrucible** was conceptualized and archected by Jeremiah Stacey—applying software engineering principles of single-source-of-truth data, modular schemas, and declarative guardrails to career management and technical interviewing—and iteratively co-designed with **Google's Gemini** to refine the YAML schema structure, two-sided candidate/interviewer workflows, and prompt templates.
+**CareerCrucible** was conceptualized and architected by Jeremiah Stacey—applying software engineering principles of single-source-of-truth data, modular schemas, and declarative guardrails to career management and technical interviewing—and iteratively co-designed with **Google's Gemini** to refine the YAML schema structure, two-sided candidate/interviewer workflows, and prompt templates.
