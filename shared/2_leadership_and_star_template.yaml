@@ -1,47 +1,74 @@
 # ==============================================================================
-# CareerCrucible Starter Template — Leadership Style & STAR Stories (File 2)
-# Don't worry about YAML syntax! Upload this file + your resume to an AI chat
-# and use the 5-question Work-Style Discovery intake to fill it out for you.
+# CareerCrucible Starter Template — Module 2: Leadership, Work Style & STAR Stories
+# ==============================================================================
+# New to YAML? Don't worry about editing this by hand!
+# Upload this file alongside your `1_core_resume.yaml` into any AI chat and run
+# the 5-question "Interactive Work-Style Discovery Intake" prompt from
+# `candidate/candidate_handoff_plan.md` to fill it out automatically.
 # ==============================================================================
 
 $schema_guide:
   version: "1.4"
   module: "leadership_and_star"
-  purpose: "Behavioral traits, leadership/collaboration philosophy, guiding motto, and STAR proof points for cover letters and interviews."
+  purpose: "Behavioral traits, leadership philosophy, guiding motto, STAR proof points, and optional workflow retrospectives."
   peer_modules:
     core_resume: "1_core_resume.yaml"
     narratives_and_profiles: "3_narratives_and_profiles.yaml"
-  competency_resolution_rule: "Supports nested {core, complementary} objects (preferred) as well as legacy flat strings. Render top-level 'core' headlines on concise resumes; expand 'complementary' sub-competencies for cover letters, job-fit scoring, and interview prep."
+  usage_rule: "Upload alongside 1_core_resume.yaml for cover letters, or standalone for behavioral interview prep."
 
+# Core competencies used in cover letters, summaries, and job-fit evaluation.
+# Supports either a simple list of strings OR nested `core` + `complementary` pillars
+# (only `core` headlines render in concise resume summaries; `complementary` items
+# expand automatically for cover letters, deep job-fit scoring, and interview prep).
 core_competencies:
-  # Supports nested {core, complementary} objects (preferred) or legacy flat strings.
-  # Example:
-  # - core: "Cross-Functional Alignment & Stakeholder Communication"
-  #   complementary:
-  #     - "Scope Definition & Trade-Off Framing"
-  #     - "Collaborative Discovery Across Teams"
-  - core: "Primary Core Competency Headline"
+  - core: "Cross-Functional Alignment & Active Inquiry"
     complementary:
-      - "Supporting Sub-Competency 1"
-      - "Supporting Sub-Competency 2"
+      - "Stakeholder Communication & Shared Scope Alignment"
+  - core: "End-to-End Task Ownership & Accountability"
+    complementary:
+      - "Proactive Bottleneck & Risk Remediation"
+  - core: "Peer-to-Peer Technical Leadership"
+    complementary:
+      - "Mentoring, Code Reviews & Communities of Practice"
 
 leadership_style:
-  guiding_motto: "Your personal guiding principle or problem-solving philosophy."
-  motto_usage_note: "Ideal for cover letters, team bios, LinkedIn, and behavioral interviews; omit from formal resume bullets."
-  communication: "How you align stakeholders, listen actively, and clarify goals across teams."
-  ownership: "How you take end-to-end accountability for bottlenecks, delivery, and quality."
-  collaboration: "How you mentor peers, resolve friction, and share knowledge."
+  guiding_motto: "Your personal problem-solving motto (e.g., 'Leave every system cleaner and clearer than you found it.')"
+  motto_usage_note: "Use in cover letters, team bios, LinkedIn, and behavioral interviews; omit from formal resume bullets."
+  communication: "How you communicate across technical and non-technical stakeholders (e.g., active listening, clarifying questions)."
+  ownership: "How you handle ambiguity, blockers, and end-to-end accountability."
+  collaboration: "How you work with peers, leads, and cross-functional partners."
 
+# Define the behavioral tags you attach to bullets in File 1 and STAR stories below
 behavioral_tag_definitions:
-  # Define reusable behavioral tags referenced in star_proof_points and 1_core_resume.yaml.
-  # Example:
-  # High Ownership: "Taking end-to-end responsibility for complex problems, stability, and delivery outcomes."
-  Behavioral Tag Name: "Concise definition of how this trait or habit shows up in your work."
+  Cross-Functional Alignment: "Bridging gaps across developers, security/compliance, operations, and leadership to align on shared goals."
+  High Ownership: "Taking end-to-end responsibility for complex problems, stability, and delivery outcomes."
+  Technical Governance: "Designing repeatable guardrails and automated checks that protect quality and security."
+  Process Transformation: "Re-architecting slow, manual workflows into fast, automated pipelines."
+  Deep Technical Troubleshooting: "Tracing and resolving elusive root-cause defects across complex systems."
+  Peer-to-Peer Coaching: "Mentoring teammates through collaborative inquiry rather than top-down mandates."
 
+# Structured behavioral stories linked to achievement bullet IDs in 1_core_resume.yaml
 star_proof_points:
   - id: "star-01"
     related_bullets:
       - "exp1-01"
     behavioral_tags:
-      - "Behavioral Tag Name"
-    story: "Situation, Task, Action, and measurable Result (STAR) story demonstrating how you solved a high-stakes problem."
+      - "Process Transformation"
+      - "High Ownership"
+    situation: "Context and problem you faced (keep unclassified/non-proprietary)."
+    task: "What you were responsible for achieving."
+    action: "Concrete steps you took, tools used, and how you collaborated."
+    result: "Quantified business or engineering outcome."
+
+# Optional: Track recurring friction points or blind spots in your strategies and workflows
+# alongside concrete countermeasures (per Guardrail #12: friction_retrospective_rule).
+# Once resolved and proven over time, promote strong examples into `star_proof_points`.
+workflow_retrospectives: []
+  # - id: "retro-01"
+  #   pattern: "Short Canonical Name for Recurring Workflow Friction"
+  #   category: "Communication | Execution | Planning | Tooling"
+  #   frequency: "occasional" # one-off | occasional | recurring
+  #   status: "mitigating" # active | mitigating | mitigated
+  #   evidence: "Observable session or project evidence where this friction slowed progress."
+  #   countermeasure: "Concrete checklist step, guardrail, or habit change applied to prevent recurrence."
+  #   promoted_to: null # Optional: star-XX ID or guardrail reference once proven
