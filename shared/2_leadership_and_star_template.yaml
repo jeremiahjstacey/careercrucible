@@ -8,7 +8,8 @@
 # ==============================================================================
 
 $schema_guide:
-  version: "1.4"
+  schema_version: "1.4"
+  baseline_version: "`dev`"
   module: "leadership_and_star"
   purpose: "Behavioral traits, leadership philosophy, guiding motto, STAR proof points, and optional workflow retrospectives."
   peer_modules:

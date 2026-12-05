@@ -2,6 +2,7 @@
 
 **Module:** `orchestrator`
 **Schema Compatibility:** `v1.4`
+**Release Baseline:** `dev`
 **Primary Entry Points:** `README.md`, `SKILL.md`, `AGENTS.md`, `CLAUDE.md`, `candidate/candidate_handoff_plan.md`, `interviewer/hiring_panel_guide.md`
 
 ---
@@ -30,6 +31,9 @@ When multiple files, overlays, or user instructions are loaded in a single sessi
 ### Conflict-Resolution Protocol
 * **Surface Contradictions Before Generating:** If a user prompt conflicts with a schema constraint (e.g., asking for a 3-page resume when `max_pages: 2` is set, or asking to highlight a `weight: 2` legacy skill without matching JD evidence), explicitly flag the conflict, cite the active rule, and confirm whether to apply a one-time session override or update the underlying YAML.
 * **Preserve Backward Compatibility:** Support both nested `{core, complementary}` competency objects (`v1.4`) and legacy flat string lists (`v1.3`) seamlessly.
+* **Two-Tier Versioning Contract (`schema_version` vs. `baseline_version`):**
+  * **`schema_version` (`MAJOR.MINOR`, e.g., `"1.4"`):** Governs structural YAML compatibility across `shared/*.yaml` and user profiles (`base_schema_version` in personal datasets). Only incremented when YAML keys or structural contracts change.
+  * **`baseline_version` (`vX.Y.Z` or `vX.Y.Z-rc.N`):** Tracks the exact Git release/RC snapshot. Remains `"dev"` (or `**Release Baseline:** \`dev\`` in Markdown) on `main` to keep commit history free of version-bump noise, and is stamped automatically into release archives by `.github/workflows/rc-tag.yml`.
 
 ---
 

@@ -5,7 +5,8 @@
 # ==============================================================================
 
 $schema_guide:
-  version: "1.3"
+  schema_version: "1.4"
+  baseline_version: "`dev`"
   module: "core_resume"
   purpose: "Master career history, weighted skills, active upskilling, awards, and resume generation rules."
   peer_modules:

@@ -1,5 +1,5 @@
 # [Your Name] — CareerCrucible Candidate Handoff Plan
-
+**Release Baseline:** `dev`
 **Current Schema Version:** `v1.4`  
 **Target Output Standard:** ATS-Optimized Resume (`max_pages: 2` [or `1` for students], `max_words_per_bullet: 28`)  
 **Last Updated:** [YYYY-MM-DD]

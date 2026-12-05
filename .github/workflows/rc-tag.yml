@@ -2,25 +2,21 @@
 name: Auto-RC Tagging
 
 on:
-  push:
-    branches: [main]
-
   workflow_run:
     workflows: ["CI Sanity Checks"]
     types: [completed]
     branches: [main]
 
-
 permissions:
   contents: write
-  
-env:  
+
+env:
   BETA_CLAMP_ZERO: "true"
   GH_TOKEN: ${{ github.token }}
 
 jobs:
   auto-rc-tag:
-    name: Mint SemVer RC Tag
+    name: Mint SemVer RC Tag & Stamp Release Artifacts
     if: github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     steps:
@@ -28,7 +24,7 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Calculate SemVer target & push RC tag
+      - name: Calculate SemVer target & stamp release bundle
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -63,6 +59,21 @@ jobs:
 
           NEW_TAG="v${TARGET}-rc.${NEXT_RC}"
           echo "Minting tag: ${NEW_TAG}"
+
+          STAGE_DIR="dist/careercrucible-${NEW_TAG}"
+          mkdir -p "${STAGE_DIR}"
+          rsync -a --exclude='.git' --exclude='.github' --exclude='.githooks' --exclude='dist' ./ "${STAGE_DIR}/"
+
+          find "${STAGE_DIR}" -type f -name '*.md' -exec sed -i "s/\*\*Release Baseline:\*\* \`dev\`/\*\*Release Baseline:\*\* \`${NEW_TAG}\`/g" {} +
+          find "${STAGE_DIR}" -type f -name '*.yaml' -exec sed -i "s/^  baseline_version: \"dev\"/  baseline_version: \"${NEW_TAG}\"/g" {} +
+
+          (cd dist && zip -rq "careercrucible-${NEW_TAG}.zip" "careercrucible-${NEW_TAG}" && tar -czf "careercrucible-${NEW_TAG}.tar.gz" "careercrucible-${NEW_TAG}")
+
           git tag -a "${NEW_TAG}" -m "Release Candidate ${NEW_TAG}"
           git push origin "${NEW_TAG}"
-          gh release create "${NEW_TAG}" --prerelease --title "${NEW_TAG}" --generate-notes
+          gh release create "${NEW_TAG}" \
+            "dist/careercrucible-${NEW_TAG}.zip" \
+            "dist/careercrucible-${NEW_TAG}.tar.gz" \
+            --prerelease \
+            --title "${NEW_TAG}" \
+            --generate-notes

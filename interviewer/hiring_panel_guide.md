@@ -1,4 +1,5 @@
 # CareerCrucible — Hiring Panel & Interview Calibration Guide
+**Release Baseline:** `dev`
 
 **Rank applicants fairly on proven results, catch resume buzzwords early, and run consistent interviews anchored to how your team actually works**—by organizing incoming resumes into simple, side-by-side profiles that any AI assistant can score and audit.
 
