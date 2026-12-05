@@ -1,5 +1,7 @@
 # Running CareerCrucible in Air-Gapped & Intranet Environments
 
+> **In Plain English:** *"Air-gapped"* simply means running AI tools inside a locked-down corporate or government network with no outside internet access. Because **CareerCrucible** is just plain-text YAML and Markdown files, HR teams and employees can use it on internal company AI tools without sending sensitive career or applicant data to public cloud servers.
+
 **CareerCrucible** is designed with **zero external dependencies**—no cloud APIs, no Python/Node package installs, no LaTeX compilers, and no third-party SaaS plugins. Every workflow runs natively on plain-text YAML and Markdown inside local LLMs (e.g., Ollama, vLLM, LM Studio) or restricted corporate intranet chat interfaces.
 
 ---

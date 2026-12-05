@@ -1,3 +1,9 @@
+# ==============================================================================
+# CareerCrucible Starter Template — Leadership Style & STAR Stories (File 2)
+# Don't worry about YAML syntax! Upload this file + your resume to an AI chat
+# and use the 5-question Work-Style Discovery intake to fill it out for you.
+# ==============================================================================
+
 $schema_guide:
   version: "1.4"
   module: "leadership_and_star"
@@ -39,4 +45,3 @@ star_proof_points:
     behavioral_tags:
       - "Behavioral Tag Name"
     story: "Situation, Task, Action, and measurable Result (STAR) story demonstrating how you solved a high-stakes problem."
-

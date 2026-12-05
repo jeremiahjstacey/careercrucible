@@ -1,3 +1,9 @@
+# ==============================================================================
+# CareerCrucible — Core Resume & Skills Template (File 1)
+# New to YAML? Don't worry about the formatting or syntax! Just upload this file
+# alongside your current resume into an AI chat and ask the AI to fill it out.
+# ==============================================================================
+
 $schema_guide:
   version: "1.3"
   module: "core_resume"

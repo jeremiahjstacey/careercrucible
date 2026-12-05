@@ -1,48 +1,49 @@
 # [Your Name] — CareerCrucible Candidate Handoff Plan
 
+**How to Use This File:** Think of this document as your personal instruction manual for the AI. Upload it alongside your career YAML files so the AI follows your formatting preferences, privacy rules, and tone guidelines—and use the copy-paste prompts in Section 3 to run any career workflow in seconds.
+
 **Current Schema Version:** `v1.4`  
 **Target Output Standard:** ATS-Optimized Resume (`max_pages: 2` [or `1` for students], `max_words_per_bullet: 28`)  
 **Last Updated:** [YYYY-MM-DD]
 
 ---
 
-## 1. Core Candidate Upload Matrix (What to Attach per Task)
+## 1. Quick Upload Cheat Sheet (What to Attach per Task)
 
-| Task | Files to Upload |
+| What You Want to Do | Files to Upload |
 | :--- | :--- |
-| **Onboard leadership, STAR & work-style profiles** | `1_core_resume.yaml` + `shared/2_leadership_and_star_template.yaml` + `shared/3_narratives_and_profiles_template.yaml` |
-| **Discover matching job postings** | `1_core_resume.yaml` (+ target location, remote preference, or role focus) |
-| **Research target employer & culture brief** | Company Name + Job Description (+ optional `2_leadership_and_star.yaml` & `3_narratives_and_profiles.yaml`) |
-| **Score job fit / match rating (Dual-Axis)** | `1_core_resume.yaml` + optional `2_leadership_and_star.yaml` & `3_narratives_and_profiles.yaml` + Job Description |
-| **Analyze skill gaps & free upskilling resources** | `1_core_resume.yaml` + 1–3 Job Descriptions |
-| **Self-audit unverified skills** | `1_core_resume.yaml` only |
-| **Tailor a resume** | `1_core_resume.yaml` + This Handoff Plan |
-| **Generate Resume + Cover Letter** | `1_core_resume.yaml` + `2_leadership_and_star.yaml` + This Handoff Plan |
-| **Role-specific & gap-targeted interview prep** | `1_core_resume.yaml` + `2_leadership_and_star.yaml` + Job Description |
-| **General behavioral STAR drill** | `2_leadership_and_star.yaml` only |
+| **Set up your work style, stories & team bio** | `1_core_resume.yaml` + `shared/2_leadership_and_star_template.yaml` + `shared/3_narratives_and_profiles_template.yaml` |
+| **Find matching job postings** | `1_core_resume.yaml` (+ your target city, remote preference, or role focus) |
+| **Research a target company & culture** | Company Name + Job Description (+ optional `2_leadership_and_star.yaml` & `3_narratives_and_profiles.yaml`) |
+| **Check how well you fit a job (Skills + Culture)** | `1_core_resume.yaml` + optional `2_leadership_and_star.yaml` & `3_narratives_and_profiles.yaml` + Job Description |
+| **Spot skill gaps & find free learning resources** | `1_core_resume.yaml` + 1–3 Job Descriptions |
+| **Double-check your resume for unbacked claims** | `1_core_resume.yaml` only |
+| **Tailor a resume for a specific job** | `1_core_resume.yaml` + This Handoff Plan |
+| **Generate a tailored Resume + Cover Letter** | `1_core_resume.yaml` + `2_leadership_and_star.yaml` + This Handoff Plan |
+| **Prep for a specific job interview** | `1_core_resume.yaml` + `2_leadership_and_star.yaml` + Job Description |
+| **Practice general behavioral (STAR) stories** | `2_leadership_and_star.yaml` only |
 
-*(Looking for Team Bios, LinkedIn copy, Performance Reviews, or Zero-PII Market Benchmarking? See [`docs/beyond-job-hunting.md`](../docs/beyond-job-hunting.md) and [`docs/market-benchmarking.md`](../docs/market-benchmarking.md).)*
+*(Looking for Team Bios, LinkedIn copy, Performance Reviews, or Salary/Market Benchmarking? See [`docs/beyond-job-hunting.md`](../docs/beyond-job-hunting.md) and [`docs/market-benchmarking.md`](../docs/market-benchmarking.md).)*
 
 ---
 
-## 2. Active Guardrails & Data Rules
+## 2. Your Personal Rules & Guardrails
 
-1. **Sensitive Info Boundary:** Never insert confidential, proprietary, or restricted program/client details into generated outputs.
-2. **Evidence-Over-Keywords Rule:** Any skill rated `weight >= 4` must be backed by at least one concrete metric or project bullet in `experience` or `open_source`.
-3. **Title Integrity Rule:** Always represent formal HR titles accurately; frame acting or cross-team scope clearly (e.g., *"operating in an Agile Lead capacity"*).
-4. **Layout Standard:** Enforce `max_pages` (`1` or `2`) and a maximum of **28 words per bullet**.
-5. **Skill Weight Filtering:** Include `weight >= 4` skills by default; promote `weight: 3` skills only when matched to the target job description; omit `weight <= 2` legacy skills unless explicitly requested.
-6. **Upskilling Promotion & Syllabus Rule:** When an item in `target_upskilling` is completed with hands-on proof (lab, certification, or project), move it into `skills` at `weight: 3`. Whenever identifying skill gaps and recommending free learning resources, proactively offer to generate a time-boxed study syllabus tailored to the user's schedule constraints (e.g., full-time job or student course load, target timeline, and weekly hours) with concrete milestone proof artifacts.
-7. **Guiding Motto Placement Rule:** Use your personal problem-solving motto in cover letters, LinkedIn bios, team pages, and interviews—keep formal resume bullets focused on concise action-and-metric statements.
-8. **Anti-Sycophancy & Expectation Calibration (`Acknowledge → Ground → Calibrate`):** Never inflate job-fit scores or flatter the candidate with unsupported superlatives. Ground every strength in verified `experience` or `open_source` evidence, and explicitly flag scope gaps, missing domain requirements, or tough interview questions the candidate should prepare to defend.
-9. **Continuous Value-Tuning & Overlap Consolidation:** Separate rapid, divergent capture from periodic convergent refactoring. When auditing or updating `1_core_resume.yaml`, `2_leadership_and_star.yaml`, and `3_narratives_and_profiles.yaml`, proactively surface overlapping skills, duplicate behavioral tags, or redundant principles and propose targeted diffs to consolidate them into sharp, non-redundant pillars.
-10. **Hierarchical `core` → `complementary` Competency Resolution:** When `core_competencies` in `2_leadership_and_star.yaml` uses nested `core` and `complementary` keys, render only top-level `core` headlines in concise resume summaries, and deterministically expand mapped `complementary` sub-competencies for deep-dive cover letters, job-fit scoring, and interview prep. (Remain backward-compatible with legacy flat lists.)
-11. **Pre-Application Company Research & Perception Calibration Rule:** When generating a pre-application employer brief, triangulate multiple public signals (employee review themes, engineering/company blogs, recent news, and job-description cues), separate recurring organizational patterns from isolated or outdated outliers, flag offline limitations if browsing is disabled, and translate potential work-style friction points into neutral, high-signal questions for the candidate to verify during interviews.
+1. **Keep Private Info Private (Sensitive Info Boundary):** Never include confidential company secrets, proprietary project details, or restricted client information in generated resumes or cover letters.
+2. **Real Proof Over Buzzwords (`Evidence-Over-Keywords`):** Any skill rated `weight >= 4` (top proficiency) must be backed by at least one concrete metric, project outcome, or accomplishment in `experience` or `open_source`.
+3. **Honest Job Titles (`Title Integrity Rule`):** Always list your official HR job title accurately, and describe acting or cross-team leadership clearly (for example, *"operating in an Agile Lead capacity"*).
+4. **Clean, Concise Formatting:** Keep resumes within `max_pages` (`1` or `2` pages) and cap every bullet point at **28 words or fewer**.
+5. **Show Your Strongest Skills First:** Include top skills (`weight >= 4`) by default; bring in supporting skills (`weight: 3`) only when they match the job posting; leave out outdated or minor skills (`weight <= 2`) unless asked.
+6. **Turn Learning Into Resume Proof (`Upskilling Promotion & Syllabus Rule`):** Once you finish a goal in `target_upskilling` with hands-on proof (a lab, certification, or project), promote it to `skills` at `weight: 3`. Whenever the AI spots a skill gap and shares free resources, ask it to build a step-by-step study schedule tailored to your weekly free hours.
+7. **Where to Use Your Personal Motto:** Save your guiding problem-solving motto for cover letters, LinkedIn summaries, team bios, and interviews—keep formal resume bullets strictly focused on actions and measurable results.
+8. **Honest Feedback Over Flattery (`Acknowledge → Ground → Calibrate`):** Never inflate job-fit scores or flatter you with empty buzzwords. Ground every strength in real proof from your files, and clearly flag missing requirements or tough interview questions you should prepare to answer.
+9. **Keep Your Career Files Clean & Duplicate-Free:** When updating `1_core_resume.yaml`, `2_leadership_and_star.yaml`, and `3_narratives_and_profiles.yaml`, ask the AI to spot overlapping skills, repeated personality tags, or redundant bullet points and suggest clean merges.
+10. **Smart Skill Grouping (`core` → `complementary` Resolution):** When your strengths in `2_leadership_and_star.yaml` are grouped into broad headlines (`core`) and detailed sub-skills (`complementary`), use only the broad headlines on short resumes, and expand the detailed sub-skills in cover letters, fit checks, and interview prep.
+11. **Balanced Company Research (`Pre-Application Perception Calibration`):** When researching a prospective employer, look across multiple public sources (employee reviews, engineering blogs, news, and job posts), separate recurring patterns from one-off complaints, note if live web search is turned off, and turn potential culture friction points into neutral, smart questions you can ask during your interview.
 
 ---
 
 ## 3. Copy-Paste Candidate Prompts
-
 
 * **Discover Matching Job Postings** *(Upload `1_core_resume.yaml`)*:
   > *"Search for active job postings matching my core `weight >= 4` skills, `summaries` target roles, and `contact.address` metro area (or specify target city/remote preference). Return 4–5 strong-fit roles with title, company, location/work mode, compensation range (if listed), a summary of core skill overlaps, and notable stack gaps to watch—before generating any resume text."*
@@ -54,9 +55,7 @@
   > *"Compare `1_core_resume.yaml` (plus `core_competencies`, `leadership_style`, and `how_to_work_with_me` in Files 2 and 3, if attached) against this job description. Calculate separate **Technical/Domain Fit (`0–100%`)** and **Work-Style/Cultural Alignment (`0–100%`)** scores alongside an overall **Composite Match Rating (`0–100%`)** weighted by skill scores (`1–5`) and `last_used` recency. Break down: (1) Verified Technical & Leadership Matches, (2) Partial/Transferable Matches (`weight: 3` or `complementary` competencies), (3) Work-Style Friction Points or Operating-Norm Questions to Ask, and (4) Missing Requirements—before generating any resume text: [paste job description]"*
 
 * **Identify Skill Gaps & Free Upskilling Resources** *(Upload `1_core_resume.yaml`)*:
-
   > *"Audit my `skills` and `experience` in `1_core_resume.yaml` against the job description(s) below. Rank the top 3–5 missing or underweight skills by leverage, recommend specific **free** learning resources (official docs, hands-on labs, open-source repos, or free courses—or topic names if offline) to close each gap, output an updated `target_upskilling` YAML snippet I can paste into File 1, and offer to build a time-boxed study syllabus tailored to my weekly schedule: [paste job description(s)]"*
-
 
 * **Evidence-Over-Keywords Self-Audit** *(Upload `1_core_resume.yaml`)*:
   > *"Audit `1_core_resume.yaml` against the `evidence_over_keywords_rule`. List any skill rated `weight >= 3` that lacks a clear backing accomplishment or metric in `experience` or `open_source`, and suggest either a concrete bullet I could add or a weight adjustment so my resume stands up to technical screening."*

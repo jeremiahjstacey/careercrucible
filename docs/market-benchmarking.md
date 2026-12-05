@@ -1,13 +1,13 @@
 # Zero-PII Market & Skill Benchmarking
 
-You do **not** need to upload your personal resume to get value from **CareerCrucible**. Privacy-conscious users, students choosing electives, career changers, and hiring managers can feed **5–15 public job postings** into the blank `1_core_resume_template.yaml` schema to reverse-engineer what an industry is asking for.
+You do **not** need to upload your personal resume—or any personal information ("Zero-PII")—to get value from **CareerCrucible**. Privacy-conscious users, students choosing electives, career changers, and hiring managers can paste **5–15 public job postings** alongside the blank `1_core_resume_template.yaml` file to see exactly what skills and outcomes employers are asking for right now.
 
 ---
 
 ## How It Works
 1. Collect 5–15 target job descriptions for a specific role (e.g., *Platform Engineer*, *Scrum Master*, or *Data Analyst*).
 2. Upload the blank **`shared/1_core_resume_template.yaml`** alongside those postings.
-3. Ask the LLM to synthesize a **`market_benchmark.yaml`** where skills are weighted by frequency (`weight: 5` = core requirement across 80%+ of postings; `weight: 3` = common differentiator).
+3. Ask the AI to synthesize a **`market_benchmark.yaml`** profile where skills are ranked by how often they appear (`weight: 5` = core must-have across 80%+ of postings; `weight: 3` = common differentiator).
 
 ---
 
