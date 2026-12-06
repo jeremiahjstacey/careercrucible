@@ -123,6 +123,7 @@ flowchart LR
 
 | Guide | What It Covers |
 | :--- | :--- |
+| [`docs/architecture/README.md`](docs/architecture/README.md) | **System & Lifecycle Architecture**—end-to-end macro workflow, foundation layering, hiring calibration topology, and post-hire growth architecture. |
 | [`docs/usecases/README.md`](docs/usecases/README.md) | **Actor & Use Case Catalog**—quantifiable inventory of 37 actor behaviors, lifecycle flowcharts, two-sided interview intersections, and backlog gaps. |
 | [`docs/beyond-job-hunting.md`](docs/beyond-job-hunting.md) | Performance reviews, promotion packets, *"How to Work With Me"* team charters, squad bus-factor audits, and role-evolution audits. |
 | [`docs/market-benchmarking.md`](docs/market-benchmarking.md) | **Zero-PII Market Benchmarking**—paste 5–15 public job postings to see what skills employers actually require without uploading a personal resume. |
@@ -156,6 +157,12 @@ careercrucible/
 │   ├── beyond-job-hunting.md
 │   ├── market-benchmarking.md
 │   ├── air-gapped-deployments.md
+│   ├── architecture/                  # System & Macro Lifecycle Architecture Diagrams
+│   │   ├── README.md
+│   │   ├── careercrucible_foundation_architecture.md
+│   │   ├── careercrucible_hiring_architecture.md
+│   │   ├── careercrucible_macro_architecture.md
+│   │   └── careercrucible_post_hire_architecture.md
 │   └── usecases/                      # Actor & Use Case Catalog (6 actors, 37 cases & flowcharts)
 │       ├── README.md
 │       ├── application_user.md
