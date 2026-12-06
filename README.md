@@ -57,9 +57,6 @@ flowchart LR
 
 ## Choose Your Track
 
-
-## Choose Your Track
-
 ### Candidate Track: For Job Seekers & Students (`candidate/`)
 * **Quick-Start Guide:** [`candidate/candidate_quickstart.md`](candidate/candidate_quickstart.md) — Get up and running in 15 minutes (includes guidance for college students and career changers).
 * **Session Control & Prompts:** [`candidate/candidate_handoff_plan.md`](candidate/candidate_handoff_plan.md) — Copy-paste prompts for job discovery, pre-application company briefs, dual-axis fit scoring, skill-gap upskilling syllabi, tailored `.docx` resumes, and gap-targeted interview prep.
