@@ -18,15 +18,17 @@
 
 ## Quantifiable Coverage Summary
 
+
 | Actor | Catalog File | Baseline Anchor | Total | `✅ Realized` | `⚠️ Partial` | `🚧 Backlog` |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
-| **Application User** | [`application_user.md`](application_user.md) | `CAREERCRUCIBLE_PLAN.md`, `shared/` | **6** | 4 | 1 | 1 |
+| **Application User** | [`application_user.md`](application_user.md) | `CAREERCRUCIBLE_PLAN.md`, `shared/` | **6** | 4 | 2 | 0 |
 | **Candidate** | [`candidate.md`](candidate.md) | `candidate/` | **11** | 7 | 0 | 4 |
 | **Student / Entry-Level Applicant** | [`student_applicant.md`](student_applicant.md) | `candidate/candidate_quickstart.md` | **4** | 3 | 1 | 0 |
-| **Hiring Manager** | [`hiring_manager.md`](hiring_manager.md) | `interviewer/`, `docs/beyond-job-hunting.md` | **11** | 7 | 0 | 4 |
+| **Hiring Manager** | [`hiring_manager.md`](hiring_manager.md) | `interviewer/`, `docs/beyond-job-hunting.md` | **12** | 8 | 1 | 3 |
 | **Interview Panel** | [`interview_panel.md`](interview_panel.md) | `interviewer/hiring_panel_guide.md` | **6** | 4 | 0 | 2 |
 | **Employee / Individual Contributor** | [`employee.md`](employee.md) | `docs/beyond-job-hunting.md` | **7** | 4 | 1 | 2 |
-| **Total Across All Actors** | — | — | **45** | **29** | **3** | **13** |
+| **Total Across All Actors** | — | — | **46** | **30** | **5** | **11** |
+
 
 ---
 
@@ -36,7 +38,7 @@ CareerCrucible’s core thesis is that hiring works best when both sides evaluat
 
 | Interaction Stage | Candidate Side | Employer Side (`Hiring Manager` / `Interview Panel`) | Shared Underlying Standard |
 | :--- | :--- | :--- | :--- |
-| **Role & Culture Fit** | `UC-CN-02` (Company Brief) & `UC-CN-03` (Dual-Axis Fit Score) | `UC-HM-01` (Team Profile), `UC-HM-09` (Calibrated JD) & `UC-HM-04` (Dual-Axis Rank) | Capability proof + real day-to-day working style |
+| **Role & Culture Fit** | `UC-CN-02` (Company Brief) & `UC-CN-03` (Dual-Axis Fit Score) | `UC-HM-01` (Team Profile), `UC-HM-12` (Perception Brief), `UC-HM-09` (Calibrated JD) & `UC-HM-04` (Dual-Axis Rank) | Capability proof + real day-to-day working style |
 | **Evidence Verification** | `UC-CN-05` (STAR Mapping), `UC-CN-06` (`.docx` Resume) & `UC-CN-09` (Outreach) | `UC-IP-01` (Blind Review) & `UC-IP-06` (Evidence Appendix) `[🚧 Backlog]` | Metric-backed outcomes (`weight >= 4`) over buzzwords |
 | **Live Interview Calibration** | `UC-CN-07` (Gap-Targeted Interview Prep) | `UC-HM-05` (4-Tier Guide) & `UC-IP-03`/`04` (`1–5` Rubric Scoring) | Probing specific evidence gaps rather than trivia |
 | **Offer & Closing Alignment** | `UC-CN-10` (Offer & Negotiation Brief) `[🚧 Backlog]` | `UC-HM-10` (Candidate Closing & Role-Fit Brief) `[🚧 Backlog]` | Market-benchmarked leveling + explicit team alignment |
@@ -48,7 +50,7 @@ CareerCrucible’s core thesis is that hiring works best when both sides evaluat
 
 ### Foundation & Entry (`3`)
 1. **`UC-AU-01` (`⚠️ Partial`):** Interactive startup track router in `CAREERCRUCIBLE_PLAN.md` so first-time users don't have to hunt through folders.
-2. **`UC-AU-02` (`🚧 Backlog`):** Guided "interview-to-YAML" bootstrap workflow in `shared/` to eliminate manual YAML syntax friction.
+2. **`UC-AU-02` (`⚠️ Partial`):** Candidate/IC YAML bootstrap prompts exist (`candidate/candidate_quickstart.md` Steps 1–2); add unified `shared/` bootstrap router for `team_operating_profile.yaml`.
 3. **`UC-ST-04` (`⚠️ Partial`):** Capstone/portfolio project scoping prompt in `candidate/candidate_quickstart.md` for entry-level applicants lacking production metrics.
 
 ### Candidate & Two-Sided Handoffs (`5`)
@@ -59,7 +61,7 @@ CareerCrucible’s core thesis is that hiring works best when both sides evaluat
 8. **`UC-IP-06` (`🚧 Backlog`):** Structured YAML Evidence Appendix ingestion in `shared/` and `interviewer/hiring_panel_guide.md`.
 
 ### Employer & Hiring Panel (`5`)
-9. **`UC-HM-09` (`🚧 Backlog`):** Calibrated Job Description & phone-screen question generator in `interviewer/hiring_panel_guide.md` bridging `UC-HM-01`/`02` to `UC-HM-05`.
+9. **`UC-HM-09` (`⚠️ Partial`):** Calibrated JD prompt exists in `docs/beyond-job-hunting.md` (Section 4); link `team_operating_profile.yaml` and add 3–5 recruiter phone-screen questions in `interviewer/hiring_panel_guide.md`.
 10. **`UC-IP-05` (`🚧 Backlog`):** Pre-debrief bias and grader-drift audit prompt in `interviewer/hiring_panel_guide.md` to enforce *Evidence-Over-Vibes* on completed `1–5` scorecards.
 11. **`UC-HM-06` (`🚧 Backlog`):** Post-interview debrief synthesis workflow in `interviewer/hiring_panel_guide.md` to aggregate panelist rubrics against `team_operating_profile.yaml`.
 12. **`UC-HM-10` (`🚧 Backlog`):** Candidate closing & role-fit brief in `interviewer/hiring_panel_guide.md` mapping team strengths to finalist goals.

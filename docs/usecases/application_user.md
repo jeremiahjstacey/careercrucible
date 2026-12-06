@@ -18,7 +18,7 @@ flowchart TD
     subgraph SG_Entry["1. Session Entry"]
         direction TB
         UC01["UC-AU-01: Initialize Session & Select Track [⚠️ Partial]"]
-        UC02["UC-AU-02: Bootstrap Baseline YAML [🚧 Backlog]"]
+        UC02["UC-AU-02: Bootstrap Baseline YAML [⚠️ Partial]"]
     end
 
     subgraph SG_Runtime["2. Runtime Orchestration"]
@@ -46,8 +46,7 @@ flowchart TD
 
     class AU actorNode
     class UC03,UC04,UC05,UC06 realizedNode
-    class UC01 partialNode
-    class UC02 backlogNode
+    class UC01, UC02 partialNode
     class SG_Entry,SG_Runtime,SG_Exit groupBox
 ```
 
@@ -58,7 +57,7 @@ flowchart TD
 | ID | Behavior (What the Actor Does) | Explicit Value (What the Actor Gets) | Status | Anchor / Backlog Note |
 | :--- | :--- | :--- | :--- | :--- |
 | **UC-AU-01** | **Initialize Session & Select Track:** Starts a session with `CAREERCRUCIBLE_PLAN.md` and declares their active workflow (`Candidate`, `Hiring Panel`, or `Extended`). | Routes the AI orchestrator into the exact prompt rules and guardrails needed without manual folder hunting. | `⚠️ Partial` | Manual guide selection today; add interactive startup router in `CAREERCRUCIBLE_PLAN.md`. |
-| **UC-AU-02** | **Bootstrap Baseline YAML:** Provides raw career notes, an old resume, or a rough job description to populate starter YAML templates. | Eliminates manual YAML syntax and blank-page friction while structuring data into validated plain text. | `🚧 Backlog` | Add guided "interview-to-YAML" bootstrap workflow in `shared/`. |
+| **UC-AU-02** | **Bootstrap Baseline YAML:** Provides raw career notes, an old resume, or a rough job description to populate starter YAML templates. | Eliminates manual YAML syntax and blank-page friction while structuring data into validated plain text. | `⚠️ Partial` | Candidate/IC intake prompts exist (`candidate_quickstart.md` Steps 1–2); add unified `shared/` bootstrap router for `team_operating_profile.yaml`. |
 | **UC-AU-03** | **Layer Context Overlays:** Combines base YAML schemas with custom preference files (`candidate_handoff_plan.md`) or target role descriptions. | Customizes tone, formatting, and targeting rules per session without mutating core source-of-truth files. | `✅ Realized` | `CAREERCRUCIBLE_PLAN.md` (Additive merging) |
 | **UC-AU-04** | **Resolve Schema & Rule Conflicts:** Reviews and approves/rejects conflict diffs surfaced when overrides collide with baseline constraints (`max_pages`, `max_words_per_bullet`, title integrity). | Prevents silent AI rule-breaking and preserves full human control over hard guardrails before generation. | `✅ Realized` | `CAREERCRUCIBLE_PLAN.md` (Conflict-resolution rules) |
 | **UC-AU-05** | **Enforce Zero-PII / Air-Gapped Execution:** Strips personally identifiable information or loads the repo into a local/offline LLM (`Ollama`, `LM Studio`, `vLLM`). | Enables sensitive HR/market analysis without exposing private data to external cloud APIs. | `✅ Realized` | `docs/market-benchmarking.md`, `docs/air-gapped-deployments.md` |

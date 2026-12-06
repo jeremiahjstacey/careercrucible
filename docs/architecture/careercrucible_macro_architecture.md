@@ -1,8 +1,9 @@
-# CareerCrucible High-Level Macro Architecture (v2 — Full 45-Use-Case Scope)
+# CareerCrucible High-Level Macro Architecture (Full 46-Use-Case Scope)
 
 ## Overview
 
-This lightweight macro map provides an executive navigation view of **CareerCrucible’s end-to-end architecture** across all **45 use cases** (`29 Realized`, `3 Partial`, `13 Backlog`). Rather than rendering every individual node in a single crowded graph, it shows how the **Plain-Text YAML Spine** connects the **Entry Bridge**, **Two-Sided Hiring Arena**, and **Post-Hire Growth Flywheel**, linking out to the detailed domain diagrams.
+This lightweight macro map provides an executive navigation view of **CareerCrucible’s end-to-end architecture** across all **46 use cases** (`30 Realized`, `5 Partial`, `11 Backlog`). Rather than rendering every individual node in a single crowded graph, it shows how the **Plain-Text YAML Spine** connects the **Entry Bridge**, **Two-Sided Hiring Arena**, and **Post-Hire Growth Flywheel**, linking out to the detailed domain diagrams.
+
 
 ---
 
@@ -12,7 +13,7 @@ This lightweight macro map provides an executive navigation view of **CareerCruc
 flowchart LR
     subgraph Core ["Plain-Text YAML Spine (Application User)"]
         direction LR
-        Init["1. Session & Guardrails<br/>UC-AU-01 (⚠️) | UC-AU-02 (🚧)<br/>UC-AU-03 to 05 (✅)"]
+        Init["1. Session & Guardrails<br/>UC-AU-01, 02 (⚠️)<br/>UC-AU-03 to 05 (✅)"]
         YAML[("Plain-Text Schemas<br/>Resume | STAR | Narratives | Team Profile")]
         Persist["Persist State<br/>UC-AU-06 (✅)"]
     end
@@ -24,7 +25,7 @@ flowchart LR
     subgraph Hiring ["Two-Sided Hiring Arena"]
         direction TB
         Cand["3A. Candidate Track<br/>UC-CN-01 to 07 (✅)<br/>UC-CN-08 to 11 (🚧)"]
-        Emp["3B. Employer Track (HM & Panel)<br/>UC-HM-01 to 05 & UC-IP-01 to 04 (✅)<br/>UC-HM-06, 09–11 & UC-IP-05, 06 (🚧)"]
+        Emp["3B. Employer Track (HM & Panel)<br/>UC-HM-01 to 05, 12 & UC-IP-01 to 04 (✅)<br/>UC-HM-09 (⚠️) | UC-HM-06, 10–11 & UC-IP-05, 06 (🚧)"]
         Cand <-->|"Calibrated Evidence, Rubrics & Feedback"| Emp
     end
 
@@ -59,6 +60,6 @@ flowchart LR
 ## Detailed Domain Diagrams
 
 1. **[System Foundation & Student Entry (`careercrucible_foundation_architecture.md`)](careercrucible_foundation_architecture.md)** — Session initialization (`UC-AU-01`–`06`), human-in-the-loop rule conflict resolution, Zero-PII/air-gapped execution, and non-traditional student evidence translation (`UC-ST-01`–`04`).
-2. **[Two-Sided Hiring Architecture (`careercrucible_hiring_architecture.md`)](careercrucible_hiring_architecture.md)** — Parallel mapping of Candidate (`UC-CN-01`–`11`), Hiring Manager (`UC-HM-01`–`11`), and Interview Panel (`UC-IP-01`–`06`) workflows across screening, interviews, feedback digests, and offer negotiation.
+2. **[Two-Sided Hiring Architecture (`careercrucible_hiring_architecture.md`)](careercrucible_hiring_architecture.md)** — Parallel mapping of Candidate (`UC-CN-01`–`11`), Hiring Manager (`UC-HM-01`–`12`), and Interview Panel (`UC-IP-01`–`06`) workflows across screening, interviews, feedback digests, and offer negotiation.
 3. **[Post-Hire Growth & Internal Promotion Loop (`careercrucible_post_hire_architecture.md`)](careercrucible_post_hire_architecture.md)** — Continuous telemetry capture (`UC-IC-01`–`07`) interlocked with squad bus-factor audits, lateral mobility, role-evolution drift checks, and promotion packets (`UC-HM-03`/`07`/`08`).
 

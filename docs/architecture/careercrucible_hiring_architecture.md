@@ -1,4 +1,5 @@
-# CareerCrucible Hiring Architecture (v3 — Full 45-Use-Case Scope)
+# CareerCrucible Hiring Architecture (Full 46-Use-Case Scope)
+
 
 ## Candidate Workflow
 
@@ -80,10 +81,10 @@ flowchart TD
     %% ==========================================
     subgraph EmployerSide ["Employer Side (Hiring Manager & Panel)"]
         E1["1. Intake & Calibration"]
-        CC_Cal_R["[✅ Realized]<br/>UC-HM-01: Team Operating Profile<br/>UC-HM-02: Market Benchmark<br/>UC-HM-03: Scope Drift Audit"]
+        CC_Cal_R["[✅ Realized]<br/>UC-HM-01: Team Operating Profile<br/>UC-HM-02: Market Benchmark<br/>UC-HM-03: Scope Drift Audit<br/>UC-HM-12: Perception vs. Team Reality Brief"]
         
         E2["2. Sourcing & Posting"]
-        CC_PostJob_B["[🚧 Backlog]<br/>UC-HM-09: Compile Calibrated JD & Screen Questions"]
+        CC_PostJob_P["[⚠️ Partial]<br/>UC-HM-09: Compile Calibrated JD & Screen Questions"]
         
         E3["3. Application Review & Screening"]
         CC_Screen_R["[✅ Realized]<br/>UC-IP-01: Blind Resume Normalization<br/>UC-HM-04: Dual-Axis Candidate Ranking"]
@@ -101,7 +102,7 @@ flowchart TD
         CC_Team_R["[✅ Realized]<br/>UC-HM-08: 'How to Work With Me' Team Charter<br/>UC-HM-07: Squad Bus-Factor Audit"]
 
         E1 --- CC_Cal_R --> E2
-        E2 --- CC_PostJob_B --> E3
+        E2 --- CC_PostJob_P --> E3
         E3 --- CC_Screen_R --- CC_Screen_B --> E4
         E4 --- CC_Panel_R --> E5
         E5 --- CC_Debrief_B --> E6
@@ -111,7 +112,7 @@ flowchart TD
     %% ==========================================
     %% CROSS-WORKFLOW CONVERSATION BRIDGES
     %% ==========================================
-    CC_PostJob_B -. "Calibrated JD Published" .-> C2
+    CC_PostJob_P -. "Calibrated JD Published" .-> C2
     CC_App_R & CC_App_B -. "Structured Evidence & Referral" .-> CC_Screen_R & CC_Screen_B
     E3 <--> |"Calibrated Screen"| C4
     CC_Panel_R <--> |"Calibrated 4-Tier Interview"| CC_Int_R
@@ -137,8 +138,8 @@ flowchart TD
     class E1,E2,E3,E4,E5,E6 employerNode
     
     class CC_Prep_R,CC_Eval_R,CC_App_R,CC_Int_R,CC_Post_R,CC_Cal_R,CC_Screen_R,CC_Panel_R,CC_Team_R toolRealized
-    class CC_Post_P toolPartial
-    class CC_Prep_B,CC_App_B,CC_Int_B,CC_Offer_B,CC_PostJob_B,CC_Screen_B,CC_Debrief_B,CC_Close_B toolBacklog
+    class CC_Post_P,CC_PostJob_P toolPartial
+    class CC_Prep_B,CC_App_B,CC_Int_B,CC_Offer_B,CC_Screen_B,CC_Debrief_B,CC_Close_B toolBacklog
     
     class CandidateSide candidateGroup
     class EmployerSide employerGroup

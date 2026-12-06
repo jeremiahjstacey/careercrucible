@@ -20,7 +20,8 @@ flowchart TD
         UC01["UC-HM-01: Capture Team Operating Profile [✅ Realized]"]
         UC02["UC-HM-02: Benchmark Role Against Market Postings [✅ Realized]"]
         UC03["UC-HM-03: Audit Role Evolution & Scope Drift [✅ Realized]"]
-        UC09["UC-HM-09: Compile Calibrated JD & Screen Questions [🚧 Backlog]"]
+        UC12["UC-HM-12: Audit External Employer Perception vs. Team Reality [✅ Realized]"]
+        UC09["UC-HM-09: Compile Calibrated JD & Screen Questions [⚠️ Partial]"]
     end
 
     subgraph Selection["2. Candidate Evaluation, Closing & Feedback"]
@@ -41,6 +42,7 @@ flowchart TD
     HM --> UC01
     UC01 --> UC02 --> UC09
     UC01 --> UC03 --> UC09
+    UC01 --> UC12 --> UC09
     UC09 --> UC04 --> UC05 --> UC06
     UC06 -->|"Selected Finalist"| UC10
     UC06 -->|"Not Selected"| UC11
@@ -50,13 +52,16 @@ flowchart TD
     %% Styling Definitions
     classDef actorNode fill:#ffffff,stroke:#4a5568,stroke-width:2px,color:#1a202c,font-weight:bold
     classDef realizedNode fill:#e6f4ea,stroke:#2f855a,stroke-width:2.5px,color:#1c4532
+    classDef partialNode fill:#e6f4ea,stroke:#2f855a,stroke-width:2px,stroke-dasharray: 5 5,color:#1c4532
     classDef backlogNode fill:#e6f4ea,stroke:#2f855a,stroke-width:2px,stroke-dasharray: 2 4,color:#1c4532
     classDef groupBox fill:#f7fafc,stroke:#9ae6b4,stroke-width:2px,color:#2f855a
 
     class HM actorNode
-    class UC01,UC02,UC03,UC04,UC05,UC07,UC08 realizedNode
-    class UC06,UC09,UC10,UC11 backlogNode
+    class UC01,UC02,UC03,UC04,UC05,UC07,UC08,UC12 realizedNode
+    class UC09 partialNode
+    class UC06,UC10,UC11 backlogNode
     class Definition,Selection,OrgHealth groupBox
+
 ```
 
 ---
@@ -73,6 +78,7 @@ flowchart TD
 | **UC-HM-06** | **Synthesize Post-Interview Debrief & Hire Signal:** Aggregates completed `1–5` panel scorecards against `team_operating_profile.yaml` to surface consensus, disagreements, and unverified risks. | Replaces gut-feel debriefs with an auditable, evidence-grounded hire/no-hire decision. | `🚧 Backlog` | Add debrief synthesis prompt to `interviewer/hiring_panel_guide.md`. |
 | **UC-HM-07** | **Run Squad Bus-Factor Audit:** Aggregates team members' YAML skill blocks to identify single points of failure and critical capability concentration. | Surfaces operational risk early and prioritizes cross-training or targeted hiring to close single-person dependencies. | `✅ Realized` | `docs/beyond-job-hunting.md` (Squad bus-factor audits) |
 | **UC-HM-08** | **Publish "How to Work With Me" Team Charter:** Synthesizes leadership preferences and team operating norms into a clear working-style charter. | Accelerates new-hire onboarding and reduces cross-functional friction by making unspoken expectations explicit. | `✅ Realized` | `docs/beyond-job-hunting.md` (*"How to Work With Me"* team charters) |
-| **UC-HM-09** | **Compile Calibrated Job Description & Screen Questions:** Generates a bias-checked job posting and 3–5 recruiter phone-screen questions directly from `team_operating_profile.yaml` (`UC-HM-01`) and market benchmarks (`UC-HM-02`). | Prevents requisitions from reverting to bloated "wish-list" JDs and ensures initial recruiter screens filter on real team constraints. | `🚧 Backlog` | Bridge `UC-HM-01`/`02` to `UC-HM-05` in `interviewer/hiring_panel_guide.md`. |
+| **UC-HM-09** | **Compile Calibrated Job Description & Screen Questions:** Generates a bias-checked job posting and 3–5 recruiter phone-screen questions directly from `team_operating_profile.yaml` (`UC-HM-01`) and market benchmarks (`UC-HM-02`). | Prevents requisitions from reverting to bloated "wish-list" JDs and ensures initial recruiter screens filter on real team constraints. | `⚠️ Partial` | Calibrated JD prompt exists in `docs/beyond-job-hunting.md` (Section 4); link `team_operating_profile.yaml` and add 3–5 recruiter phone-screen questions in `interviewer/hiring_panel_guide.md`. |
 | **UC-HM-10** | **Generate Candidate Closing & Role-Fit Brief:** Maps `team_operating_profile.yaml` strengths, growth opportunities, and squad charter (`UC-HM-08`) against a finalist's stated career goals to support verbal offer closing. | Equips the hiring manager with authentic, team-specific reasons why the role fits the finalist's trajectory—improving offer acceptance rates. | `🚧 Backlog` | Add post-selection closing prompt to `interviewer/hiring_panel_guide.md`. |
 | **UC-HM-11** | **Draft HR-Safe Candidate Feedback Digest:** Translates completed `1–5` interview rubric gaps (`UC-HM-06`) into concise, constructive, compliance-safe rejection feedback when a candidate requests or qualifies for a debrief. | Closes the two-sided hiring conversation with transparency and respect while avoiding subjective or legally risky commentary. | `🚧 Backlog` | Add compliance-guarded candidate feedback template to `interviewer/hiring_panel_guide.md`. |
+| **UC-HM-12** | **Audit External Employer Perception vs. Team Reality:** Triangulates public employee reviews, engineering reputation, and JD framing against `team_operating_profile.yaml` (`Acknowledge → Ground → Calibrate`) to surface real team deltas and reverse-interview Q&A. | Equips hiring managers and panelists with candid, non-defensive answers to sharp candidate due-diligence questions while catching JD expectation mismatches early. | `✅ Realized` | `interviewer/hiring_panel_guide.md` (Step 4 & Guardrail #6), `CAREERCRUCIBLE_PLAN.md` (Guardrail #10) |

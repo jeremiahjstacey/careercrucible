@@ -1,4 +1,4 @@
-# CareerCrucible System Foundation & Entry-Level Architecture (v2)
+# CareerCrucible System Foundation & Entry-Level Architecture
 
 ## Overview
 
@@ -28,7 +28,7 @@ flowchart TD
     subgraph Foundation ["1. System Foundation & Session Orchestration (Application User)"]
         AU_Start(["Application User"])
         UC_AU_01["[⚠️ Partial]<br/>UC-AU-01: Initialize Session & Select Track"]
-        UC_AU_02["[🚧 Backlog]<br/>UC-AU-02: Bootstrap Baseline YAML Schemas"]
+        UC_AU_02["[⚠️ Partial]<br/>UC-AU-02: Bootstrap Baseline YAML Schemas"]
         UC_AU_03["[✅ Realized]<br/>UC-AU-03: Layer Context Overlays"]
         UC_AU_04["[✅ Realized]<br/>UC-AU-04: Resolve Schema & Rule Conflicts"]
         UC_AU_05["[✅ Realized]<br/>UC-AU-05: Enforce Zero-PII / Air-Gapped Mode"]
@@ -102,8 +102,7 @@ flowchart TD
     classDef handoffGroup fill:#f7fafc,stroke:#9ae6b4,stroke-width:2px,color:#2f855a
 
     class UC_AU_03,UC_AU_04,UC_AU_05,UC_AU_06 auRealized
-    class UC_AU_01 auPartial
-    class UC_AU_02 auBacklog
+    class UC_AU_01,UC_AU_02 auPartial
     
     class UC_ST_01,UC_ST_02,UC_ST_03 stRealized
     class UC_ST_04 stPartial
