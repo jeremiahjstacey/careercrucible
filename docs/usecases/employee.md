@@ -12,19 +12,19 @@
 flowchart TD
     IC(["Employee / Individual Contributor"])
 
-    subgraph Onboarding["1. Team Integration & Telemetry"]
+    subgraph SG_Onboarding["1. Team Integration & Telemetry"]
         direction TB
         UC01["UC-IC-01: Generate Personal 'How to Work With Me' Bio"]
-        UC02["UC-IC-02: Log Ongoing Project Metrics & STAR Telemetry\n[Partial]"]
+        UC02["UC-IC-02: Log Ongoing Project Metrics & STAR Telemetry<br/>(Partial)"]
     end
 
-    subgraph Calibration["2. Internal Scope & Growth Check"]
+    subgraph SG_Calibration["2. Internal Scope & Growth Check"]
         direction TB
         UC03["UC-IC-03: Audit Personal Scope Against Next-Level Ladder"]
-        UC04["UC-IC-04: Build Individual Development Plan (IDP) Syllabus\n[Backlog]"]
+        UC04["UC-IC-04: Build Individual Development Plan (IDP) Syllabus<br/>(Backlog)"]
     end
 
-    subgraph Advancement["3. Review & Promotion Execution"]
+    subgraph SG_Advancement["3. Review & Promotion Execution"]
         direction TB
         UC05["UC-IC-05: Compile Performance Review Self-Assessment"]
         UC06["UC-IC-06: Assemble Evidence-Backed Promotion Packet"]
@@ -38,6 +38,7 @@ flowchart TD
     style UC02 stroke-dasharray: 5 5
     style UC04 stroke-dasharray: 5 5
 ```
+
 
 ---
 

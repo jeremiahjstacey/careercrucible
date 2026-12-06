@@ -12,27 +12,28 @@
 flowchart TD
     IP(["Interview Panel"])
 
-    subgraph Screening["1. Pre-Interview Calibration"]
+    subgraph SG_Screening["1. Pre-Interview Calibration"]
         direction TB
         UC01["UC-IP-01: Normalize Resumes via Blind Review"]
         UC02["UC-IP-02: Review Candidate Evidence Gaps & Tier Assignments"]
     end
 
-    subgraph Interview["2. Live Interview Execution"]
+    subgraph SG_Interview["2. Live Interview Execution"]
         direction TB
         UC03["UC-IP-03: Conduct 4-Tier Structured Interview"]
-        UC04["UC-IP-04: Capture & Score Evidence on 1–5 Rubric"]
+        UC04["UC-IP-04: Capture & Score Evidence on 1-5 Rubric"]
     end
 
-    subgraph Calibration["3. Panel Alignment"]
+    subgraph SG_Calibration["3. Panel Alignment"]
         direction TB
-        UC05["UC-IP-05: Audit Panelist Scores for Bias & Drift\n[Backlog]"]
+        UC05["UC-IP-05: Audit Panelist Scores for Bias & Drift<br/>(Backlog)"]
     end
 
     IP --> UC01 --> UC02 --> UC03 --> UC04 --> UC05
 
     style UC05 stroke-dasharray: 5 5
 ```
+
 
 ---
 

@@ -12,24 +12,24 @@
 flowchart TD
     CN(["Candidate"])
 
-    subgraph Discovery["1. Discovery & Triage"]
+    subgraph SG_Discovery["1. Discovery & Triage"]
         direction TB
         UC01["UC-CN-01: Discover Target Roles"]
         UC02["UC-CN-02: Generate Pre-Application Company Brief"]
         UC03["UC-CN-03: Run Dual-Axis Fit Scoring"]
     end
 
-    subgraph Calibration["2. Gap Analysis & Readiness"]
+    subgraph SG_Calibration["2. Gap Analysis & Readiness"]
         direction TB
         UC04["UC-CN-04: Generate Skill-Gap Upskilling Syllabus"]
         UC05["UC-CN-05: Map STAR Stories to Competencies"]
     end
 
-    subgraph Execution["3. Application & Interview Execution"]
+    subgraph SG_Execution["3. Application & Interview Execution"]
         direction TB
         UC06["UC-CN-06: Generate Evidence-Backed .docx Resume"]
         UC07["UC-CN-07: Run Gap-Targeted Interview Prep"]
-        UC08["UC-CN-08: Capture Post-Interview Debrief & Feedback\n[Backlog]"]
+        UC08["UC-CN-08: Capture Post-Interview Debrief & Feedback<br/>(Backlog)"]
     end
 
     CN --> UC01 --> UC02 --> UC03
@@ -39,6 +39,7 @@ flowchart TD
 
     style UC08 stroke-dasharray: 5 5
 ```
+
 
 ---
 

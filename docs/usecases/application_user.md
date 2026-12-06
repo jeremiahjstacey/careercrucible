@@ -12,20 +12,20 @@
 flowchart TD
     AU(["Application User"])
 
-    subgraph Entry["1. Session Entry (Gaps)"]
+    subgraph SG_Entry["1. Session Entry (Gaps)"]
         direction TB
-        UC01["UC-AU-01: Initialize Session & Select Track\n[Partial]"]
-        UC02["UC-AU-02: Bootstrap Baseline YAML\n[Backlog]"]
+        UC01["UC-AU-01: Initialize Session & Select Track<br/>(Partial)"]
+        UC02["UC-AU-02: Bootstrap Baseline YAML<br/>(Backlog)"]
     end
 
-    subgraph Runtime["2. Runtime Orchestration (Realized)"]
+    subgraph SG_Runtime["2. Runtime Orchestration (Realized)"]
         direction TB
         UC03["UC-AU-03: Layer Context Overlays"]
         UC04["UC-AU-04: Resolve Schema & Rule Conflicts"]
         UC05["UC-AU-05: Enforce Zero-PII / Air-Gapped Mode"]
     end
 
-    subgraph Exit["3. Persistence (Realized)"]
+    subgraph SG_Exit["3. Persistence (Realized)"]
         direction TB
         UC06["UC-AU-06: Export & Persist Session State"]
     end
@@ -37,6 +37,7 @@ flowchart TD
     style UC01 stroke-dasharray: 5 5
     style UC02 stroke-dasharray: 5 5
 ```
+
 
 ---
 

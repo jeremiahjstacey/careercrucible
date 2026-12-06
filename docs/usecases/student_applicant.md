@@ -13,21 +13,21 @@
 flowchart TD
     ST(["Student / Entry-Level Applicant"])
 
-    subgraph Translation["1. Non-Traditional Evidence Translation"]
+    subgraph SG_Translation["1. Non-Traditional Evidence Translation"]
         direction TB
         UC01["UC-ST-01: Translate Academic & Project Work into YAML"]
         UC02["UC-ST-02: Convert Coursework & Club Roles into STAR Stories"]
     end
 
-    subgraph Targeting["2. Early-Career Calibration"]
+    subgraph SG_Targeting["2. Early-Career Calibration"]
         direction TB
         UC03["UC-ST-03: Benchmark Skills Against Entry-Level / Internship Bars"]
-        UC04["UC-ST-04: Identify Portfolio & Capstone Gap Projects\n[Partial]"]
+        UC04["UC-ST-04: Identify Portfolio & Capstone Gap Projects<br/>(Partial)"]
     end
 
-    subgraph HandOff["3. Standard Application Execution"]
+    subgraph SG_HandOff["3. Standard Application Execution"]
         direction TB
-        CN["Execute Candidate Track\n(UC-CN-02 to UC-CN-07)"]
+        CN["Execute Candidate Track<br/>(UC-CN-02 to UC-CN-07)"]
     end
 
     ST --> UC01 --> UC02 --> UC03
@@ -36,6 +36,7 @@ flowchart TD
 
     style UC04 stroke-dasharray: 5 5
 ```
+
 
 ---
 
