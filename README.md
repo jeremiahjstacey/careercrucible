@@ -14,14 +14,49 @@ Most people keep their career history trapped in static Word documents that have
 * **If you're hiring or interviewing:** Turn incoming resumes into a consistent side-by-side scorecard that separates **proven results** from **unverified buzzwords**, helping your panel run fair, structured interviews anchored to how your team actually works.
 
 ---
-
 ## How It Works
 
 1. **Capture Once:** Fill out a simple plain-text template with your real skills, metrics, and work style (or paste a job description and incoming resumes if you're hiring).
 2. **Target & Calibrate:** Upload your profile and a target role into your favorite AI chat alongside `CAREERCRUCIBLE_PLAN.md` (and any saved preferences or team profiles).
 3. **Generate High-Signal Outputs:** Get honest fit scores, skill-gap roadmaps, tailored `.docx` resumes, company culture briefs, or calibrated interview guides.
 
+### The Closed-Loop Career Flywheel
+
+Rather than acting as a single-use resume writer, CareerCrucible carries one plain-text source of truth across your entire career—and connects both sides of the hiring table:
+
+```mermaid
+flowchart LR
+    YAML[("Plain-Text YAML Spine<br/>Skills • STAR Proof • Work Style")]
+    Entry["1. Entry & Translation<br/>Students, Career Changers<br/>& Experienced ICs"]
+    Hiring["2. Two-Sided Hiring<br/>Job Seekers ↔ Hiring Panels<br/>(Shared Proof & Rubrics)"]
+    Growth["3. Post-Hire Growth<br/>Onboarding, Reviews,<br/>Promotions & Team Health"]
+
+    YAML <--> Entry
+    Entry --> Hiring
+    Hiring ==>|"Hired"| Growth
+    Growth -. "Updated Telemetry" .-> YAML
+
+    classDef yaml fill:#fefcbf,stroke:#d69e2e,stroke-width:2.5px,color:#744210,font-weight:bold
+    classDef entry fill:#edf2f7,stroke:#4a5568,stroke-width:2px,color:#1a202c
+    classDef hiring fill:#e6f4ea,stroke:#2f855a,stroke-width:2px,color:#1c4532
+    classDef growth fill:#e8f1fb,stroke:#2b6cb0,stroke-width:2px,color:#1a365d
+
+    class YAML yaml
+    class Entry entry
+    class Hiring hiring
+    class Growth growth
+```
+
+* **Start Where You Are:** Translate college coursework, career pivots, or years of engineering work into the same structured YAML templates—without installing any software.
+* **Align Both Sides of Hiring:** Candidates score role and culture fit before applying, while hiring managers and panels evaluate applicants against real team norms instead of buzzwords.
+* **Keep Growing After Day One:** Carry the exact same files forward into *"How to Work With Me"* team charters, continuous win logging, squad bus-factor audits, and promotion packets.
+
+*(Explore the full system diagrams in [`docs/architecture/README.md`](docs/architecture/README.md) and all 46 actor workflows in [`docs/usecases/README.md`](docs/usecases/README.md).)*
+
 ---
+
+## Choose Your Track
+
 
 ## Choose Your Track
 
