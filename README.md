@@ -123,6 +123,7 @@ flowchart LR
 
 | Guide | What It Covers |
 | :--- | :--- |
+| [`docs/usecases/README.md`](docs/usecases/README.md) | **Actor & Use Case Catalog**—quantifiable inventory of 37 actor behaviors, lifecycle flowcharts, two-sided interview intersections, and backlog gaps. |
 | [`docs/beyond-job-hunting.md`](docs/beyond-job-hunting.md) | Performance reviews, promotion packets, *"How to Work With Me"* team charters, squad bus-factor audits, and role-evolution audits. |
 | [`docs/market-benchmarking.md`](docs/market-benchmarking.md) | **Zero-PII Market Benchmarking**—paste 5–15 public job postings to see what skills employers actually require without uploading a personal resume. |
 | [`docs/air-gapped-deployments.md`](docs/air-gapped-deployments.md) | Running CareerCrucible on local LLMs (Ollama, vLLM, LM Studio) or restricted corporate intranet environments with no internet access. |
@@ -154,10 +155,19 @@ careercrucible/
 ├── docs/                              # Extended Track: Org workflows, benchmarking & air-gapped guides
 │   ├── beyond-job-hunting.md
 │   ├── market-benchmarking.md
-│   └── air-gapped-deployments.md
+│   ├── air-gapped-deployments.md
+│   └── usecases/                      # Actor & Use Case Catalog (6 actors, 37 cases & flowcharts)
+│       ├── README.md
+│       ├── application_user.md
+│       ├── candidate.md
+│       ├── student_applicant.md
+│       ├── hiring_manager.md
+│       ├── interview_panel.md
+│       └── employee.md
 └── examples/                          # Complete, ready-to-test sample datasets
     ├── alex-taylor/                   # Experienced Staff Platform & DevSecOps Engineer
     └── student-entry-level/           # Computer Science junior / internship applicant
+
 ```
 
 ---
