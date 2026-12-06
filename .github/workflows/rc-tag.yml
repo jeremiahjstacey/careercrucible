@@ -41,6 +41,15 @@ jobs:
           IFS='.' read -r MAJOR MINOR PATCH <<< "$BASE"
           COMMITS=$(git log "$RANGE" --format="%s%n%b")
 
+          LAST_ANY_TAG=$(git describe --tags --abbrev=0 2>/dev/null || true)
+          SINCE_LAST_TAG_RANGE="${LAST_ANY_TAG:+${LAST_ANY_TAG}..}HEAD"
+          NEW_COMMITS=$(git log "$SINCE_LAST_TAG_RANGE" --format="%s%n%b")
+
+          if ! echo "$NEW_COMMITS" | grep -Eq '^[a-z]+(\([^)]+\))?!:|^BREAKING CHANGE:|^(feat|fix)(\([^)]+\))?:'; then
+            echo "No feat, fix, or breaking commits since ${LAST_ANY_TAG:-initial commit}. Skipping RC tag to prevent bloat."
+            exit 0
+          fi
+
           if echo "$COMMITS" | grep -Eq '^[a-z]+(\([^)]+\))?!:|^BREAKING CHANGE:' && [ "$BETA_CLAMP_ZERO" != "true" ]; then
             TARGET="$((MAJOR + 1)).0.0"
           elif echo "$COMMITS" | grep -Eq '^[a-z]+(\([^)]+\))?!:|^BREAKING CHANGE:|^feat(\([^)]+\))?:'; then
