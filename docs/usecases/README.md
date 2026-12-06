@@ -5,17 +5,6 @@
 
 ---
 
-## System Architecture & Visual Flow
-
-For visual workflows showing how these 45 use cases interlock across session initialization, two-sided hiring, and post-hire growth, see **[`ARCHITECTURE_README.md`](ARCHITECTURE_README.md)** or the individual domain diagrams:
-
-* **[`careercrucible_macro_architecture-v2.md`](careercrucible_macro_architecture-v2.md):** Top-level system map across all four macro phases.
-* **[`careercrucible_foundation_architecture-v2.md`](careercrucible_foundation_architecture-v2.md):** Session orchestration (`UC-AU`) and Student entry translation (`UC-ST`).
-* **[`careercrucible_hiring_architecture-v3.md`](careercrucible_hiring_architecture-v3.md):** Two-sided Candidate (`UC-CN`) and Employer (`UC-HM`, `UC-IP`) hiring workflows.
-* **[`careercrucible_post_hire_architecture-v2.md`](careercrucible_post_hire_architecture-v2.md):** Post-hire Employee growth (`UC-IC`) and Team resilience (`UC-HM`) flywheel.
-
----
-
 ## Actor Definitions
 
 * **Application User *(Session & Orchestration Role)*:** Any user initializing a CareerCrucible session, selecting an active track, bootstrapping or layering plain-text YAML schemas, and enforcing runtime guardrails prior to or across domain workflows.
